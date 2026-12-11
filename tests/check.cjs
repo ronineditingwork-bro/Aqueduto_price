@@ -14,8 +14,7 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   await p.goto(url);
 
   // главный экран: витрина ПРОМО, часы, разделы — по одному на лист прайса
-  assert.ok(await p.isVisible('.hero h2'), 'hero');
-  assert.match(await p.textContent('.hero'), /ПРОМО/);
+  assert.equal(await p.locator('.hero').count(), 0, 'на главной нет товара-витрины');
   await p.waitForFunction(() => /\d\d:\d\d:\d\d/.test(document.getElementById('clock').textContent));
   const sheets = await p.evaluate(() => window.PRICE.sheets.length);
   assert.equal(sheets, 9);

@@ -47,7 +47,6 @@ function copyText(t) {
 const ICON = {
   copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11"/><path d="M15.5 8.5v-4h-11v11h4"/></svg>',
   arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>',
-  clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
 };
 
 const stock = (sku) => STORES.reduce((n, s) => n + (s.items[sku] || 0), 0);
@@ -139,19 +138,8 @@ function renderTabs() {
 
 function renderHome() {
   const all = SHEETS.flatMap((s) => s.groups.flatMap((g) => g.items));
-  // витрина — первая модель ПРОМО (не комплект), иначе первая позиция прайса
-  const hero = all.find((i) => /ПРОМО/i.test(i.status || "") && i.model) || all[0];
-  const vs = variants(hero), prices = vs.map((v) => v.rub).filter((x) => x != null);
   const date = STORES[0]?.date;
   $("list").innerHTML = `
-    <section class="hero">
-      <a class="ph" href="#p=${encodeURIComponent(hero.sku)}" aria-label="${esc(short(hero.name))}">${pic(img(hero.sku), "", false)}</a>
-      ${hero.status ? `<span class="kicker dotted">${esc(hero.status)}</span>` : ""}
-      <h2>${esc(short(hero.base || hero.name))}</h2>
-      ${prices.length ? `<p class="price num">${vs.length > 1 ? `${vs.length} ${plural(vs.length, ["цвет", "цвета", "цветов"])}, от ` : ""}${fmt.format(Math.min(...prices))} ₽</p>` : ""}
-      <a class="pill dotted" href="#p=${encodeURIComponent(hero.sku)}">Смотреть ${ICON.arrow}</a>
-      <span class="clock" id="clock"></span><span class="clockicon">${ICON.clock}</span>
-    </section>
     <h2 class="section-title"><span>Разделы</span><span>${collapse(all).length} ${plural(collapse(all).length, ["модель", "модели", "моделей"])}, ${all.length} ${plural(all.length, ["артикул", "артикула", "артикулов"])}</span></h2>
     <div class="sheets">${SHEETS.map((s, n) => {
       const items = s.groups.flatMap((g) => g.items);
@@ -165,7 +153,7 @@ function renderHome() {
       </a>`;
     }).join("")}</div>
     <div class="cta"><p>Соберите коммерческое предложение или счёт из корзины.</p><a class="pill dotted" href="#cart">Корзина ${ICON.arrow}</a></div>
-    <footer class="foot"><a href="https://www.aqueduto.ru" target="_blank" rel="noopener">www.aqueduto.ru</a><span>Цены РРЦ с НДС${date ? ` · остатки на ${esc(date)}` : ""}</span><span>© 2026 AQUEDUTO</span></footer>`;
+    <footer class="foot"><a href="https://www.aqueduto.ru" target="_blank" rel="noopener">www.aqueduto.ru</a><span>Цены РРЦ с НДС${date ? ` · остатки на ${esc(date)}` : ""}</span><span class="num" id="clock"></span><span>© 2026 AQUEDUTO</span></footer>`;
   tick();
 }
 
