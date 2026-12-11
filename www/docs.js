@@ -30,8 +30,8 @@ const escHtml = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<
 
 const ruDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
 
-// Одна страница A4 (794 CSS px = A4 при 96 dpi) в стиле «Boring Studios»: лаймовый лист, огромная марка [AQUEDUTO],
-// поля в квадратных скобках, позиции на тонких линиях без рамок, итоги справа, внизу «Оплата» с реквизитами и QR, подвал в 4 колонки.
+// Одна страница A4 (794 CSS px = A4 при 96 dpi): светлый лист, знак Amana Group слева, крупный заголовок антиквой справа,
+// позиции на тонких линиях, итоги справа, внизу платёжные реквизиты с QR и подпись Amana Group с данными продавца.
 // kind 'invoice' — «Счёт на оплату» (с банковскими реквизитами), 'quote' — «Коммерческое предложение», 'order' — «Заявка на закупку».
 // buyer: { name, inn, kpp, address, phone }; lines: { name, art, qty, unit, price, img }; opts: { photos, arts, toolbar }.
 // discount — скидка клиенту в %, на все позиции; НДС, сумма прописью и QR-код считаются от суммы со скидкой.
@@ -54,7 +54,7 @@ function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, n
   const pic = (l) => opts.photos ? `<td class="ph">${l.img ? `<img src="${e(l.img)}" alt="">` : ''}</td>` : '';
   const rows = lines.map((l, i) => `<tr>
     <td class="c">${i + 1}</td>${pic(l)}
-    <td><b>${e(l.name)}</b>${art(l)}</td>
+    <td>${e(l.name)}${art(l)}</td>
     <td class="r">${l.qty}&nbsp;${e(l.unit || 'шт')}</td>${order ? '' : `
     <td class="r">${money(l.price)}</td>${d ? `
     <td class="r">${String(d).replace('.', ',')}%</td>` : ''}
@@ -66,63 +66,58 @@ function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, n
   @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0400-045F, U+2116; }
   @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-02FF, U+20A0-20C0; }
   @font-face { font-family: "Inter"; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+  @font-face { font-family: "Oranienbaum"; src: url("fonts/oranienbaum-cyrillic-400.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Oranienbaum"; src: url("fonts/oranienbaum-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212; }
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
-  /* лист печатается целиком лаймовым: цвет фона в PDF включаем явно */
-  html { background: #D4F171; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { font: 700 8.5pt/1.3 "Inter", Arial, sans-serif; font-feature-settings: "tnum" 1; letter-spacing: -.01em; color: #111; margin: 0; width: 794px; background: #D4F171; }
-  .page { min-height: 1123px; padding: 40px 40px 24px; display: flex; flex-direction: column; }
-  .brand { font-size: 121px; font-weight: 800; letter-spacing: -.06em; line-height: .85; text-align: center; white-space: nowrap; margin: 0 -6px; }
-  .head { display: grid; grid-template-columns: .9fr .9fr 1.4fr; gap: 20px; align-items: end; margin-top: 48px; padding-bottom: 10px; border-bottom: 1px solid #111; }
-  .head b { display: block; font-size: 11.5pt; line-height: 1.2; letter-spacing: -.02em; }
-  h1 { margin: 0; text-align: right; font-size: ${invoice ? 31 : 22}pt; font-weight: 800; line-height: .95; letter-spacing: -.045em; text-transform: uppercase; }
-  .parties { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 12px 0 6px; font-size: 7.5pt; line-height: 1.35; }
-  .parties h2, .terms h2, .sum h2 { font-size: 7.5pt; font-weight: 800; text-transform: uppercase; margin: 0 0 3px; }
-  .parties h2::before, .parties h2::after { content: "["; } .parties h2::after { content: "]"; }
-  .comment { margin: 8px 0 4px; font-size: 9pt; }
-  table.items { width: 100%; border-collapse: collapse; margin-top: 10px; }
-  .items th { font-size: 6.5pt; font-weight: 800; text-transform: uppercase; text-align: left; padding: 0 6px 5px; border-bottom: 1px solid #111; }
-  .items td { padding: 6px 6px 3px; vertical-align: top; font-size: 8.5pt; line-height: 1.25; }
+  /* светлый лист печатается целиком: цвет фона в PDF включаем явно */
+  html { background: #F4F4EF; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font: 400 9pt/1.45 "Inter", Arial, sans-serif; color: #111; margin: 0; width: 794px; background: #F4F4EF; }
+  .page { min-height: 1123px; padding: 40px 60px 28px; display: flex; flex-direction: column; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
+  .mark { width: 84px; height: 84px; flex: none; }
+  h1 { margin: 0; max-width: 520px; text-align: right; font: 400 ${invoice ? 60 : 44}px/1 "Oranienbaum", Georgia, serif; letter-spacing: .01em; text-transform: uppercase; }
+  h2 { margin: 0 0 4px; font-size: 9pt; font-weight: 700; text-transform: uppercase; } h2::after { content: ":"; }
+  .meta { display: grid; grid-template-columns: 1fr auto; gap: 28px; margin-top: 24px; }
+  .no { text-align: right; } .no b { display: block; font-size: 13pt; font-weight: 400; margin-bottom: 2px; }
+  .comment { margin-top: 14px; }
+  table.items { width: 100%; border-collapse: collapse; margin-top: 22px; border-top: 1px solid #111; }
+  .items th { font-weight: 600; text-align: left; padding: 8px 6px; border-bottom: 1px solid #111; }
+  .items td { padding: 6px 6px; vertical-align: top; line-height: 1.28; border-bottom: 1px solid #111; }
   .items tr { break-inside: avoid; } .items thead { display: table-header-group; }
-  .items .r { text-align: right; white-space: nowrap; } .items th.r { text-align: right; } .items .c { width: 22px; padding-left: 0; }
-  .items .sub { display: block; padding-left: 26px; font-size: 7.5pt; margin-top: 2px; }
-  /* фото — на белом квадрате, чтобы лаймовый лист не красил товар: фото залиты серым панели (229), 255/229 возвращает белый фон */
-  .ph { width: ${quote || order ? 58 : 46}px; padding: 3px 4px 2px 0 !important; } .ph img { width: ${quote || order ? 52 : 40}px; height: ${quote || order ? 52 : 40}px; object-fit: contain; display: block; padding: 2px; border-radius: 4px; background: #fff; filter: brightness(1.1135); }
-  .sum { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 26px; break-inside: avoid; }
-  .words { font-size: 7.5pt; line-height: 1.35; } .words b { display: block; font-size: 8.5pt; margin-top: 3px; }
-  .tot { display: grid; grid-template-columns: 1fr auto; row-gap: 1px; margin: 0; font-size: 8.5pt; text-transform: uppercase; } .tot dt { font-weight: 800; } .tot dt::after { content: ":"; } .tot dd { margin: 0; text-align: right; white-space: nowrap; font-weight: 800; }
-  .tot .grand { margin-top: 8px; font-size: 10pt; }
-  .fill { flex: 1; min-height: 24px; }
-  .bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-top: 12px; border-top: 1px solid #111; break-inside: avoid; }
-  .big { display: flex; align-items: flex-start; gap: 10px; }
-  .big h2 { margin: 0; font-size: 27pt; font-weight: 800; letter-spacing: -.045em; line-height: .9; text-transform: uppercase; }
-  .big small { font-size: 6.5pt; line-height: 1.3; text-transform: uppercase; }
-  .pay { display: grid; grid-template-columns: 1fr 100px; gap: 12px; margin-top: 10px; align-items: start; }
-  .bank { display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; margin: 0; font-size: 7pt; line-height: 1.3; text-transform: uppercase; }
-  .bank dt::before { content: "["; } .bank dd { margin: 0; } .bank dd::after { content: "]"; }
-  .qr { margin: 0; text-align: center; } .qr svg { width: 100px; height: 100px; display: block; }
-  .qr figcaption { font-size: 6.5pt; font-weight: 800; text-transform: uppercase; margin-top: 3px; }
-  .terms { font-size: 6.5pt; line-height: 1.35; font-weight: 600; } .terms ol { margin: 0; padding-left: 12px; } .terms p { margin: 3px 0 0; }
-  .sign { display: flex; gap: 10px; align-items: end; margin-top: 18px; font-size: 7.5pt; text-transform: uppercase; break-inside: avoid; }
-  .sign i { flex: 0 0 160px; border-bottom: 1px solid #111; height: 12px; }
-  .foot { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 14px; padding-top: 6px; border-top: 1px solid #111; font-size: 6pt; line-height: 1.35; text-transform: uppercase; }
+  .items td.r, .tot dd { font-feature-settings: "tnum" 1; } .items .r { text-align: right; white-space: nowrap; } .items th.r { text-align: right; } .items .c { width: 24px; padding-left: 0; }
+  .items .sub { display: block; color: #555; font-size: 7.5pt; margin-top: 1px; }
+  /* фото залиты серым панели (229), 255/229 возвращает им белый фон */
+  .ph { width: ${quote || order ? 60 : 48}px; padding: 4px 4px 4px 0 !important; } .ph img { width: ${quote || order ? 54 : 42}px; height: ${quote || order ? 54 : 42}px; object-fit: contain; display: block; padding: 2px; border-radius: 4px; background: #fff; filter: brightness(1.1135); }
+  .sum { display: grid; grid-template-columns: 1fr 330px; gap: 28px; break-inside: avoid; }
+  .words { padding-top: 8px; font-size: 8.5pt; } .words b { display: block; font-weight: 600; margin-top: 2px; }
+  .tot { display: grid; grid-template-columns: 1fr auto; margin: 0; padding: 4px 6px 0 0; }
+  .tot dt { font-weight: 600; text-align: right; white-space: nowrap; padding: 4px 0; } .tot dd { margin: 0; text-align: right; white-space: nowrap; padding: 4px 0 4px 18px; }
+  .tot .grand { font-size: 15pt; line-height: 1.15; padding-top: 10px; border-top: 1px solid #111; margin-top: 4px; } .tot dt.grand { font-weight: 700; }
+  .sign { display: flex; justify-content: flex-end; gap: 10px; align-items: end; margin-top: 14px; font-size: 8.5pt; break-inside: avoid; }
+  .sign i { flex: 0 0 150px; border-bottom: 1px solid #111; height: 12px; }
+  .fill { flex: 1; min-height: 14px; }
+  .thanks { margin: 0 0 16px; font-size: 17pt; font-weight: 400; letter-spacing: -.01em; }
+  .bottom { display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: end; break-inside: avoid; }
+  .pay { display: flex; gap: 18px; align-items: flex-start; }
+  .bank { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; margin: 0; font-size: 8pt; } .bank dd { margin: 0; }
+  .purpose { margin: 4px 0 0; font-size: 7.5pt; line-height: 1.35; color: #555; max-width: 360px; }
+  .qr { margin: 0; text-align: center; } .qr svg { width: 92px; height: 92px; display: block; }
+  .qr figcaption { font-size: 7pt; margin-top: 2px; }
+  .biz { text-align: right; font-size: 8pt; max-width: 300px; } .biz img { display: block; width: 230px; height: 18px; margin: 0 0 8px auto; }
   .bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 10px; padding: 14px 40px; background: #111; }
-  .bar button { font: 600 17px "Inter", Arial, sans-serif; border: 0; border-radius: 24px; padding: 12px 22px; background: #D4F171; color: #111; }
+  .bar button { font: 600 17px "Inter", Arial, sans-serif; border: 0; border-radius: 24px; padding: 12px 22px; background: #F4F4EF; color: #111; }
   .bar button + button { background: #fff; }
   @media print { .bar { display: none; } }
 </style></head><body>${opts.toolbar ? `<div class="bar"><button onclick="history.back()">Назад</button><button onclick="print()">Сохранить PDF / Поделиться</button></div>` : ''}
 <div class="page">
-<div class="brand">[AQUEDUTO]</div>
-<div class="head">
-  <div><b>[${ruDate(date)}]</b><b>[${e(order ? seller.short : buyer.name || 'Клиент')}]</b></div>
-  <div><b>[№ ${e(no)}]</b><b>[${subject}]</b></div>
-  <h1>${docName}</h1>
+<div class="top"><img class="mark" src="brand/amana-mark.svg" alt="Amana Group"><h1>${docName}</h1></div>
+<div class="meta">
+  <section><h2>${order ? 'Заказчик' : quote ? 'Для' : 'Покупатель'}</h2><div>${order ? `<b>${e(seller.name)}</b><br>${req}<br>${e(seller.address)}<br>Тел.: ${e(seller.phone)}` : buyerLines}</div></section>
+  <div class="no"><b>${order ? 'Заявка' : quote ? 'КП' : 'Счёт'} № ${e(no)}</b>
+    ${ruDate(date)}<br>${subject}</div>
 </div>
-<div class="parties">
-  <section><h2>${order ? 'Заказчик' : 'Поставщик'}</h2><div><b>${e(seller.name)}</b><br>${req}<br>${e(seller.address)}<br>Тел.: ${e(seller.phone)}</div></section>
-  ${order ? '' : `<section><h2>${quote ? 'Для' : 'Покупатель'}</h2><div>${buyerLines}</div></section>`}
-</div>
-${comment ? `<div class="comment">[${e(comment).replace(/\n/g, '<br>')}]</div>` : ''}
+${comment ? `<div class="comment">${e(comment).replace(/\n/g, '<br>')}</div>` : ''}
 <table class="items"><thead><tr><th class="c">№</th>${opts.photos ? '<th></th>' : ''}<th>Наименование</th><th class="r">Кол-во</th>${order ? '' : `<th class="r">Цена, ₽</th>${d ? '<th class="r">Скидка</th>' : ''}<th class="r">Сумма, ₽</th>`}</tr></thead>
 <tbody>${rows}</tbody></table>
 ${order ? `<div class="sum"><div class="words">Всего наименований ${lines.length}, количество ${qtyTotal}</div></div>` : `<div class="sum">
@@ -133,30 +128,22 @@ ${order ? `<div class="sum"><div class="words">Всего наименовани
     <dt class="grand">${quote ? 'Итого' : 'Итого к оплате'}, ₽</dt><dd class="grand">${money(total)}</dd>
   </dl>
 </div>`}
+<div class="sign"><span>${signer[0]}</span><i></i><span>${e(signer[1])}</span></div>
 <div class="fill"></div>
-${invoice ? `<div class="bottom">
-  <div>
-    <div class="big"><h2>Оплата</h2><small>[Счёт № ${e(no)}]<br>[от ${ruDate(date)}]</small></div>
-    <div class="pay"><dl class="bank">
+${order ? '' : `<p class="thanks">${quote ? 'Будем рады сотрудничеству!' : 'Спасибо за заказ!'}</p>`}
+<div class="bottom">
+  ${invoice ? `<div><h2>Платёжные реквизиты</h2><div class="pay"><div><dl class="bank">
       <dt>Получатель</dt><dd>${e(seller.name)}</dd>
       <dt>ИНН${seller.kpp ? ' / КПП' : ''}</dt><dd>${e(seller.inn)}${seller.kpp ? ' / ' + e(seller.kpp) : ''}</dd>
       <dt>Р/с</dt><dd>${e(seller.account)}</dd>
       <dt>Банк</dt><dd>${e(seller.bank)}</dd>
       <dt>БИК</dt><dd>${e(seller.bik)}</dd>
       <dt>К/с</dt><dd>${e(seller.ks)}</dd>
-    </dl><figure class="qr">${payQr(seller, total, purpose)}<figcaption>Сканируйте QR для оплаты</figcaption></figure></div>
-  </div>
-  <div class="terms"><h2>Условия:</h2><ol>
-    <li>Оплата банковским переводом по реквизитам или по QR-коду в приложении банка.</li>
-    <li>Назначение платежа: ${e(purpose)}</li>
-    <li>Цены указаны в рублях${seller.vatRate ? `, НДС ${seller.vatRate}% включён` : ''}.</li>
-  </ol></div>
-</div>` : quote ? `<div class="bottom">
-  <div class="big"><h2>Условия</h2><small>[КП № ${e(no)}]<br>[от ${ruDate(date)}]</small></div>
-  <div class="terms"><p>Предложение действительно до ${until} Цены указаны в рублях${seller.vatRate ? ' с НДС' : ''}.</p></div>
-</div>` : ''}
-<div class="sign"><span>[${signer[0]}]</span><i></i><span>[${e(signer[1])}]</span></div>
-<div class="foot"><span>[${e(seller.name)}]</span><span>[${e(seller.address)}]</span><span>[${req}]</span><span>[Тел. ${e(seller.phone)}]<br>[aqueduto.ru]</span></div>
+    </dl><p class="purpose">Назначение платежа: ${e(purpose)}</p></div>
+    <figure class="qr">${payQr(seller, total, purpose)}<figcaption>QR для оплаты</figcaption></figure></div></div>`
+  : quote ? `<div><h2>Условия</h2><p class="purpose">Предложение действительно до ${until} Цены указаны в рублях${seller.vatRate ? ' с НДС' : ''}.</p></div>` : '<div></div>'}
+  <div class="biz"><img src="brand/amana-wordmark.svg" alt="Amana Group">${e(seller.name)}<br>${req}<br>${e(seller.address)}<br>Тел. ${e(seller.phone)} · amanagroup.org</div>
+</div>
 </div>
 </body></html>`;
 }
