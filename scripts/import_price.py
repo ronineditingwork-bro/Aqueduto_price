@@ -122,8 +122,16 @@ def main(path):
             src = max(pal_cells.get((n, 1), []), default=(0, None))[1]
             im = src and open_image(z, src)
             if im:
-                s = min(im.size)
-                im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((96, 96), Image.LANCZOS)
+                # образец — шарик (керамика) или панель термостата (металл): берём середину без белых полей, это чистый цвет
+                im = im.crop(ImageChops.difference(im, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 14 else 0).getbbox() or (0, 0, *im.size))
+                s = min(im.size) // 2
+                core = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2))
+                # медиана цвета (гравировка «40°» на панели не мешает) и лёгкий блик, как у металла и глазури
+                px = sorted(core.getdata(), key=sum)
+                base = px[len(px) // 2]
+                g = Image.linear_gradient("L")
+                im = ImageChops.add(g, g.transpose(Image.Transpose.ROTATE_90).transpose(Image.Transpose.FLIP_LEFT_RIGHT), scale=2.0).resize((96, 96))  # диагональ: светлее слева сверху
+                im = Image.merge("RGB", [im.point(lambda v, c=c: max(0, min(255, round(c * (1.12 - v / 255 * 0.24))))) for c in base])
                 swatch = f"img/color-{code}.webp"
                 im.save(WWW / swatch, "WEBP", quality=85)
             colors[code] = {"code": code, "name": name, "type": clean(r[4]), "swatch": swatch}
