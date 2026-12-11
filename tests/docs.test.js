@@ -22,14 +22,16 @@ test('rubToWords', () => {
   assert.strictEqual(rubToWords(17800), 'Семнадцать тысяч восемьсот рублей 00 копеек');
 });
 
-test('invoice from ИП Ненашев: AQ number, bank requisites, VAT 22%, escaped names, logo', () => {
+test('invoice from ИП Ненашев: AQ number, bank requisites, VAT 22%, escaped names, [AQUEDUTO]', () => {
   const h = buildDoc({ kind: 'invoice', seller: nenashev, lines, no: 'AQ-000001', date: '2026-12-11', opts: { photos: true, arts: true } });
-  assert.match(h, /Счёт на оплату<span>№ AQ-000001 от 11 декабря 2026/);
+  assert.match(h, /<h1>Счёт на оплату<\/h1>/);
+  assert.match(h, /\[№ AQ-000001\][\s\S]*\[11 декабря 2026 г\.\]|\[11 декабря 2026 г\.\][\s\S]*\[№ AQ-000001\]/);
   assert.match(h, /044525411/);
   assert.match(h, /НДС 22%<\/dt><dd>3\s209,84/);
   assert.match(h, /ОГРНИП 318237500031935/);
   assert.match(h, /хром &lt;b&gt;/);
-  assert.match(h, /<img src="logo.png" alt="Aqueduto">/);
+  assert.match(h, /<div class="brand">\[AQUEDUTO\]<\/div>/);
+  assert.match(h, /print-color-adjust: exact/, 'lime sheet is printed');
 });
 
 test('invoice from ИП Плешков: no VAT', () => {
@@ -42,7 +44,9 @@ test('invoice from ИП Плешков: no VAT', () => {
 
 test('quote has no bank block and shows validity date', () => {
   const h = buildDoc({ kind: 'quote', seller: nenashev, lines, no: 3, date: '2026-12-11', validDays: 14, opts: { photos: false } });
-  assert.match(h, /Коммерческое предложение<span>№ 3 от 11 декабря 2026/);
+  assert.match(h, /<h1>Коммерческое предложение<\/h1>/);
+  assert.match(h, /\[№ 3\]/);
+  assert.match(h, /\[Действительно до 25 декабря 2026 г\.\]/);
   assert.doesNotMatch(h, /БИК/);
   assert.match(h, /действительно до 25 декабря 2026 г\. Цены/);
   assert.doesNotMatch(h, /<td class="ph">/);
@@ -70,7 +74,8 @@ test('cp1251 matches the Windows-1251 table', () => {
 
 test('purchase request: purchaser, articles, quantities, pictures; no prices or bank block', () => {
   const h = buildDoc({ kind: 'order', seller: pleshkov, lines, no: 5, date: '2026-12-11', opts: { photos: true, arts: false } });
-  assert.match(h, /Заявка на закупку<span>№ 5 от 11 декабря 2026/);
+  assert.match(h, /<h1>Заявка на закупку<\/h1>/);
+  assert.match(h, /\[№ 5\]/);
   assert.match(h, /<h2>Заказчик<\/h2><div><b>ИП Плешков/);
   assert.match(h, /CAN0100/, 'article always shown');
   assert.match(h, /Всего наименований 1, количество 2/);

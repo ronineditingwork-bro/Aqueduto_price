@@ -127,12 +127,14 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   await p.click('#pdfBtn');
   await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
   const doc = await p.textContent('body');
-  assert.match(doc, /Коммерческое предложение№ 1 от/);
+  assert.match(doc, /Коммерческое предложение/);
+  assert.match(doc, /\[№ 1\]/);
   assert.match(doc, /ИНН 231293175004, ОГРНИП 318237500031935/);
   assert.match(doc, /Для\s*ООО «Клиент»/);
   assert.match(doc, /НДС 22%/);
-  const pics = await p.evaluate(() => [...document.querySelectorAll('td.ph img, .mark img')].map((i) => i.complete && i.naturalWidth > 0));
-  assert.deepEqual(pics, [true, true, true], 'logo and a picture for every line');
+  const pics = await p.evaluate(() => [...document.querySelectorAll('td.ph img')].map((i) => i.complete && i.naturalWidth > 0));
+  assert.deepEqual(pics, [true, true], 'a picture for every line');
+  assert.equal(await p.textContent('.brand'), '[AQUEDUTO]');
   await p.screenshot({ path: shot('quote'), fullPage: true });
 
   // счёт от ИП Плешкова: номер AQ-000001, без НДС, реквизиты Альфа-Банка, QR
@@ -143,7 +145,8 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   await p.click('#pdfBtn');
   await p.waitForURL(/doc\.html$/); await p.waitForSelector('h1');
   const inv = await p.textContent('body');
-  assert.match(inv, /Счёт на оплату№ AQ-000001 от/);
+  assert.match(inv, /Счёт на оплату/);
+  assert.match(inv, /\[№ AQ-000001\]/);
   assert.match(inv, /046015207/);
   assert.match(inv, /НДСне облагается/);
   assert.ok(await p.isVisible('figure.qr svg'), 'invoice: payment QR code');

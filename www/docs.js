@@ -30,13 +30,13 @@ const escHtml = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<
 
 const ruDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
 
-// Одна страница A4 (794 CSS px = A4 при 96 dpi) в стиле заводской проформы: шапка с маркой и реквизитами продавца,
-// сетка «номер / дата / срок», стороны сделки, таблица позиций на тонких линиях, разбивка НДС, платёжные реквизиты внизу.
-// kind 'invoice' — «Счёт на оплату» (с банковскими реквизитами и главным бухгалтером), 'quote' — «Коммерческое предложение».
+// Одна страница A4 (794 CSS px = A4 при 96 dpi) в стиле «Boring Studios»: лаймовый лист, огромная марка [AQUEDUTO],
+// поля в квадратных скобках, позиции на тонких линиях без рамок, итоги справа, внизу «Оплата» с реквизитами и QR, подвал в 4 колонки.
+// kind 'invoice' — «Счёт на оплату» (с банковскими реквизитами), 'quote' — «Коммерческое предложение», 'order' — «Заявка на закупку».
 // buyer: { name, inn, kpp, address, phone }; lines: { name, art, qty, unit, price, img }; opts: { photos, arts, toolbar }.
 // discount — скидка клиенту в %, на все позиции; НДС, сумма прописью и QR-код считаются от суммы со скидкой.
 function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, no, date, validDays = 14, discount = 0, opts = {} }) {
-  const e = escHtml, quote = kind === 'quote', order = kind === 'order'; // order — заявка на закупку: без цен, seller — кто закупает
+  const e = escHtml, quote = kind === 'quote', order = kind === 'order', invoice = !quote && !order; // order — без цен, seller — кто закупает
   const d = Math.min(Math.max(+discount || 0, 0), 99.99);
   const full = (l) => Math.round(l.qty * l.price * 100) / 100;
   const net = (l) => Math.round(l.qty * l.price * (100 - d)) / 100;  // сумма строки со скидкой, до копеек
@@ -45,111 +45,119 @@ function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, n
   const vat = seller.vatRate ? Math.round(total * seller.vatRate / (100 + seller.vatRate) * 100) / 100 : 0;
   const docName = order ? 'Заявка на закупку' : quote ? 'Коммерческое предложение' : 'Счёт на оплату';
   const title = `${docName} № ${e(no)} от ${ruDate(date)}`;
-  const until = new Date(date + 'T00:00:00'); until.setDate(until.getDate() + (+validDays || 0));
+  const until = ruDate((() => { const u = new Date(date + 'T00:00:00'); u.setDate(u.getDate() + (+validDays || 0)); return u.toLocaleDateString('sv'); })());
   const req = seller.kpp ? `ИНН ${e(seller.inn)}, КПП ${e(seller.kpp)}, ОГРН ${e(seller.ogrn)}` : `ИНН ${e(seller.inn)}, ОГРНИП ${e(seller.ogrn)}`;
   const buyerLines = [buyer.name && `<b>${e(buyer.name)}</b>`, [buyer.inn && 'ИНН ' + e(buyer.inn), buyer.kpp && 'КПП ' + e(buyer.kpp)].filter(Boolean).join(', '),
     buyer.address && e(buyer.address), buyer.phone && 'Тел.: ' + e(buyer.phone)].filter(Boolean).join('<br>') || '—';
-  const cols = 5 + (opts.photos ? 1 : 0) + (opts.arts ? 1 : 0);
   const qtyTotal = lines.reduce((s, l) => s + l.qty, 0);
-  const rows = order ? lines.map((l, i) => `<tr>
-    <td class="c">${i + 1}</td>
-    ${opts.photos ? `<td class="ph">${l.img ? `<img src="${e(l.img)}" alt="">` : ''}</td>` : ''}
-    <td class="art">${e(l.art || '')}</td>
-    <td>${e(l.name)}</td>
-    <td class="r">${l.qty}&nbsp;${e(l.unit || 'шт')}</td></tr>`).join('') : lines.map((l, i) => `<tr>
-    <td class="c">${i + 1}</td>
-    ${opts.photos ? `<td class="ph">${l.img ? `<img src="${e(l.img)}" alt="">` : ''}</td>` : ''}
-    ${opts.arts ? `<td class="art">${e(l.art || '')}</td>` : ''}
-    <td>${e(l.name)}</td>
-    <td class="r">${l.qty}&nbsp;${e(l.unit || 'шт')}</td>
-    <td class="r">${money(l.price)}</td>
-    ${d ? `<td class="r">${String(d).replace('.', ',')}%</td>` : ''}
-    <td class="r">${money(net(l))}</td></tr>`).join('');
+  const art = (l) => (opts.arts || order) && l.art ? `<span class="sub">Артикул ${e(l.art)}</span>` : '';
+  const pic = (l) => opts.photos ? `<td class="ph">${l.img ? `<img src="${e(l.img)}" alt="">` : ''}</td>` : '';
+  const rows = lines.map((l, i) => `<tr>
+    <td class="c">${i + 1}</td>${pic(l)}
+    <td><b>${e(l.name)}</b>${art(l)}</td>
+    <td class="r">${l.qty}&nbsp;${e(l.unit || 'шт')}</td>${order ? '' : `
+    <td class="r">${money(l.price)}</td>${d ? `
+    <td class="r">${String(d).replace('.', ',')}%</td>` : ''}
+    <td class="r">${money(net(l))}</td>`}</tr>`).join('');
   const purpose = `Оплата по счёту № ${no} от ${ruDate(date)}${seller.vatRate ? `, в том числе НДС ${seller.vatRate}% ${money(vat)} руб.` : ', НДС не облагается.'}`;
-  const meta = order ? [['Позиций', lines.length], ['Всего, шт', qtyTotal]]
-    : [quote ? ['Действительно до', ruDate(until.toLocaleDateString('sv'))] : null, ['Валюта', 'RUB, российский рубль'], ['НДС', seller.vatRate ? `${seller.vatRate}%, включён в цены` : 'не облагается']].filter(Boolean);
-  const sign = seller.director ? `<div><span>Руководитель</span><i></i><span>${e(seller.director)}</span></div>${quote || order ? '' : `<div><span>Главный бухгалтер</span><i></i><span>${e(seller.director)}</span></div>`}`
-    : `<div><span>Индивидуальный предприниматель</span><i></i><span>${e(seller.short)}</span></div>`;
+  const subject = order ? `Позиций ${lines.length}, всего ${qtyTotal}` : quote ? `Действительно до ${until}` : seller.vatRate ? `НДС ${seller.vatRate}%, включён в цены` : 'НДС не облагается';
+  const signer = order ? ['Заказчик', seller.director || seller.short] : seller.director ? ['Руководитель', seller.director] : ['Индивидуальный предприниматель', seller.short];
   return `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=794"><title>${title}</title><style>
   @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0400-045F, U+2116; }
   @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-02FF, U+20A0-20C0; }
   @font-face { font-family: "Inter"; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; }
-  body { font: 9pt/1.4 "Inter", Arial, sans-serif; font-feature-settings: "tnum" 1; color: #171717; margin: 0; padding: 26px 42px 18px; width: 794px; background: #fff; }
-  .muted { color: #6b6b6b; }
-  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 12px; border-bottom: 2px solid #171717; }
-  .mark img { height: 30px; display: block; }
-  .mark small { display: block; font-size: 7.5pt; letter-spacing: .04em; text-transform: uppercase; color: #6b6b6b; margin-top: 8px; }
-  .from { text-align: right; font-size: 8pt; line-height: 1.5; color: #6b6b6b; max-width: 360px; } .from b { color: #171717; font-size: 9pt; }
-  .head { display: grid; grid-template-columns: 1fr 250px; gap: 28px; align-items: end; margin: 14px 0 12px; }
-  h1 { font-size: 17pt; font-weight: 600; letter-spacing: -.015em; line-height: 1.1; margin: 0; } h1 span { display: block; font-size: 11pt; font-weight: 500; color: #6b6b6b; letter-spacing: 0; margin-top: 5px; }
-  .meta { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; font-size: 8.5pt; } .meta dt { color: #6b6b6b; } .meta dd { margin: 0; text-align: right; font-weight: 500; }
-  .parties { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 14px; }
-  .parties h2, .bank h2, .terms h2 { font-size: 7.5pt; font-weight: 600; color: #6b6b6b; letter-spacing: .03em; margin: 0 0 6px; padding-bottom: 5px; border-bottom: 1px solid #d6d6d6; }
-  .parties div { font-size: 8.5pt; line-height: 1.45; }
-  .comment { margin: 0 0 12px; padding: 10px 14px; background: #f1f1f1; font-size: 9pt; }
-  table.items { width: 100%; border-collapse: collapse; }
-  .items th { font-size: 7.5pt; font-weight: 600; color: #6b6b6b; text-align: left; padding: 5px 6px; background: #f1f1f1; border-top: 1px solid #171717; border-bottom: 1px solid #d6d6d6; }
-  .items td { padding: 3px 6px; border-bottom: 1px solid #d6d6d6; vertical-align: middle; font-size: 8.5pt; line-height: 1.3; }
+  /* лист печатается целиком лаймовым: цвет фона в PDF включаем явно */
+  html { background: #D4F171; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font: 700 8.5pt/1.3 "Inter", Arial, sans-serif; font-feature-settings: "tnum" 1; letter-spacing: -.01em; color: #111; margin: 0; width: 794px; background: #D4F171; }
+  .page { min-height: 1123px; padding: 40px 40px 24px; display: flex; flex-direction: column; }
+  .brand { font-size: 121px; font-weight: 800; letter-spacing: -.06em; line-height: .85; text-align: center; white-space: nowrap; margin: 0 -6px; }
+  .head { display: grid; grid-template-columns: .9fr .9fr 1.4fr; gap: 20px; align-items: end; margin-top: 48px; padding-bottom: 10px; border-bottom: 1px solid #111; }
+  .head b { display: block; font-size: 11.5pt; line-height: 1.2; letter-spacing: -.02em; }
+  h1 { margin: 0; text-align: right; font-size: ${invoice ? 31 : 22}pt; font-weight: 800; line-height: .95; letter-spacing: -.045em; text-transform: uppercase; }
+  .parties { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 12px 0 6px; font-size: 7.5pt; line-height: 1.35; }
+  .parties h2, .terms h2, .sum h2 { font-size: 7.5pt; font-weight: 800; text-transform: uppercase; margin: 0 0 3px; }
+  .parties h2::before, .parties h2::after { content: "["; } .parties h2::after { content: "]"; }
+  .comment { margin: 8px 0 4px; font-size: 9pt; }
+  table.items { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  .items th { font-size: 6.5pt; font-weight: 800; text-transform: uppercase; text-align: left; padding: 0 6px 5px; border-bottom: 1px solid #111; }
+  .items td { padding: 6px 6px 3px; vertical-align: top; font-size: 8.5pt; line-height: 1.25; }
   .items tr { break-inside: avoid; } .items thead { display: table-header-group; }
-  .items .r { text-align: right; white-space: nowrap; } .items th.r { text-align: right; } .items .c { text-align: center; color: #6b6b6b; width: 26px; }
-  .items .art { white-space: nowrap; color: #6b6b6b; font-size: 8.5pt; }
-  .ph { width: ${quote || order ? 62 : 50}px; padding: 3px !important; } .ph img { width: ${quote || order ? 52 : 38}px; height: ${quote || order ? 52 : 38}px; object-fit: contain; display: block; margin: auto; filter: brightness(1.1135); } /* фото залиты серым панели (229), 255/229 возвращает белый фон */
-  .sum { display: grid; grid-template-columns: 1fr 300px; gap: 28px; margin-top: 8px; align-items: start; break-inside: avoid; }
-  .words { font-size: 8.5pt; } .words b { display: block; font-weight: 500; color: #171717; margin-top: 2px; }
-  .tot { display: grid; grid-template-columns: 1fr auto; row-gap: 2px; font-size: 9pt; } .tot dt { padding-right: 16px; } .tot dd { margin: 0; text-align: right; white-space: nowrap; }
-  .tot .grand { font-size: 12.5pt; font-weight: 650; padding-top: 6px; margin-top: 3px; border-top: 2px solid #171717; }
-  .terms, .bank { margin-top: 10px; font-size: 8.5pt; break-inside: avoid; }
-  /* реквизиты слева списком, QR отдельной колонкой справа — ничего не наезжает */
-  .pay { display: grid; grid-template-columns: 1fr 124px; gap: 28px; align-items: start; }
-  .qr { margin: 0; text-align: center; } .qr svg { width: 124px; height: 124px; display: block; margin: 0 auto; }
-  .qr figcaption { font-size: 7pt; color: #6b6b6b; margin-top: 3px; line-height: 1.3; }
-  .bank dl { display: grid; grid-template-columns: 120px 1fr; gap: 3px 14px; margin: 0; } .bank dt { color: #6b6b6b; } .bank dd { margin: 0; }
-  /* подписи в одну строку: руководитель и бухгалтер рядом */
-  .sign { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; font-size: 8.5pt; break-inside: avoid; }
-  .sign div { display: grid; grid-template-columns: auto minmax(60px, 1fr) auto; gap: 8px; align-items: end; } .sign i { border-bottom: 1px solid #171717; height: 14px; }
-  .foot { margin-top: 12px; padding-top: 5px; border-top: 1px solid #d6d6d6; font-size: 7.5pt; color: #6b6b6b; display: flex; justify-content: space-between; }
-  .bar { position: sticky; top: 0; display: flex; gap: 10px; margin: -26px -42px 20px; padding: 14px 42px; background: #171717; }
-  .bar button { font: 600 17px "Inter", Arial, sans-serif; border: 0; border-radius: 24px; padding: 12px 22px; background: #fff; color: #171717; }
-  .bar button + button { background: #E7E7E7; color: #171717; }
+  .items .r { text-align: right; white-space: nowrap; } .items th.r { text-align: right; } .items .c { width: 22px; padding-left: 0; }
+  .items .sub { display: block; padding-left: 26px; font-size: 7.5pt; margin-top: 2px; }
+  /* фото — на белом квадрате, чтобы лаймовый лист не красил товар: фото залиты серым панели (229), 255/229 возвращает белый фон */
+  .ph { width: ${quote || order ? 58 : 46}px; padding: 3px 4px 2px 0 !important; } .ph img { width: ${quote || order ? 52 : 40}px; height: ${quote || order ? 52 : 40}px; object-fit: contain; display: block; padding: 2px; border-radius: 4px; background: #fff; filter: brightness(1.1135); }
+  .sum { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 26px; break-inside: avoid; }
+  .words { font-size: 7.5pt; line-height: 1.35; } .words b { display: block; font-size: 8.5pt; margin-top: 3px; }
+  .tot { display: grid; grid-template-columns: 1fr auto; row-gap: 1px; margin: 0; font-size: 8.5pt; text-transform: uppercase; } .tot dt { font-weight: 800; } .tot dt::after { content: ":"; } .tot dd { margin: 0; text-align: right; white-space: nowrap; font-weight: 800; }
+  .tot .grand { margin-top: 8px; font-size: 10pt; }
+  .fill { flex: 1; min-height: 24px; }
+  .bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-top: 12px; border-top: 1px solid #111; break-inside: avoid; }
+  .big { display: flex; align-items: flex-start; gap: 10px; }
+  .big h2 { margin: 0; font-size: 27pt; font-weight: 800; letter-spacing: -.045em; line-height: .9; text-transform: uppercase; }
+  .big small { font-size: 6.5pt; line-height: 1.3; text-transform: uppercase; }
+  .pay { display: grid; grid-template-columns: 1fr 100px; gap: 12px; margin-top: 10px; align-items: start; }
+  .bank { display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; margin: 0; font-size: 7pt; line-height: 1.3; text-transform: uppercase; }
+  .bank dt::before { content: "["; } .bank dd { margin: 0; } .bank dd::after { content: "]"; }
+  .qr { margin: 0; text-align: center; } .qr svg { width: 100px; height: 100px; display: block; }
+  .qr figcaption { font-size: 6.5pt; font-weight: 800; text-transform: uppercase; margin-top: 3px; }
+  .terms { font-size: 6.5pt; line-height: 1.35; font-weight: 600; } .terms ol { margin: 0; padding-left: 12px; } .terms p { margin: 3px 0 0; }
+  .sign { display: flex; gap: 10px; align-items: end; margin-top: 18px; font-size: 7.5pt; text-transform: uppercase; break-inside: avoid; }
+  .sign i { flex: 0 0 160px; border-bottom: 1px solid #111; height: 12px; }
+  .foot { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 14px; padding-top: 6px; border-top: 1px solid #111; font-size: 6pt; line-height: 1.35; text-transform: uppercase; }
+  .bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 10px; padding: 14px 40px; background: #111; }
+  .bar button { font: 600 17px "Inter", Arial, sans-serif; border: 0; border-radius: 24px; padding: 12px 22px; background: #D4F171; color: #111; }
+  .bar button + button { background: #fff; }
   @media print { .bar { display: none; } }
 </style></head><body>${opts.toolbar ? `<div class="bar"><button onclick="history.back()">Назад</button><button onclick="print()">Сохранить PDF / Поделиться</button></div>` : ''}
-<div class="top">
-  <div class="mark"><img src="logo.png" alt="Aqueduto"><small>Сантехника и аксессуары для ванной комнаты</small></div>
-  <div class="from"><b>${e(seller.name)}</b><br>Тел.: ${e(seller.phone)}</div>
-</div>
+<div class="page">
+<div class="brand">[AQUEDUTO]</div>
 <div class="head">
-  <h1>${docName}<span>№ ${e(no)} от ${ruDate(date)}</span></h1>
-  <dl class="meta">${meta.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+  <div><b>[${ruDate(date)}]</b><b>[${e(order ? seller.short : buyer.name || 'Клиент')}]</b></div>
+  <div><b>[№ ${e(no)}]</b><b>[${subject}]</b></div>
+  <h1>${docName}</h1>
 </div>
 <div class="parties">
   <section><h2>${order ? 'Заказчик' : 'Поставщик'}</h2><div><b>${e(seller.name)}</b><br>${req}<br>${e(seller.address)}<br>Тел.: ${e(seller.phone)}</div></section>
   ${order ? '' : `<section><h2>${quote ? 'Для' : 'Покупатель'}</h2><div>${buyerLines}</div></section>`}
 </div>
-${comment ? `<div class="comment">${e(comment).replace(/\n/g, '<br>')}</div>` : ''}
-<table class="items"><thead><tr><th class="c">№</th>${opts.photos ? '<th></th>' : ''}${opts.arts || order ? '<th>Артикул</th>' : ''}<th>Наименование</th><th class="r">Кол-во</th>${order ? '' : `<th class="r">Цена, ₽</th>${d ? '<th class="r">Скидка</th>' : ''}<th class="r">Сумма, ₽</th>`}</tr></thead>
+${comment ? `<div class="comment">[${e(comment).replace(/\n/g, '<br>')}]</div>` : ''}
+<table class="items"><thead><tr><th class="c">№</th>${opts.photos ? '<th></th>' : ''}<th>Наименование</th><th class="r">Кол-во</th>${order ? '' : `<th class="r">Цена, ₽</th>${d ? '<th class="r">Скидка</th>' : ''}<th class="r">Сумма, ₽</th>`}</tr></thead>
 <tbody>${rows}</tbody></table>
-${order ? `<div class="sum"><div class="words muted">Всего наименований ${lines.length}, количество ${qtyTotal}</div></div>` : `<div class="sum">
-  <div class="words muted">Всего наименований ${lines.length}, на сумму ${money(total)} руб.<b>${rubToWords(total)}</b></div>
+${order ? `<div class="sum"><div class="words">Всего наименований ${lines.length}, количество ${qtyTotal}</div></div>` : `<div class="sum">
+  <div class="words">Всего наименований ${lines.length}, на сумму ${money(total)} руб.<b>${rubToWords(total)}</b></div>
   <dl class="tot">
     ${d ? `<dt>Сумма без скидки</dt><dd>${money(gross)}</dd><dt>Скидка ${String(d).replace('.', ',')}%</dt><dd>−${money(Math.round((gross - total) * 100) / 100)}</dd>` : ''}
     ${seller.vatRate ? `<dt>Сумма без НДС</dt><dd>${money(total - vat)}</dd><dt>НДС ${seller.vatRate}%</dt><dd>${money(vat)}</dd>` : `<dt>НДС</dt><dd>не облагается</dd>`}
     <dt class="grand">${quote ? 'Итого' : 'Итого к оплате'}, ₽</dt><dd class="grand">${money(total)}</dd>
   </dl>
 </div>`}
-${order ? '' : quote ? `<div class="terms"><h2>Условия</h2>Предложение действительно до ${ruDate(until.toLocaleDateString('sv'))} Цены указаны в рублях${seller.vatRate ? ' с НДС' : ''}.</div>`
-  : `<div class="bank"><h2>Платёжные реквизиты</h2><div class="pay"><dl>
-    <dt>Получатель</dt><dd>${e(seller.name)}</dd>
-    <dt>ИНН / КПП</dt><dd>${e(seller.inn)}${seller.kpp ? ' / ' + e(seller.kpp) : ''}</dd>
-    <dt>Расчётный счёт</dt><dd>${e(seller.account)}</dd>
-    <dt>Банк</dt><dd>${e(seller.bank)}</dd>
-    <dt>БИК</dt><dd>${e(seller.bik)}</dd>
-    <dt>Корр. счёт</dt><dd>${e(seller.ks)}</dd>
-  </dl><figure class="qr">${payQr(seller, total, purpose)}<figcaption>Оплата по QR-коду в приложении банка</figcaption></figure></div>
-  <p class="muted" style="margin:8px 0 0">Назначение платежа: ${e(purpose)}</p></div>`}
-<div class="sign">${order ? `<div><span>Заказчик</span><i></i><span>${e(seller.director || seller.short)}</span></div>` : sign}</div>
-<div class="foot"><span>${e(seller.name)}, ${req}</span><span>${docName} № ${e(no)}</span></div>
+<div class="fill"></div>
+${invoice ? `<div class="bottom">
+  <div>
+    <div class="big"><h2>Оплата</h2><small>[Счёт № ${e(no)}]<br>[от ${ruDate(date)}]</small></div>
+    <div class="pay"><dl class="bank">
+      <dt>Получатель</dt><dd>${e(seller.name)}</dd>
+      <dt>ИНН${seller.kpp ? ' / КПП' : ''}</dt><dd>${e(seller.inn)}${seller.kpp ? ' / ' + e(seller.kpp) : ''}</dd>
+      <dt>Р/с</dt><dd>${e(seller.account)}</dd>
+      <dt>Банк</dt><dd>${e(seller.bank)}</dd>
+      <dt>БИК</dt><dd>${e(seller.bik)}</dd>
+      <dt>К/с</dt><dd>${e(seller.ks)}</dd>
+    </dl><figure class="qr">${payQr(seller, total, purpose)}<figcaption>Сканируйте QR для оплаты</figcaption></figure></div>
+  </div>
+  <div class="terms"><h2>Условия:</h2><ol>
+    <li>Оплата банковским переводом по реквизитам или по QR-коду в приложении банка.</li>
+    <li>Назначение платежа: ${e(purpose)}</li>
+    <li>Цены указаны в рублях${seller.vatRate ? `, НДС ${seller.vatRate}% включён` : ''}.</li>
+  </ol></div>
+</div>` : quote ? `<div class="bottom">
+  <div class="big"><h2>Условия</h2><small>[КП № ${e(no)}]<br>[от ${ruDate(date)}]</small></div>
+  <div class="terms"><p>Предложение действительно до ${until} Цены указаны в рублях${seller.vatRate ? ' с НДС' : ''}.</p></div>
+</div>` : ''}
+<div class="sign"><span>[${signer[0]}]</span><i></i><span>[${e(signer[1])}]</span></div>
+<div class="foot"><span>[${e(seller.name)}]</span><span>[${e(seller.address)}]</span><span>[${req}]</span><span>[Тел. ${e(seller.phone)}]<br>[aqueduto.ru]</span></div>
+</div>
 </body></html>`;
 }
 
