@@ -8,7 +8,7 @@ on:
     paths-ignore: [www/stock.js] # остатки приложение берёт из репозитория само, пересобирать APK не нужно
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write # ветка apk с готовым файлом
   pages: write
   id-token: write
 concurrency:
@@ -33,6 +33,13 @@ jobs:
           mv app/build/outputs/apk/debug/app-debug.apk _site/Aqueduto.apk
       - uses: actions/upload-artifact@v4
         with: { name: Aqueduto-apk, path: _site/Aqueduto.apk }
+      # готовый APK в отдельной ветке apk (одна коммит-версия, перезаписывается): ссылка не истекает, как у артефакта
+      - name: Branch apk
+        run: |
+          cd _site && mkdir ../apk && cp Aqueduto.apk ../apk/ && cd ../apk
+          git init -q -b apk && git add Aqueduto.apk
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "APK ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apk
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
   deploy:
