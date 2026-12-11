@@ -44,11 +44,11 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
-        final int white = Color.rgb(0xE7, 0xE7, 0xE7); // same grey as the app background and header
+        final int white = Color.rgb(0xFA, 0xFA, 0xFA); // same as the light frame around the panels (--page in styles.css)
         WebView.enableSlowWholeDocumentDraw(); // lets the invoice WebView draw its whole page into the PDF; must precede any WebView
         web = new WebView(this);
         web.setBackgroundColor(white);
-        // Android 15 draws apps edge-to-edge: grey strips under the status bar and the
+        // Android 15 draws apps edge-to-edge: light strips under the status bar and the
         // navigation bar / keyboard, page in between.
         final LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
@@ -70,7 +70,7 @@ public class MainActivity extends Activity {
                 root.setPadding(bars.left, 0, bars.right, 0);
                 return WindowInsets.CONSUMED;
             });
-            // dark status-bar and navigation icons on light grey
+            // dark status-bar and navigation icons on the light frame
             int dark = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
             getWindow().getInsetsController().setSystemBarsAppearance(dark, dark);
         }

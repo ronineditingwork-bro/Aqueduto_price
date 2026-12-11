@@ -3,7 +3,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва, хром, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqds599t.webp"
+   "img/site/aqds599t-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqds599t-shot3.webp",
+   "img/site/aqds599t-shot4.webp",
+   "img/site/aqds599t-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -17,7 +23,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, хром, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd006.webp"
+   "img/site/aqdsd006-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd006-shot4.webp",
+   "img/site/aqdsd006-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -31,7 +43,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, белый глянцевый, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd005.webp"
+   "img/site/aqdsd005-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd005-shot4.webp",
+   "img/site/aqdsd006-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -45,7 +63,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, черный матовый, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd007.webp"
+   "img/site/aqdsd007-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd007-shot4.webp",
+   "img/site/aqdsd006-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -59,7 +83,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, хром, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd008.webp"
+   "img/site/aqdsd008-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd008-shot4.webp",
+   "img/site/aqdsd008-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -73,7 +103,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, белый глянцевый, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd009.webp"
+   "img/site/aqdsd009-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd009-shot4.webp",
+   "img/site/aqdsd008-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -87,7 +123,13 @@ window.CATALOG = {
   "title": "AQD комплект: ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, черный матовый, ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "",
   "images": [
-   "img/aqdsd010.webp"
+   "img/site/aqdsd010-shot1.webp",
+   "img/site/aqds599t-shot2.webp",
+   "img/site/aqdsd006-shot3.webp",
+   "img/site/aqdsd010-shot4.webp",
+   "img/site/aqdsd008-shot5.webp",
+   "img/site/aqds599t-shot6.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [],
@@ -101,7 +143,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds381s.webp"
+   "img/site/aqds381s-shot1.webp",
+   "img/site/aqds381s-shot2.webp",
+   "img/site/aqds381s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds381s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -118,7 +173,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds382s.webp"
+   "img/site/aqds382s-shot1.webp",
+   "img/site/aqds382s-shot2.webp",
+   "img/site/aqds382s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds382s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -135,7 +203,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds383s.webp"
+   "img/site/aqds383s-shot1.webp",
+   "img/site/aqds383s-shot2.webp",
+   "img/site/aqds383s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds383s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -152,7 +233,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds384s.webp"
+   "img/site/aqds384s-shot1.webp",
+   "img/site/aqds384s-shot2.webp",
+   "img/site/aqds384s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds384s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -169,7 +263,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds385s.webp"
+   "img/site/aqds385s-shot1.webp",
+   "img/site/aqds385s-shot2.webp",
+   "img/site/aqds385s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds385s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -186,7 +293,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds386s.webp"
+   "img/site/aqds386s-shot1.webp",
+   "img/site/aqds386s-shot2.webp",
+   "img/site/aqds386s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds386s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -203,7 +323,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds387s.webp"
+   "img/site/aqds387s-shot1.webp",
+   "img/site/aqds381s-shot2.webp",
+   "img/site/aqds381s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds387s-shot6.webp",
+   "img/site/aqds387s-shot7.webp",
+   "img/site/aqds387s-shot8.webp",
+   "img/site/aqds381s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -221,7 +356,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds388s.webp"
+   "img/site/aqds388s-shot1.webp",
+   "img/site/aqds382s-shot2.webp",
+   "img/site/aqds382s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds388s-shot6.webp",
+   "img/site/aqds388s-shot7.webp",
+   "img/site/aqds388s-shot8.webp",
+   "img/site/aqds382s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -239,7 +389,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds389s.webp"
+   "img/site/aqds389s-shot1.webp",
+   "img/site/aqds383s-shot2.webp",
+   "img/site/aqds383s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds389s-shot6.webp",
+   "img/site/aqds389s-shot7.webp",
+   "img/site/aqds389s-shot8.webp",
+   "img/site/aqds383s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -257,7 +422,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds390s.webp"
+   "img/site/aqds390s-shot1.webp",
+   "img/site/aqds384s-shot2.webp",
+   "img/site/aqds384s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds387s-shot6.webp",
+   "img/site/aqds387s-shot7.webp",
+   "img/site/aqds387s-shot8.webp",
+   "img/site/aqds384s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -275,7 +455,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds391s.webp"
+   "img/site/aqds391s-shot1.webp",
+   "img/site/aqds385s-shot2.webp",
+   "img/site/aqds385s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds388s-shot6.webp",
+   "img/site/aqds388s-shot7.webp",
+   "img/site/aqds388s-shot8.webp",
+   "img/site/aqds385s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -293,7 +488,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds392s.webp"
+   "img/site/aqds392s-shot1.webp",
+   "img/site/aqds386s-shot2.webp",
+   "img/site/aqds386s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds389s-shot6.webp",
+   "img/site/aqds389s-shot7.webp",
+   "img/site/aqds389s-shot8.webp",
+   "img/site/aqds386s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -311,7 +521,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds600s.webp"
+   "img/site/aqds600s-shot1.webp",
+   "img/site/aqds381s-shot2.webp",
+   "img/site/aqds381s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -328,7 +551,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds601s.webp"
+   "img/site/aqds601s-shot1.webp",
+   "img/site/aqds382s-shot2.webp",
+   "img/site/aqds382s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -345,7 +581,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds602s.webp"
+   "img/site/aqds602s-shot1.webp",
+   "img/site/aqds383s-shot2.webp",
+   "img/site/aqds383s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds602s-shot9.webp",
+   "img/site/aqds602s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -362,7 +611,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds603s.webp"
+   "img/site/aqds603s-shot1.webp",
+   "img/site/aqds384s-shot2.webp",
+   "img/site/aqds384s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -379,7 +641,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds604s.webp"
+   "img/site/aqds604s-shot1.webp",
+   "img/site/aqds385s-shot2.webp",
+   "img/site/aqds385s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -396,7 +671,20 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds605s.webp"
+   "img/site/aqds605s-shot1.webp",
+   "img/site/aqds386s-shot2.webp",
+   "img/site/aqds386s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds602s-shot9.webp",
+   "img/site/aqds602s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [],
@@ -413,7 +701,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds606s.webp"
+   "img/site/aqds606s-shot1.webp",
+   "img/site/aqds381s-shot2.webp",
+   "img/site/aqds381s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds387s-shot6.webp",
+   "img/site/aqds387s-shot7.webp",
+   "img/site/aqds387s-shot8.webp",
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -431,7 +734,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds607s.webp"
+   "img/site/aqds607s-shot1.webp",
+   "img/site/aqds382s-shot2.webp",
+   "img/site/aqds382s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds388s-shot6.webp",
+   "img/site/aqds388s-shot7.webp",
+   "img/site/aqds388s-shot8.webp",
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -449,7 +767,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном круглый, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds608s.webp"
+   "img/site/aqds608s-shot1.webp",
+   "img/site/aqds383s-shot2.webp",
+   "img/site/aqds383s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds389s-shot6.webp",
+   "img/site/aqds389s-shot7.webp",
+   "img/site/aqds389s-shot8.webp",
+   "img/site/aqds602s-shot9.webp",
+   "img/site/aqds602s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -467,7 +800,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds609s.webp"
+   "img/site/aqds609s-shot1.webp",
+   "img/site/aqds384s-shot2.webp",
+   "img/site/aqds384s-shot3.webp",
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp",
+   "img/site/aqds387s-shot6.webp",
+   "img/site/aqds387s-shot7.webp",
+   "img/site/aqds387s-shot8.webp",
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -485,7 +833,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds610s.webp"
+   "img/site/aqds610s-shot1.webp",
+   "img/site/aqds385s-shot2.webp",
+   "img/site/aqds385s-shot3.webp",
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds388s-shot6.webp",
+   "img/site/aqds388s-shot7.webp",
+   "img/site/aqds388s-shot8.webp",
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -503,7 +866,22 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Верхний душ с кронштейном квадратный, Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 3 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds611s.webp"
+   "img/site/aqds611s-shot1.webp",
+   "img/site/aqds386s-shot2.webp",
+   "img/site/aqds386s-shot3.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp",
+   "img/site/aqds389s-shot6.webp",
+   "img/site/aqds389s-shot7.webp",
+   "img/site/aqds389s-shot8.webp",
+   "img/site/aqds602s-shot9.webp",
+   "img/site/aqds602s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -521,7 +899,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds612s.webp"
+   "img/site/aqds612s-shot1.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds381s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -537,7 +926,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds613s.webp"
+   "img/site/aqds613s-shot1.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds382s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -553,7 +953,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ круглый, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds614s.webp"
+   "img/site/aqds614s-shot1.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds383s-shot9.webp",
+   "img/site/aqds381s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -569,7 +980,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds615s.webp"
+   "img/site/aqds615s-shot1.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds384s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -585,7 +1007,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds616s.webp"
+   "img/site/aqds616s-shot1.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds385s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -601,7 +1034,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ квадратный, Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds617s.webp"
+   "img/site/aqds617s-shot1.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds386s-shot9.webp",
+   "img/site/aqds384s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -617,7 +1061,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, хром",
   "text": "",
   "images": [
-   "img/aqds618s.webp"
+   "img/site/aqds618s-shot1.webp",
+   "img/site/aqds381s-shot6.webp",
+   "img/site/aqds381s-shot7.webp",
+   "img/site/aqds381s-shot8.webp",
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds381s-shot13.webp",
+   "img/site/aqds381s-shot14.webp",
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -633,7 +1088,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/aqds619s.webp"
+   "img/site/aqds619s-shot1.webp",
+   "img/site/aqds382s-shot6.webp",
+   "img/site/aqds382s-shot7.webp",
+   "img/site/aqds382s-shot8.webp",
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds382s-shot13.webp",
+   "img/site/aqds382s-shot14.webp",
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -649,7 +1115,18 @@ window.CATALOG = {
   "title": "AQD комплект: CHUVA Ручной душ-\"палочка\", Душевой шланг, ACENO Смеситель термостатический скрытого монтажа для 2 потребителей, Излив для ванны, Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/aqds620s.webp"
+   "img/site/aqds620s-shot1.webp",
+   "img/site/aqds383s-shot6.webp",
+   "img/site/aqds383s-shot7.webp",
+   "img/site/aqds383s-shot8.webp",
+   "img/site/aqds602s-shot9.webp",
+   "img/site/aqds602s-shot10.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp",
+   "img/site/aqds383s-shot13.webp",
+   "img/site/aqds383s-shot14.webp",
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [],
@@ -665,8 +1142,20 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Унитаз подвесной 525*360 безободковый, сиденье c микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0110.webp",
-   "img/ovo0110-d.webp"
+   "img/site/ovo0110-shot1.webp",
+   "img/site/ovo0110-shot2.webp",
+   "img/site/ovo0110-shot3.webp",
+   "img/site/ovo0110-shot4.webp",
+   "img/site/ovo0110-shot5.webp",
+   "img/site/ovo0110-shot6.webp",
+   "img/site/ovo0110-shot7.webp",
+   "img/site/ovo0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovo0110-int1.webp",
+   "img/site/ovo0110-int2.webp",
+   "img/site/ovo0110-int3.webp",
+   "img/site/ovo0110-int4.webp",
+   "img/site/ovo0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -684,8 +1173,17 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0140.webp",
-   "img/ovo0140-d.webp"
+   "img/site/ovo0140-shot1.webp",
+   "img/site/ovo0140-shot2.webp",
+   "img/site/ovo0140-shot3.webp",
+   "img/site/ovo0140-shot4.webp",
+   "img/site/ovo0140-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovo0140-int1.webp",
+   "img/site/ovo0140-int2.webp",
+   "img/site/ovo0140-int3.webp",
+   "img/site/ovo0140-int4.webp",
+   "img/site/ovo0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -703,8 +1201,20 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0120.webp",
-   "img/ovo0120-d.webp"
+   "img/site/ovo0120-shot1.webp",
+   "img/site/ovo0120-shot2.webp",
+   "img/site/ovo0120-shot3.webp",
+   "img/site/ovo0120-shot4.webp",
+   "img/site/ovo0120-shot5.webp",
+   "img/site/ovo0120-shot6.webp",
+   "img/site/ovo0120-shot7.webp",
+   "img/site/ovo0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovo0120-int1.webp",
+   "img/site/ovo0120-int2.webp",
+   "img/site/ovo0120-int3.webp",
+   "img/site/ovo0120-int4.webp",
+   "img/site/ovo0120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -722,8 +1232,17 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0130.webp",
-   "img/ovo0130-d.webp"
+   "img/site/ovo0130-shot1.webp",
+   "img/site/ovo0130-shot2.webp",
+   "img/site/ovo0130-shot3.webp",
+   "img/site/ovo0130-shot4.webp",
+   "img/site/ovo0130-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovo0130-int1.webp",
+   "img/site/ovo0130-int2.webp",
+   "img/site/ovo0130-int3.webp",
+   "img/site/ovo0130-int4.webp",
+   "img/site/ovo0130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -741,8 +1260,15 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье c микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2110.webp",
-   "img/ovot2110-d.webp"
+   "img/site/ovot2110-shot1.webp",
+   "img/site/ovot2110-shot2.webp",
+   "img/site/ovot2110-shot3.webp",
+   "img/site/ovot2110-shot4.webp",
+   "img/site/ovot2110-shot5.webp",
+   "img/site/ovot2110-shot6.webp",
+   "img/site/ovot2110-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovot2110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -760,8 +1286,15 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2140.webp",
-   "img/ovot2140-d.webp"
+   "img/site/ovot2140-shot1.webp",
+   "img/site/ovot2140-shot2.webp",
+   "img/site/ovot2140-shot3.webp",
+   "img/site/ovot2140-shot4.webp",
+   "img/site/ovot2140-shot5.webp",
+   "img/site/ovot2140-shot6.webp",
+   "img/site/ovot2140-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -779,8 +1312,15 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2120.webp",
-   "img/ovot2120-d.webp"
+   "img/site/ovot2120-shot1.webp",
+   "img/site/ovot2120-shot2.webp",
+   "img/site/ovot2120-shot3.webp",
+   "img/site/ovot2120-shot4.webp",
+   "img/site/ovot2120-shot5.webp",
+   "img/site/ovot2120-shot6.webp",
+   "img/site/ovot2120-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovot2120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -798,8 +1338,12 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2130.webp",
-   "img/ovot2130-d.webp"
+   "img/site/ovot2130-shot1.webp",
+   "img/site/ovot2130-shot2.webp",
+   "img/site/ovot2130-shot3.webp",
+   "img/site/ovot2130-shot4.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovot2130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -817,8 +1361,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, темно-серый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2170.webp",
-   "img/ovot2170-d.webp"
+   "img/site/ovot2170-shot1.webp",
+   "img/site/ovot2170-shot2.webp",
+   "img/site/ovot2170-shot3.webp",
+   "img/site/ovot2170-shot4.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -836,8 +1383,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, песчаный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2169.webp",
-   "img/ovot2169-d.webp"
+   "img/site/ovot2169-shot1.webp",
+   "img/site/ovot2169-shot2.webp",
+   "img/site/ovot2169-shot3.webp",
+   "img/site/ovot2169-shot4.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -855,8 +1405,14 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, песчаный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2160.webp",
-   "img/ovot2160-d.webp"
+   "img/site/ovot2160-shot1.webp",
+   "img/site/ovot2160-shot2.webp",
+   "img/site/ovot2160-shot3.webp",
+   "img/site/ovot2160-shot4.webp",
+   "img/site/ovot2160-int1.webp",
+   "img/site/ovot2160-int2.webp",
+   "img/site/ovot2160-int3.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -874,8 +1430,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, мокка мусс матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2172.webp",
-   "img/ovot2172-d.webp"
+   "img/site/ovot2172-shot1.webp",
+   "img/site/ovot2172-shot2.webp",
+   "img/site/ovot2172-shot3.webp",
+   "img/site/ovot2172-shot4.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -893,8 +1452,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, изумрудный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2171.webp",
-   "img/ovot2171-d.webp"
+   "img/site/ovot2171-shot1.webp",
+   "img/site/ovot2171-shot2.webp",
+   "img/site/ovot2171-shot3.webp",
+   "img/site/ovot2171-shot4.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -912,8 +1474,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, бирюзовый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot2174.webp",
-   "img/ovot2174-d.webp"
+   "img/site/ovot2174-shot1.webp",
+   "img/site/ovot2174-shot2.webp",
+   "img/site/ovot2174-shot3.webp",
+   "img/site/ovot2174-shot4.webp",
+   "img/site/ovot2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -931,8 +1496,16 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо S / OVO Tornado S Унитаз подвесной 480*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovot0110.webp",
-   "img/ovot0110-d.webp"
+   "img/site/ovot0110-shot1.webp",
+   "img/site/ovot0110-shot2.webp",
+   "img/site/ovot0110-shot3.webp",
+   "img/site/ovot0110-shot4.webp",
+   "img/site/ovot0110-shot5.webp",
+   "img/site/ovot0110-shot6.webp",
+   "img/site/ovot0110-shot7.webp",
+   "img/site/ovo0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/ovot0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -950,8 +1523,15 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо Дейли / OVO Tornado Daily Унитаз подвесной 490*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/ovotd2210.webp",
-   "img/ovotd2210-d.webp"
+   "img/site/aqds599t-shot6.webp",
+   "img/site/ovotd2210-shot2.webp",
+   "img/site/ovotd2210-shot3.webp",
+   "img/site/ovotd2210-shot4.webp",
+   "img/site/ovotd2210-shot5.webp",
+   "img/site/ovotd2210-shot6.webp",
+   "img/site/ovotd2210-shot7.webp",
+   "img/site/ovotd2210-shot8.webp",
+   "img/site/aqds599t-shot7.webp"
   ],
   "docs": [],
   "specs": [
@@ -969,8 +1549,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо / OVO Tornado Унитаз напольный 625*365 безободковый с бачком, Tornado, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nАрматура смыва Geberit\nПокрытие с защитой от загрязнений\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/aqdsovot10.webp",
-   "img/aqdsovot10-d.webp"
+   "img/site/aqdsovot10-shot1.webp",
+   "img/site/aqdsovot10-shot2.webp",
+   "img/site/aqdsovot10-shot3.webp",
+   "img/site/aqdsovot10-shot4.webp",
+   "img/site/aqdsovot10-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -988,8 +1571,16 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо Лайт / OVO Tornado Light Унитаз напольный 610*360 безободковый с бачком, Tornado, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nУстойчивость к появлению царапин\nПростой доступ к соединениям - открытая форма чаши",
   "images": [
-   "img/aqdsovol10.webp",
-   "img/aqdsovol10-d.webp"
+   "img/site/aqdsovol10-shot1.webp",
+   "img/site/aqdsovol10-shot2.webp",
+   "img/site/aqdsovol10-shot3.webp",
+   "img/site/aqdsovol10-shot4.webp",
+   "img/site/aqdsovol10-shot5.webp",
+   "img/site/aqdsovol10-int1.webp",
+   "img/site/aqdsovol10-int2.webp",
+   "img/site/aqdsovol10-int3.webp",
+   "img/site/aqdsovol10-int4.webp",
+   "img/site/aqdsovol10-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1007,8 +1598,11 @@ window.CATALOG = {
   "title": "AQD ОВО Торнадо Лайт 2 / OVO Tornado Light 2 Унитаз напольный 600*340 безободковый с бачком, Tornado, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nУстойчивость к появлению царапин\nПростой доступ к соединениям - открытая форма чаши\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/aqdsovol0210.webp",
-   "img/aqdsovol0210-d.webp"
+   "img/site/aqdsovol0210-shot1.webp",
+   "img/site/aqdsovol0210-shot2.webp",
+   "img/site/aqdsovol0210-shot3.webp",
+   "img/site/aqdsovol0210-shot4.webp",
+   "img/site/aqdsovol0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1026,8 +1620,20 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0110.webp",
-   "img/con0110-d.webp"
+   "img/site/con0110-shot1.webp",
+   "img/site/con0110-shot2.webp",
+   "img/site/con0110-shot3.webp",
+   "img/site/con0110-shot4.webp",
+   "img/site/con0110-shot5.webp",
+   "img/site/con0110-shot6.webp",
+   "img/site/ovo0110-shot6.webp",
+   "img/site/con0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/con0110-int1.webp",
+   "img/site/con0110-int2.webp",
+   "img/site/con0110-int3.webp",
+   "img/site/con0110-int4.webp",
+   "img/site/con0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1045,8 +1651,17 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0140.webp",
-   "img/con0140-d.webp"
+   "img/site/con0140-shot1.webp",
+   "img/site/con0140-shot2.webp",
+   "img/site/con0140-shot3.webp",
+   "img/site/con0140-shot4.webp",
+   "img/site/con0140-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/con0140-int1.webp",
+   "img/site/con0140-int2.webp",
+   "img/site/con0140-int3.webp",
+   "img/site/con0140-int4.webp",
+   "img/site/con0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1064,8 +1679,20 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0120.webp",
-   "img/con0120-d.webp"
+   "img/site/con0120-shot1.webp",
+   "img/site/con0120-shot2.webp",
+   "img/site/con0120-shot3.webp",
+   "img/site/con0120-shot4.webp",
+   "img/site/con0120-shot5.webp",
+   "img/site/ovo0120-shot6.webp",
+   "img/site/ovo0120-shot7.webp",
+   "img/site/ovo0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/con0120-int1.webp",
+   "img/site/con0120-int2.webp",
+   "img/site/con0120-int3.webp",
+   "img/site/con0120-int4.webp",
+   "img/site/con0120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1083,8 +1710,17 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Унитаз подвесной 525*360 безободковый, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0130.webp",
-   "img/con0130-d.webp"
+   "img/site/con0130-shot1.webp",
+   "img/site/con0130-shot2.webp",
+   "img/site/con0130-shot3.webp",
+   "img/site/con0130-shot4.webp",
+   "img/site/con0130-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/con0130-int1.webp",
+   "img/site/con0130-int2.webp",
+   "img/site/con0130-int3.webp",
+   "img/site/con0130-int4.webp",
+   "img/site/con0130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1102,8 +1738,18 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2110.webp",
-   "img/cont2110-d.webp"
+   "img/site/cont2110-shot1.webp",
+   "img/site/cont2110-shot2.webp",
+   "img/site/cont2110-shot3.webp",
+   "img/site/cont2110-shot4.webp",
+   "img/site/cont2110-shot5.webp",
+   "img/site/cont2110-shot6.webp",
+   "img/site/cont2110-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/cont2110-int1.webp",
+   "img/site/cont2110-int2.webp",
+   "img/site/cont2110-int3.webp",
+   "img/site/cont2110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1121,8 +1767,15 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2140.webp",
-   "img/cont2140-d.webp"
+   "img/site/cont2140-shot1.webp",
+   "img/site/cont2140-shot2.webp",
+   "img/site/cont2140-shot3.webp",
+   "img/site/cont2140-shot4.webp",
+   "img/site/cont2140-shot5.webp",
+   "img/site/cont2140-shot6.webp",
+   "img/site/cont2140-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1140,8 +1793,15 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2120.webp",
-   "img/cont2120-d.webp"
+   "img/site/cont2120-shot1.webp",
+   "img/site/cont2120-shot2.webp",
+   "img/site/cont2120-shot3.webp",
+   "img/site/cont2120-shot4.webp",
+   "img/site/cont2120-shot5.webp",
+   "img/site/cont2120-shot6.webp",
+   "img/site/ovot2120-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/cont2120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1159,8 +1819,12 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2130.webp",
-   "img/cont2130-d.webp"
+   "img/site/cont2130-shot1.webp",
+   "img/site/cont2130-shot2.webp",
+   "img/site/cont2130-shot3.webp",
+   "img/site/cont2130-shot4.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/cont2130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1178,8 +1842,11 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, темно-серый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2170.webp",
-   "img/cont2170-d.webp"
+   "img/site/cont2170-shot1.webp",
+   "img/site/cont2170-shot2.webp",
+   "img/site/cont2170-shot3.webp",
+   "img/site/cont2170-shot4.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1197,8 +1864,11 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, песчаный глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2169.webp",
-   "img/cont2169-d.webp"
+   "img/site/cont2169-shot1.webp",
+   "img/site/cont2169-shot2.webp",
+   "img/site/cont2169-shot3.webp",
+   "img/site/cont2169-shot4.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1216,8 +1886,11 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, песчаный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2160.webp",
-   "img/cont2160-d.webp"
+   "img/site/cont2160-shot1.webp",
+   "img/site/cont2160-shot2.webp",
+   "img/site/cont2160-shot3.webp",
+   "img/site/cont2160-shot4.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1235,8 +1908,11 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, мокка мусс матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2172.webp",
-   "img/cont2172-d.webp"
+   "img/site/cont2172-shot1.webp",
+   "img/site/cont2172-shot2.webp",
+   "img/site/cont2172-shot3.webp",
+   "img/site/cont2172-shot4.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1254,8 +1930,14 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, изумрудный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2171.webp",
-   "img/cont2171-d.webp"
+   "img/site/cont2171-shot1.webp",
+   "img/site/cont2171-shot2.webp",
+   "img/site/cont2171-shot3.webp",
+   "img/site/cont2171-shot4.webp",
+   "img/site/cont2171-int1.webp",
+   "img/site/cont2171-int2.webp",
+   "img/site/cont2171-int3.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1273,8 +1955,11 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз подвесной 525*360 безободковый, Торнадо, сиденье с микролифтом, бирюзовый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont2174.webp",
-   "img/cont2174-d.webp"
+   "img/site/cont2174-shot1.webp",
+   "img/site/cont2174-shot2.webp",
+   "img/site/cont2174-shot3.webp",
+   "img/site/cont2174-shot4.webp",
+   "img/site/cont2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1292,8 +1977,16 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо S / CONE Tornado S Унитаз подвесной 480*360 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/cont0110.webp",
-   "img/cont0110-d.webp"
+   "img/site/cont0110-shot1.webp",
+   "img/site/cont0110-shot2.webp",
+   "img/site/cont0110-shot3.webp",
+   "img/site/cont0110-shot4.webp",
+   "img/site/cont0110-shot5.webp",
+   "img/site/cont0110-shot6.webp",
+   "img/site/cont0110-shot7.webp",
+   "img/site/cont0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/cont0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1311,8 +2004,15 @@ window.CATALOG = {
   "title": "AQD КОН Торнадо / CONE Tornado Унитаз напольный 625*365 безободковый с бачком, Tornado, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nАрматура смыва Geberit\nПокрытие с защитой от загрязнений\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/aqdscont10.webp",
-   "img/aqdscont10-d.webp"
+   "img/site/aqdscont10-shot1.webp",
+   "img/site/aqdscont10-shot2.webp",
+   "img/site/aqdscont10-shot3.webp",
+   "img/site/aqdscont10-shot4.webp",
+   "img/site/aqdscont10-int1.webp",
+   "img/site/aqdscont10-int2.webp",
+   "img/site/aqdscont10-int3.webp",
+   "img/site/aqdscont10-int4.webp",
+   "img/site/aqdscont10-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1330,8 +2030,19 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Унитаз подвесной 520*370 безободковый, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0110.webp",
-   "img/mac0110-d.webp"
+   "img/site/mac0110-shot1.webp",
+   "img/site/mac0110-shot2.webp",
+   "img/site/mac0110-shot3.webp",
+   "img/site/mac0110-shot4.webp",
+   "img/site/mac0110-shot5.webp",
+   "img/site/mac0110-shot6.webp",
+   "img/site/mac0110-shot7.webp",
+   "img/site/mac0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mac0110-int1.webp",
+   "img/site/mac0110-int2.webp",
+   "img/site/mac0110-int3.webp",
+   "img/site/mac0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1349,8 +2060,16 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Унитаз подвесной 520*370 безободковый, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0140.webp",
-   "img/mac0140-d.webp"
+   "img/site/mac0140-shot1.webp",
+   "img/site/mac0140-shot2.webp",
+   "img/site/mac0140-shot3.webp",
+   "img/site/mac0140-shot4.webp",
+   "img/site/mac0140-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mac0140-int1.webp",
+   "img/site/mac0140-int2.webp",
+   "img/site/mac0140-int3.webp",
+   "img/site/mac0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1368,8 +2087,19 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Унитаз подвесной 520*370 безободковый, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0120.webp",
-   "img/mac0120-d.webp"
+   "img/site/mac0120-shot1.webp",
+   "img/site/mac0120-shot2.webp",
+   "img/site/mac0120-shot3.webp",
+   "img/site/mac0120-shot4.webp",
+   "img/site/mac0120-shot5.webp",
+   "img/site/mac0120-shot6.webp",
+   "img/site/mac0120-shot7.webp",
+   "img/site/mac0110-shot8.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mac0120-int1.webp",
+   "img/site/mac0120-int2.webp",
+   "img/site/mac0120-int3.webp",
+   "img/site/mac0120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1387,8 +2117,16 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Унитаз подвесной 520*370 безободковый, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0130.webp",
-   "img/mac0130-d.webp"
+   "img/site/mac0130-shot1.webp",
+   "img/site/mac0130-shot2.webp",
+   "img/site/mac0130-shot3.webp",
+   "img/site/mac0130-shot4.webp",
+   "img/site/mac0130-shot5.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mac0130-int1.webp",
+   "img/site/mac0130-int2.webp",
+   "img/site/mac0130-int3.webp",
+   "img/site/mac0130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1406,8 +2144,18 @@ window.CATALOG = {
   "title": "AQD МАСИО Торнадо / MACIO Tornado Унитаз подвесной 520*370 безободковый, Торнадо, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mact2110.webp",
-   "img/mact2110-d.webp"
+   "img/site/mact2110-shot1.webp",
+   "img/site/mact2110-shot2.webp",
+   "img/site/mact2110-shot3.webp",
+   "img/site/mact2110-shot4.webp",
+   "img/site/mact2110-shot5.webp",
+   "img/site/mact2110-shot6.webp",
+   "img/site/mact2110-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mact2110-int1.webp",
+   "img/site/mact2110-int2.webp",
+   "img/site/mact2110-int3.webp",
+   "img/site/mact2110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1425,8 +2173,15 @@ window.CATALOG = {
   "title": "AQD МАСИО Торнадо / MACIO Tornado Унитаз подвесной 520*370 безободковый, Торнадо, сиденье с микролифтом, черный матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mact2140.webp",
-   "img/mact2140-d.webp"
+   "img/site/mact2140-shot1.webp",
+   "img/site/mact2140-shot2.webp",
+   "img/site/mact2140-shot3.webp",
+   "img/site/mact2140-shot4.webp",
+   "img/site/mact2140-shot5.webp",
+   "img/site/mact2140-shot6.webp",
+   "img/site/mact2140-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mact2140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1444,8 +2199,15 @@ window.CATALOG = {
   "title": "AQD МАСИО Торнадо / MACIO Tornado Унитаз подвесной 520*370 безободковый, Торнадо, сиденье с микролифтом, белый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mact2120.webp",
-   "img/mact2120-d.webp"
+   "img/site/mact2120-shot1.webp",
+   "img/site/mact2120-shot2.webp",
+   "img/site/mact2120-shot3.webp",
+   "img/site/mact2120-shot4.webp",
+   "img/site/mact2120-shot5.webp",
+   "img/site/mact2120-shot6.webp",
+   "img/site/mact2120-shot7.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mact2120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1463,8 +2225,12 @@ window.CATALOG = {
   "title": "AQD МАСИО Торнадо / MACIO Tornado Унитаз подвесной 520*370 безободковый, Торнадо, сиденье с микролифтом, серый матовый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mact2130.webp",
-   "img/mact2130-d.webp"
+   "img/site/mact2130-shot1.webp",
+   "img/site/mact2130-shot2.webp",
+   "img/site/mact2130-shot3.webp",
+   "img/site/mact2130-shot4.webp",
+   "img/site/ovo0110-shot9.webp",
+   "img/site/mact2130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1482,8 +2248,15 @@ window.CATALOG = {
   "title": "AQD МАСИО Торнадо / MACIO Tornado Унитаз напольный 635*370 безободковый с бачком, Tornado, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nСмыв Торнадо\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nАрматура смыва Geberit\nПокрытие с защитой от загрязнений\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/aqdsmact10.webp",
-   "img/aqdsmact10-d.webp"
+   "img/site/aqdsmact10-shot1.webp",
+   "img/site/aqdsmact10-shot2.webp",
+   "img/site/aqdsmact10-shot3.webp",
+   "img/site/aqdsmact10-shot4.webp",
+   "img/site/aqdsmact10-int1.webp",
+   "img/site/aqdsmact10-int2.webp",
+   "img/site/aqdsmact10-int3.webp",
+   "img/site/aqdsmact10-int4.webp",
+   "img/site/aqdsmact10-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1520,8 +2293,14 @@ window.CATALOG = {
   "title": "AQD ESTETA Унитаз подвесной 520*365 безободковый, сиденье с микролифтом, белый глянцевый",
   "text": "Гигиеничная безободковая форма\nТрадиционный смыв\nПлавное опускание крышки и сиденья\nБыстросъемные крышка и сиденье\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/est0120.webp",
-   "img/est0120-d.webp"
+   "img/site/est0120-shot1.webp",
+   "img/site/est0120-shot2.webp",
+   "img/site/est0120-shot3.webp",
+   "img/site/est0120-shot4.webp",
+   "img/site/est0120-shot5.webp",
+   "img/site/est0120-shot6.webp",
+   "img/site/est0120-shot7.webp",
+   "img/site/est0120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1768,8 +2547,16 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Биде подвесное 525*365, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0310.webp",
-   "img/ovo0310-d.webp"
+   "img/site/ovo0310-shot1.webp",
+   "img/site/ovo0310-shot2.webp",
+   "img/site/ovo0310-shot3.webp",
+   "img/site/ovo0310-shot4.webp",
+   "img/site/ovo0310-shot5.webp",
+   "img/site/ovo0310-shot6.webp",
+   "img/site/ovo0310-shot7.webp",
+   "img/site/ovo0310-shot8.webp",
+   "img/site/ovo0310-shot9.webp",
+   "img/site/ovo0310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1783,8 +2570,13 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Биде подвесное 525*365, черный матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0340.webp",
-   "img/ovo0340-d.webp"
+   "img/site/ovo0340-shot1.webp",
+   "img/site/ovo0340-shot2.webp",
+   "img/site/ovo0340-shot3.webp",
+   "img/site/ovo0340-shot4.webp",
+   "img/site/ovo0340-shot5.webp",
+   "img/site/ovo0340-shot6.webp",
+   "img/site/ovo0340-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1798,8 +2590,13 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Биде подвесное 525*365, белый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0320.webp",
-   "img/ovo0320-d.webp"
+   "img/site/ovo0320-shot1.webp",
+   "img/site/ovo0320-shot2.webp",
+   "img/site/ovo0320-shot3.webp",
+   "img/site/ovo0320-shot4.webp",
+   "img/site/ovo0320-shot5.webp",
+   "img/site/ovo0320-shot6.webp",
+   "img/site/ovo0320-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1813,8 +2610,13 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Биде подвесное 525*365, серый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo0330.webp",
-   "img/ovo0330-d.webp"
+   "img/site/ovo0330-shot1.webp",
+   "img/site/ovo0330-shot2.webp",
+   "img/site/ovo0330-shot3.webp",
+   "img/site/ovo0330-shot4.webp",
+   "img/site/ovo0330-shot5.webp",
+   "img/site/ovo0330-shot6.webp",
+   "img/site/ovo0330-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1828,8 +2630,11 @@ window.CATALOG = {
   "title": "AQD ОВО / OVO Биде напольное 560*375, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ovo1310.webp",
-   "img/ovo1310-d.webp"
+   "img/site/ovo1310-shot1.webp",
+   "img/site/ovo1310-shot2.webp",
+   "img/site/ovo1310-shot3.webp",
+   "img/site/ovo1310-shot4.webp",
+   "img/site/ovo1310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1843,8 +2648,15 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Биде подвесное 525*365, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0310.webp",
-   "img/con0310-d.webp"
+   "img/site/con0310-shot1.webp",
+   "img/site/con0310-shot2.webp",
+   "img/site/con0310-shot3.webp",
+   "img/site/con0310-shot4.webp",
+   "img/site/con0310-int1.webp",
+   "img/site/con0310-int2.webp",
+   "img/site/con0310-int3.webp",
+   "img/site/con0310-int4.webp",
+   "img/site/con0310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1858,8 +2670,11 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Биде подвесное 525*365, черный матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0340.webp",
-   "img/con0340-d.webp"
+   "img/site/con0340-shot1.webp",
+   "img/site/con0340-shot2.webp",
+   "img/site/con0340-shot3.webp",
+   "img/site/con0340-shot4.webp",
+   "img/site/con0340-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1873,8 +2688,11 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Биде подвесное 525*365, белый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0320.webp",
-   "img/con0320-d.webp"
+   "img/site/con0320-shot1.webp",
+   "img/site/con0320-shot2.webp",
+   "img/site/con0320-shot3.webp",
+   "img/site/con0320-shot4.webp",
+   "img/site/con0320-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1888,8 +2706,11 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Биде подвесное 525*365, серый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con0330.webp",
-   "img/con0330-d.webp"
+   "img/site/con0330-shot1.webp",
+   "img/site/con0330-shot2.webp",
+   "img/site/con0330-shot3.webp",
+   "img/site/con0330-shot4.webp",
+   "img/site/con0330-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1903,8 +2724,15 @@ window.CATALOG = {
   "title": "AQD КОН / CONE Биде напольное 560*365, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/con1310.webp",
-   "img/con1310-d.webp"
+   "img/site/con1310-shot1.webp",
+   "img/site/con1310-shot2.webp",
+   "img/site/con1310-shot3.webp",
+   "img/site/con1310-shot4.webp",
+   "img/site/con1310-int1.webp",
+   "img/site/con1310-int2.webp",
+   "img/site/con1310-int3.webp",
+   "img/site/con1310-int4.webp",
+   "img/site/con1310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1918,8 +2746,16 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Биде подвесное 525*370, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0310.webp",
-   "img/mac0310-d.webp"
+   "img/site/mac0310-shot1.webp",
+   "img/site/mac0310-shot2.webp",
+   "img/site/mac0310-shot3.webp",
+   "img/site/mac0310-shot4.webp",
+   "img/site/mac0310-shot5.webp",
+   "img/site/mac0310-shot6.webp",
+   "img/site/mac0310-shot7.webp",
+   "img/site/mac0310-shot8.webp",
+   "img/site/mac0310-shot9.webp",
+   "img/site/mac0310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1933,8 +2769,14 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Биде подвесное 525*370, черный матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0340.webp",
-   "img/mac0340-d.webp"
+   "img/site/mac0340-shot1.webp",
+   "img/site/mac0340-shot2.webp",
+   "img/site/mac0340-shot3.webp",
+   "img/site/mac0340-shot4.webp",
+   "img/site/mac0340-shot5.webp",
+   "img/site/mac0340-shot6.webp",
+   "img/site/mac0340-shot7.webp",
+   "img/site/mac0340-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1948,8 +2790,14 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Биде подвесное 525*370, белый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0320.webp",
-   "img/mac0320-d.webp"
+   "img/site/mac0320-shot1.webp",
+   "img/site/mac0320-shot2.webp",
+   "img/site/mac0320-shot3.webp",
+   "img/site/mac0320-shot4.webp",
+   "img/site/mac0320-shot5.webp",
+   "img/site/mac0320-shot6.webp",
+   "img/site/mac0320-shot7.webp",
+   "img/site/mac0320-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1963,8 +2811,14 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Биде подвесное 525*370, серый матовый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac0330.webp",
-   "img/mac0330-d.webp"
+   "img/site/mac0330-shot1.webp",
+   "img/site/mac0330-shot2.webp",
+   "img/site/mac0330-shot3.webp",
+   "img/site/mac0330-shot4.webp",
+   "img/site/mac0330-shot5.webp",
+   "img/site/mac0330-shot6.webp",
+   "img/site/mac0330-shot7.webp",
+   "img/site/mac0330-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1978,8 +2832,14 @@ window.CATALOG = {
   "title": "AQD МАСИО / MACIO Биде напольное 560*370, белый глянцевый",
   "text": "Простой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/mac1310.webp",
-   "img/mac1310-d.webp"
+   "img/site/mac1310-shot1.webp",
+   "img/site/mac1310-shot2.webp",
+   "img/site/mac1310-shot3.webp",
+   "img/site/mac1310-shot4.webp",
+   "img/site/mac1310-int1.webp",
+   "img/site/mac1310-int2.webp",
+   "img/site/mac1310-int3.webp",
+   "img/site/mac1310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -1993,8 +2853,15 @@ window.CATALOG = {
   "title": "AQD ПРО / PRO Писсуар с автоматическим смывом, белый глянцевый",
   "text": "Автоматическое управление\nРаботает от сети 220 В или от пальчиковых батареек АА (в комплект не входят)\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/pro0210.webp",
-   "img/pro0210-d.webp"
+   "img/site/pro0210-shot1.webp",
+   "img/site/pro0210-shot2.webp",
+   "img/site/pro0210-shot3.webp",
+   "img/site/pro0210-shot4.webp",
+   "img/site/pro0210-shot5.webp",
+   "img/site/pro0210-shot6.webp",
+   "img/site/pro0210-shot7.webp",
+   "img/site/pro0210-shot8.webp",
+   "img/site/pro0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2012,8 +2879,14 @@ window.CATALOG = {
   "title": "AQD ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза",
   "text": "Регулировка высоты в пределах 1140-1360 мм\nМеханическая система смыва\nДвухрежимный смыв\nЦельный бачок\nЗащита бачка от конденсата\nЛатунный заливной вентиль\nОцинкованные опорные ножки\nЗвукоизоляционная прокладка",
   "images": [
-   "img/tec11.webp",
-   "img/tec11-d.webp"
+   "img/site/tec11-shot1.webp",
+   "img/site/tec11-shot2.webp",
+   "img/site/tec11-shot3.webp",
+   "img/site/tec11-shot4.webp",
+   "img/site/tec11-shot5.webp",
+   "img/site/tec11-shot6.webp",
+   "img/site/tec11-shot7.webp",
+   "img/site/aqds599t-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -2044,8 +2917,10 @@ window.CATALOG = {
   "title": "AQD ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного унитаза, узкая",
   "text": "Регулировка высоты в пределах 1140-1360 мм\nМеханическая система смыва\nДвухрежимный смыв\nЦельный бачок\nЗащита бачка от конденсата\nЛатунный заливной вентиль\nОцинкованные опорные ножки\nЗвукоизоляционная прокладка",
   "images": [
-   "img/tec03.webp",
-   "img/tec03-d.webp"
+   "img/site/tec03-shot1.webp",
+   "img/site/tec03-shot2.webp",
+   "img/site/tec03-shot3.webp",
+   "img/site/tec03-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2067,8 +2942,10 @@ window.CATALOG = {
   "title": "AQD ТЕКНИКА Ново / TECNICA Novo Система инсталляции для подвесного биде",
   "text": "Регулировка высоты в пределах 760-1150 мм\nПредустановленные фитинги\nОцинкованные опорные ножки",
   "images": [
-   "img/tec12.webp",
-   "img/tec12-d.webp"
+   "img/site/tec12-shot1.webp",
+   "img/site/tec12-shot2.webp",
+   "img/site/tec12-shot3.webp",
+   "img/site/tec12-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2086,8 +2963,11 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО / CIRCULO Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0100.webp",
-   "img/cir0100-d.webp"
+   "img/site/cir0100-shot1.webp",
+   "img/site/cir0100-shot2.webp",
+   "img/site/cir0100-shot3.webp",
+   "img/site/cir0100-shot4.webp",
+   "img/site/cir0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2101,8 +2981,11 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО / CIRCULO Панель смыва, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0110.webp",
-   "img/cir0110-d.webp"
+   "img/site/cir0110-shot1.webp",
+   "img/site/cir0110-shot2.webp",
+   "img/site/cir0110-shot3.webp",
+   "img/site/cir0110-shot4.webp",
+   "img/site/cir0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2116,8 +2999,11 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО / CIRCULO Панель смыва, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0140.webp",
-   "img/cir0140-d.webp"
+   "img/site/cir0140-shot1.webp",
+   "img/site/cir0140-shot2.webp",
+   "img/site/cir0140-shot3.webp",
+   "img/site/cir0140-shot4.webp",
+   "img/site/cir0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2131,8 +3017,8 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0200.webp",
-   "img/cir0200-d.webp"
+   "img/site/aqdsd006-shot4.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2146,8 +3032,12 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0210.webp",
-   "img/cir0210-d.webp"
+   "img/site/aqdsd005-shot4.webp",
+   "img/site/cir0210-int1.webp",
+   "img/site/cir0210-int2.webp",
+   "img/site/cir0210-int3.webp",
+   "img/site/cir0210-int4.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2161,8 +3051,8 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0240.webp",
-   "img/cir0240-d.webp"
+   "img/site/aqdsd007-shot4.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2176,8 +3066,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, оружейная сталь",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0245.webp",
-   "img/cir0245-d.webp"
+   "img/site/cir0245-shot1.webp",
+   "img/site/cir0245-shot2.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2195,8 +3086,11 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, шлифованное золото",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0250.webp",
-   "img/cir0250-d.webp"
+   "img/site/cir0250-shot1.webp",
+   "img/site/cir0250-shot2.webp",
+   "img/site/cir0250-int1.webp",
+   "img/site/cir0250-int2.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2214,8 +3108,10 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Ново / CIRCULO Novo Панель смыва, шлифованный никель",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0255.webp",
-   "img/cir0255-d.webp"
+   "img/site/cir0255-shot1.webp",
+   "img/site/cir0255-shot2.webp",
+   "img/site/cir0255-shot3.webp",
+   "img/site/aqdsd006-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2233,8 +3129,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0300.webp",
-   "img/cir0300-d.webp"
+   "img/site/cir0300-shot1.webp",
+   "img/site/cir0300-shot2.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2248,8 +3145,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0310.webp",
-   "img/cir0310-d.webp"
+   "img/site/cir0310-shot1.webp",
+   "img/site/cir0310-shot2.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2263,8 +3161,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0340.webp",
-   "img/cir0340-d.webp"
+   "img/site/cir0340-shot1.webp",
+   "img/site/cir0340-shot2.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2278,8 +3177,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, оружейная сталь",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0345.webp",
-   "img/cir0345-d.webp"
+   "img/site/cir0345-shot1.webp",
+   "img/site/cir0345-shot2.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2297,8 +3197,9 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, шлифованное золото",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0350.webp",
-   "img/cir0350-d.webp"
+   "img/site/cir0350-shot1.webp",
+   "img/site/cir0350-shot2.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2316,8 +3217,10 @@ window.CATALOG = {
   "title": "AQD ЦИРКУЛО Плано / CIRCULO Plano Панель смыва тонкая, шлифованный никель",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/cir0355.webp",
-   "img/cir0355-d.webp"
+   "img/site/cir0355-shot1.webp",
+   "img/site/cir0355-shot2.webp",
+   "img/site/cir0355-shot3.webp",
+   "img/site/cir0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2335,8 +3238,8 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО / RETANGULO Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0100.webp",
-   "img/ret0100-d.webp"
+   "img/site/ret0100-shot1.webp",
+   "img/site/ret0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2350,8 +3253,8 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО / RETANGULO Панель смыва, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0140.webp",
-   "img/ret0140-d.webp"
+   "img/site/ret0140-shot1.webp",
+   "img/site/ret0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2365,8 +3268,8 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0200.webp",
-   "img/ret0200-d.webp"
+   "img/site/aqdsd008-shot4.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2380,8 +3283,13 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0210.webp",
-   "img/ret0210-d.webp"
+   "img/site/aqdsd009-shot4.webp",
+   "img/site/ret0210-shot2.webp",
+   "img/site/ret0210-shot3.webp",
+   "img/site/ret0210-shot4.webp",
+   "img/site/ret0210-shot5.webp",
+   "img/site/ret0210-shot6.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2395,8 +3303,11 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0240.webp",
-   "img/ret0240-d.webp"
+   "img/site/aqdsd010-shot4.webp",
+   "img/site/ret0240-shot2.webp",
+   "img/site/ret0240-shot3.webp",
+   "img/site/ret0240-shot4.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2410,8 +3321,12 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, оружейная сталь",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0245.webp",
-   "img/ret0245-d.webp"
+   "img/site/ret0245-shot1.webp",
+   "img/site/ret0245-shot2.webp",
+   "img/site/ret0245-int1.webp",
+   "img/site/ret0245-int2.webp",
+   "img/site/ret0245-int3.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2429,8 +3344,9 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, шлифованное золото",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0250.webp",
-   "img/ret0250-d.webp"
+   "img/site/ret0250-shot1.webp",
+   "img/site/ret0250-shot2.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2448,8 +3364,10 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Ново / RETANGULO Novo Панель смыва, шлифованный никель",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0255.webp",
-   "img/ret0255-d.webp"
+   "img/site/ret0255-shot1.webp",
+   "img/site/ret0255-shot2.webp",
+   "img/site/ret0255-shot3.webp",
+   "img/site/aqdsd008-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2467,8 +3385,13 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тонкая, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0300.webp",
-   "img/ret0300-d.webp"
+   "img/site/aqds599t-shot4.webp",
+   "img/site/ret0300-shot2.webp",
+   "img/site/ret0300-int1.webp",
+   "img/site/ret0300-int1.webp",
+   "img/site/ret0300-int3.webp",
+   "img/site/ret0300-int3.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2482,8 +3405,9 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тоная, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0310.webp",
-   "img/ret0310-d.webp"
+   "img/site/ret0310-shot1.webp",
+   "img/site/ret0310-shot2.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2497,8 +3421,9 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тонкая, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0340.webp",
-   "img/ret0340-d.webp"
+   "img/site/ret0340-shot1.webp",
+   "img/site/ret0340-shot2.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2512,8 +3437,10 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тонкая, оружейная сталь",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0345.webp",
-   "img/ret0345-d.webp"
+   "img/site/ret0345-shot1.webp",
+   "img/site/ret0345-shot2.webp",
+   "img/site/ret0345-shot3.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2531,8 +3458,10 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тонкая, шлифованное золото",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0350.webp",
-   "img/ret0350-d.webp"
+   "img/site/ret0350-shot1.webp",
+   "img/site/ret0350-shot2.webp",
+   "img/site/ret0350-shot3.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2550,8 +3479,10 @@ window.CATALOG = {
   "title": "AQD РЕТАНГУЛО Плано / RETANGULO Plano Панель смыва тонкая, шлифованный никель",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/ret0355.webp",
-   "img/ret0355-d.webp"
+   "img/site/ret0355-shot1.webp",
+   "img/site/ret0355-shot2.webp",
+   "img/site/ret0355-shot3.webp",
+   "img/site/aqds599t-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -2569,8 +3500,9 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0300.webp",
-   "img/est0300-d.webp"
+   "img/site/est0300-shot1.webp",
+   "img/site/est0300-shot2.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2584,8 +3516,9 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, белый глянцевый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0310.webp",
-   "img/est0310-d.webp"
+   "img/site/est0310-shot1.webp",
+   "img/site/est0310-shot2.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2599,8 +3532,9 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0340.webp",
-   "img/est0340-d.webp"
+   "img/site/est0340-shot1.webp",
+   "img/site/est0340-shot2.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2614,8 +3548,9 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, оружейная сталь",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0345.webp",
-   "img/est0345-d.webp"
+   "img/site/est0345-shot1.webp",
+   "img/site/est0345-shot2.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2633,8 +3568,10 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, шлифованное золото",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0350.webp",
-   "img/est0350-d.webp"
+   "img/site/est0350-shot1.webp",
+   "img/site/est0350-shot2.webp",
+   "img/site/est0350-shot3.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2652,8 +3589,10 @@ window.CATALOG = {
   "title": "AQD ЭСТАДИО Плано / ESTADIO Plano Панель смыва тонкая, шлифованный никель",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/est0355.webp",
-   "img/est0355-d.webp"
+   "img/site/est0355-shot1.webp",
+   "img/site/est0355-shot2.webp",
+   "img/site/est0355-shot3.webp",
+   "img/site/est0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2671,8 +3610,11 @@ window.CATALOG = {
   "title": "AQD ФОРМА / FORMA Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/for0100.webp",
-   "img/for0100-d.webp"
+   "img/site/for0100-shot1.webp",
+   "img/site/for0100-shot2.webp",
+   "img/site/for0100-shot3.webp",
+   "img/site/for0100-shot4.webp",
+   "img/site/for0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2686,8 +3628,11 @@ window.CATALOG = {
   "title": "AQD ФОРМА / FORMA Панель смыва, черный матовый",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/for0140.webp",
-   "img/for0140-d.webp"
+   "img/site/for0140-shot1.webp",
+   "img/site/for0140-shot2.webp",
+   "img/site/for0140-shot3.webp",
+   "img/site/for0140-shot4.webp",
+   "img/site/for0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2701,8 +3646,11 @@ window.CATALOG = {
   "title": "AQD КВАДРАДО / QUADRADO Панель смыва, хром",
   "text": "Двухрежимный смыв\nМеханическая работа",
   "images": [
-   "img/qua0100.webp",
-   "img/qua0100-d.webp"
+   "img/site/qua0100-shot1.webp",
+   "img/site/qua0100-shot2.webp",
+   "img/site/qua0100-shot3.webp",
+   "img/site/qua0100-shot4.webp",
+   "img/site/qua0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2716,7 +3664,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная круглая Ø400, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0110.webp"
+   "img/site/esp0110-shot1.webp",
+   "img/site/esp0110-shot2.webp",
+   "img/site/esp0110-shot3.webp",
+   "img/site/esp0110-shot4.webp",
+   "img/site/esp0110-shot5.webp",
+   "img/site/esp0110-shot6.webp",
+   "img/site/esp0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2730,7 +3684,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная круглая Ø400, черный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0140.webp"
+   "img/site/esp0140-shot1.webp",
+   "img/site/esp0140-shot2.webp",
+   "img/site/esp0140-shot3.webp",
+   "img/site/esp0140-shot4.webp",
+   "img/site/esp0140-shot5.webp",
+   "img/site/esp0140-shot6.webp",
+   "img/site/esp0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2744,7 +3704,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная круглая Ø400, белый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0120.webp"
+   "img/site/esp0120-shot1.webp",
+   "img/site/esp0120-shot2.webp",
+   "img/site/esp0120-shot3.webp",
+   "img/site/esp0120-shot4.webp",
+   "img/site/esp0120-shot5.webp",
+   "img/site/esp0120-shot6.webp",
+   "img/site/esp0120-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2758,7 +3724,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная круглая Ø400, серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0130.webp"
+   "img/site/esp0130-shot1.webp",
+   "img/site/esp0130-shot2.webp",
+   "img/site/esp0130-shot3.webp",
+   "img/site/esp0130-shot4.webp",
+   "img/site/esp0130-shot5.webp",
+   "img/site/esp0130-shot6.webp",
+   "img/site/esp0130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2772,7 +3744,14 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0210.webp"
+   "img/site/esp0210-shot1.webp",
+   "img/site/esp0210-shot2.webp",
+   "img/site/esp0210-shot3.webp",
+   "img/site/esp0210-shot4.webp",
+   "img/site/esp0210-shot5.webp",
+   "img/site/esp0210-shot6.webp",
+   "img/site/esp0210-shot7.webp",
+   "img/site/esp0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2786,7 +3765,14 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, черный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0240.webp"
+   "img/site/esp0240-shot1.webp",
+   "img/site/esp0240-shot2.webp",
+   "img/site/esp0240-shot3.webp",
+   "img/site/esp0240-shot4.webp",
+   "img/site/esp0240-shot5.webp",
+   "img/site/esp0240-shot6.webp",
+   "img/site/esp0240-shot7.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2800,7 +3786,14 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, белый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0220.webp"
+   "img/site/esp0220-shot1.webp",
+   "img/site/esp0220-shot2.webp",
+   "img/site/esp0220-shot3.webp",
+   "img/site/esp0220-shot4.webp",
+   "img/site/esp0220-shot5.webp",
+   "img/site/esp0220-shot6.webp",
+   "img/site/esp0220-shot7.webp",
+   "img/site/esp0220-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2814,7 +3807,14 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0230.webp"
+   "img/site/esp0230-shot1.webp",
+   "img/site/esp0230-shot2.webp",
+   "img/site/esp0230-shot3.webp",
+   "img/site/esp0230-shot4.webp",
+   "img/site/esp0230-shot5.webp",
+   "img/site/esp0230-shot6.webp",
+   "img/site/esp0230-shot7.webp",
+   "img/site/esp0230-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2828,7 +3828,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, темно-серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0270.webp"
+   "img/site/esp0270-shot1.webp",
+   "img/site/esp0270-shot2.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2842,7 +3844,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, песчаный глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0269.webp"
+   "img/site/esp0269-shot1.webp",
+   "img/site/esp0269-shot2.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2856,7 +3860,12 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, песчаный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0260.webp"
+   "img/site/esp0260-shot1.webp",
+   "img/site/esp0260-shot2.webp",
+   "img/site/esp0260-int1.webp",
+   "img/site/esp0260-int2.webp",
+   "img/site/esp0260-int3.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2870,7 +3879,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, мокка мусс матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0272.webp"
+   "img/site/esp0272-shot1.webp",
+   "img/site/esp0272-shot2.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2884,7 +3895,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, изумрудный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0271.webp"
+   "img/site/esp0271-shot1.webp",
+   "img/site/esp0271-shot2.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2898,7 +3911,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная 600*390, бирюзовый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0274.webp"
+   "img/site/esp0274-shot1.webp",
+   "img/site/esp0274-shot2.webp",
+   "img/site/esp0240-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2912,7 +3927,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная квадратная 370*370, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0310.webp"
+   "img/site/esp0310-shot1.webp",
+   "img/site/esp0310-shot2.webp",
+   "img/site/esp0310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2926,7 +3943,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная квадратная 370*370, черный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0340.webp"
+   "img/site/esp0340-shot1.webp",
+   "img/site/esp0340-shot2.webp",
+   "img/site/esp0340-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2940,7 +3959,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная квадратная 370*370, белый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0320.webp"
+   "img/site/esp0320-shot1.webp",
+   "img/site/esp0320-shot2.webp",
+   "img/site/esp0320-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2954,7 +3975,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная квадратная 370*370, серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0330.webp"
+   "img/site/esp0330-shot1.webp",
+   "img/site/esp0330-shot2.webp",
+   "img/site/esp0330-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2968,7 +3991,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0410.webp"
+   "img/site/esp0410-shot1.webp",
+   "img/site/esp0410-shot2.webp",
+   "img/site/esp0410-shot3.webp",
+   "img/site/esp0410-shot4.webp",
+   "img/site/esp0410-shot5.webp",
+   "img/site/esp0410-shot6.webp",
+   "img/site/esp0410-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2982,7 +4011,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, черный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0440.webp"
+   "img/site/esp0440-shot1.webp",
+   "img/site/esp0440-shot2.webp",
+   "img/site/esp0440-shot3.webp",
+   "img/site/esp0440-shot4.webp",
+   "img/site/esp0440-shot5.webp",
+   "img/site/esp0440-shot6.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -2996,7 +4031,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, белый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0420.webp"
+   "img/site/esp0420-shot1.webp",
+   "img/site/esp0420-shot2.webp",
+   "img/site/esp0420-shot3.webp",
+   "img/site/esp0420-shot4.webp",
+   "img/site/esp0420-shot5.webp",
+   "img/site/esp0420-shot6.webp",
+   "img/site/esp0420-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3010,7 +4051,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0430.webp"
+   "img/site/esp0430-shot1.webp",
+   "img/site/esp0430-shot2.webp",
+   "img/site/esp0430-shot3.webp",
+   "img/site/esp0430-shot4.webp",
+   "img/site/esp0430-shot5.webp",
+   "img/site/esp0430-shot6.webp",
+   "img/site/esp0430-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3024,7 +4071,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, темно-серый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0470.webp"
+   "img/site/esp0470-shot1.webp",
+   "img/site/esp0470-shot2.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3038,7 +4087,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, песчаный глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0469.webp"
+   "img/site/esp0469-shot1.webp",
+   "img/site/esp0469-shot2.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3052,7 +4103,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, песчаный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0460.webp"
+   "img/site/esp0460-shot1.webp",
+   "img/site/esp0460-shot2.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3066,7 +4119,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, мокка мусс матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0472.webp"
+   "img/site/esp0472-shot1.webp",
+   "img/site/esp0472-shot2.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3080,7 +4135,12 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, изумрудный матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0471.webp"
+   "img/site/esp0471-shot1.webp",
+   "img/site/esp0471-shot2.webp",
+   "img/site/esp0471-int1.webp",
+   "img/site/esp0471-int2.webp",
+   "img/site/esp0471-int3.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3094,7 +4154,9 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная прямоугольная 500*370, бирюзовый матовый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0474.webp"
+   "img/site/esp0474-shot1.webp",
+   "img/site/esp0474-shot2.webp",
+   "img/site/esp0440-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3189,8 +4251,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная/подвесная прямоугольная с отверстием под смеситель 610*420, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/esp0510.webp",
-   "img/esp0510-d.webp"
+   "img/site/esp0510-shot1.webp",
+   "img/site/esp0510-shot2.webp",
+   "img/site/esp0510-int1.webp",
+   "img/site/esp0510-int2.webp",
+   "img/site/esp0510-int3.webp",
+   "img/site/esp0510-int4.webp",
+   "img/site/esp0510-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3204,8 +4271,13 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная круглая с отверстием под смеситель Ø460, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/esp0610.webp",
-   "img/esp0610-d.webp"
+   "img/site/esp0610-shot1.webp",
+   "img/site/esp0610-shot2.webp",
+   "img/site/esp0610-int1.webp",
+   "img/site/esp0610-int2.webp",
+   "img/site/esp0610-int3.webp",
+   "img/site/esp0610-int4.webp",
+   "img/site/esp0610-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3219,8 +4291,12 @@ window.CATALOG = {
   "title": "AQD ЭСПИРАЛ / ESPIRAL Раковина накладная овальная с отверстием под смеситель 610x450, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/esp0710.webp",
-   "img/esp0710-d.webp"
+   "img/site/esp0710-shot1.webp",
+   "img/site/esp0710-shot2.webp",
+   "img/site/esp0710-int1.webp",
+   "img/site/esp0710-int2.webp",
+   "img/site/esp0710-int3.webp",
+   "img/site/esp0710-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3315,8 +4391,13 @@ window.CATALOG = {
   "title": "AQD ИНСЕРТО / INSERTO Раковина врезная овальная 610*410, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/ins0110.webp",
-   "img/ins0110-d.webp"
+   "img/site/ins0110-shot1.webp",
+   "img/site/ins0110-shot2.webp",
+   "img/site/ins0110-shot3.webp",
+   "img/site/ins0110-int1.webp",
+   "img/site/ins0110-int2.webp",
+   "img/site/ins0110-int3.webp",
+   "img/site/ins0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3330,8 +4411,13 @@ window.CATALOG = {
   "title": "AQD ИНСЕРТО / INSERTO Раковина врезная прямоугольная 600*410, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/ins0210.webp",
-   "img/ins0210-d.webp"
+   "img/site/ins0210-shot1.webp",
+   "img/site/ins0210-shot2.webp",
+   "img/site/ins0210-shot3.webp",
+   "img/site/ins0210-int1.webp",
+   "img/site/ins0210-int2.webp",
+   "img/site/ins0210-int3.webp",
+   "img/site/ins0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3345,8 +4431,12 @@ window.CATALOG = {
   "title": "AQD ИНСЕРТО / INSERTO Раковина врезная овальная с отверстием под смеситель 560*490, белый глянцевый",
   "text": "С переливаом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/ins0310.webp",
-   "img/ins0310-d.webp"
+   "img/site/ins0310-shot1.webp",
+   "img/site/ins0310-shot2.webp",
+   "img/site/ins0310-int1.webp",
+   "img/site/ins0310-int2.webp",
+   "img/site/ins0310-int3.webp",
+   "img/site/ins0310-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3360,8 +4450,9 @@ window.CATALOG = {
   "title": "AQD ПЕКВЕНО / PEQUENO Раковина подвесная прямоугольная мини правая, 500*215, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/peqr0110.webp",
-   "img/peqr0110-d.webp"
+   "img/site/peqr0110-shot1.webp",
+   "img/site/peqr0110-shot2.webp",
+   "img/site/peqr0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3375,7 +4466,9 @@ window.CATALOG = {
   "title": "AQD ПЕКВЕНО / PEQUENO Раковина подвесная прямоугольная мини левая, 500*215, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/peql0110.webp",
+   "img/site/peql0110-shot1.webp",
+   "img/site/peql0110-shot2.webp",
+   "img/site/peql0110-shot3.webp",
    "img/peql0110-d.webp"
   ],
   "docs": [],
@@ -3390,8 +4483,9 @@ window.CATALOG = {
   "title": "AQD ПЕКВЕНО / PEQUENO Раковина накладная/подвесная прямоугольная мини правая, 380*220, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/peqr0210.webp",
-   "img/peqr0210-d.webp"
+   "img/site/peqr0210-shot1.webp",
+   "img/site/peqr0210-shot2.webp",
+   "img/site/peqr0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3405,8 +4499,12 @@ window.CATALOG = {
   "title": "AQD ПЕКВЕНО / PEQUENO Раковина накладная/подвесная прямоугольная мини левая, 380*220, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/peql0210.webp",
-   "img/peql0210-d.webp"
+   "img/site/peql0210-shot1.webp",
+   "img/site/peql0210-shot2.webp",
+   "img/site/peql0210-int1.webp",
+   "img/site/peql0210-int2.webp",
+   "img/site/peql0210-int3.webp",
+   "img/site/peql0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3420,8 +4518,12 @@ window.CATALOG = {
   "title": "AQD СОТТО / SOTTO Раковина врезная под столешницу овальная 440*360, белый глянцевый",
   "text": "С перелвом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/sot0110.webp",
-   "img/sot0110-d.webp"
+   "img/site/sot0110-shot1.webp",
+   "img/site/sot0110-shot2.webp",
+   "img/site/sot0110-shot3.webp",
+   "img/site/sot0110-int1.webp",
+   "img/site/sot0110-int2.webp",
+   "img/site/sot0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3435,8 +4537,13 @@ window.CATALOG = {
   "title": "AQD СОТТО / SOTTO Раковина врезная под столешницу прямоугольная 470*310, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/sot0210.webp",
-   "img/sot0210-d.webp"
+   "img/site/sot0210-shot1.webp",
+   "img/site/sot0210-shot2.webp",
+   "img/site/sot0210-shot3.webp",
+   "img/site/sot0210-int1.webp",
+   "img/site/sot0210-int2.webp",
+   "img/site/sot0210-int3.webp",
+   "img/site/sot0210-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3450,8 +4557,9 @@ window.CATALOG = {
   "title": "AQD МОНОЛИТО / MONOLITO Раковина мебельная 1017*460, прямой борт, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/mon2110.webp",
-   "img/mon2110-d.webp"
+   "img/site/mon2110-shot1.webp",
+   "img/site/mon2110-shot2.webp",
+   "img/site/mon2110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3465,8 +4573,13 @@ window.CATALOG = {
   "title": "AQD МОНОЛИТО / MONOLITO Раковина мебельная 820*470, прямой борт, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/mon2810.webp",
-   "img/mon2810-d.webp"
+   "img/site/mon2810-shot1.webp",
+   "img/site/mon2810-shot2.webp",
+   "img/site/mon2810-int1.webp",
+   "img/site/mon2810-int2.webp",
+   "img/site/mon2810-int3.webp",
+   "img/site/mon2810-int4.webp",
+   "img/site/mon2810-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3480,8 +4593,9 @@ window.CATALOG = {
   "title": "AQD МОНОЛИТО / MONOLITO Раковина мебельная 720*470, прямой борт, белый глянцевый",
   "text": "С переливом\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/mon2710.webp",
-   "img/mon2710-d.webp"
+   "img/site/mon2710-shot1.webp",
+   "img/site/mon2710-shot2.webp",
+   "img/site/mon2710-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3540,8 +4654,13 @@ window.CATALOG = {
   "title": "AQD ТОДО / TODO Раковина напольная Ø450 круглая, высота 850, белый глянцевый",
   "text": "Без перелива\nПростой уход\nПокрытие с защитой от загрязнений\nЗащита от выгорания и выцветания\nУстойчивость к появлению царапин",
   "images": [
-   "img/tod0110.webp",
-   "img/tod0110-d.webp"
+   "img/site/tod0110-shot1.webp",
+   "img/site/tod0110-shot2.webp",
+   "img/site/tod0110-int1.webp",
+   "img/site/tod0110-int2.webp",
+   "img/site/tod0110-int3.webp",
+   "img/site/tod0110-int4.webp",
+   "img/site/tod0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3555,7 +4674,9 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, белый глянцевый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0110.webp"
+   "img/site/ral0110-shot1.webp",
+   "img/site/ral0110-shot2.webp",
+   "img/site/ral0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3573,7 +4694,9 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, черный матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0140.webp"
+   "img/site/ral0140-shot1.webp",
+   "img/site/ral0140-shot2.webp",
+   "img/site/ral0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3591,7 +4714,9 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, белый матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0120.webp"
+   "img/site/ral0120-shot1.webp",
+   "img/site/ral0120-shot2.webp",
+   "img/site/ral0110-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3609,7 +4734,9 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, серый матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0130.webp"
+   "img/site/ral0130-shot1.webp",
+   "img/site/ral0130-shot2.webp",
+   "img/site/ral0130-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3627,7 +4754,8 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, темно-серый матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0170.webp"
+   "img/site/ral0170-shot1.webp",
+   "img/site/ral0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3645,7 +4773,8 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, песчаный глянцевый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0169.webp"
+   "img/site/ral0169-shot1.webp",
+   "img/site/ral0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3681,7 +4810,8 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, мокка-мусс матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0172.webp"
+   "img/site/ral0172-shot1.webp",
+   "img/site/ral0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3717,7 +4847,8 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан керамический Push-Open, бирюзовый матовый",
   "text": "Подходит для раковин с переливом\n14 цветов из палитры Aqueduto",
   "images": [
-   "img/ral0174.webp"
+   "img/site/ral0174-shot1.webp",
+   "img/site/ral0140-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3735,8 +4866,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины S, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0100.webp",
-   "img/can0100-d.webp"
+   "img/site/can0100-shot1.webp",
+   "img/site/can0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3770,8 +4901,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины S, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0145.webp",
-   "img/can0145-d.webp"
+   "img/site/can0145-shot1.webp",
+   "img/site/can0145-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3805,8 +4936,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины S, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0150.webp",
-   "img/can0150-d.webp"
+   "img/site/can0150-shot1.webp",
+   "img/site/can0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3840,8 +4971,13 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины M, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0200.webp",
-   "img/can0200-d.webp"
+   "img/site/can0200-shot1.webp",
+   "img/site/can0200-int1.webp",
+   "img/site/can0200-int2.webp",
+   "img/site/can0200-int3.webp",
+   "img/site/can0200-int4.webp",
+   "img/site/can0200-int5.webp",
+   "img/site/can0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3875,8 +5011,13 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины M, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0245.webp",
-   "img/can0245-d.webp"
+   "img/site/can0245-shot1.webp",
+   "img/site/can0245-int1.webp",
+   "img/site/can0245-int2.webp",
+   "img/site/can0245-int3.webp",
+   "img/site/can0245-int4.webp",
+   "img/site/can0245-int5.webp",
+   "img/site/can0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3910,8 +5051,12 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины M, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0250.webp",
-   "img/can0250-d.webp"
+   "img/site/can0250-shot1.webp",
+   "img/site/can0250-int1.webp",
+   "img/site/can0250-int2.webp",
+   "img/site/can0250-int3.webp",
+   "img/site/can0250-int4.webp",
+   "img/site/can0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3945,8 +5090,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины M, шлифованный никель",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0255.webp",
-   "img/can0255-d.webp"
+   "img/site/can0255-shot1.webp",
+   "img/site/can0255-shot2.webp",
+   "img/site/can0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -3980,8 +5126,13 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины L, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0300.webp",
-   "img/can0300-d.webp"
+   "img/site/can0300-shot1.webp",
+   "img/site/can0300-shot1.webp",
+   "img/site/can0300-int1.webp",
+   "img/site/can0300-int2.webp",
+   "img/site/can0300-int3.webp",
+   "img/site/can0300-int4.webp",
+   "img/site/can0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4015,8 +5166,11 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины L, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0345.webp",
-   "img/can0345-d.webp"
+   "img/site/can0345-shot1.webp",
+   "img/site/can0345-int1.webp",
+   "img/site/can0345-int2.webp",
+   "img/site/can0345-int3.webp",
+   "img/site/can0345-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4050,8 +5204,13 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины L, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0350.webp",
-   "img/can0350-d.webp"
+   "img/site/can0350-shot1.webp",
+   "img/site/can0350-shot1.webp",
+   "img/site/can0350-int1.webp",
+   "img/site/can0350-int2.webp",
+   "img/site/can0350-int3.webp",
+   "img/site/can0350-int4.webp",
+   "img/site/can0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4085,8 +5244,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины L, шлифованный никель",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0355.webp",
-   "img/can0355-d.webp"
+   "img/site/can0355-shot1.webp",
+   "img/site/can0355-shot2.webp",
+   "img/site/can0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4120,8 +5280,11 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины настенный со скрытой частью, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0400.webp",
-   "img/can0400-d.webp"
+   "img/site/can0400-shot1.webp",
+   "img/site/can0400-int1.webp",
+   "img/site/can0400-int2.webp",
+   "img/site/can0400-int3.webp",
+   "img/site/can0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4151,8 +5314,11 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины настенный со скрытой частью, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0445.webp",
-   "img/can0445-d.webp"
+   "img/site/can0445-shot1.webp",
+   "img/site/can0445-int1.webp",
+   "img/site/can0445-int2.webp",
+   "img/site/can0445-int3.webp",
+   "img/site/can0445-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4182,8 +5348,11 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины настенный со скрытой частью, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0450.webp",
-   "img/can0450-d.webp"
+   "img/site/can0450-shot1.webp",
+   "img/site/can0450-int1.webp",
+   "img/site/can0450-int2.webp",
+   "img/site/can0450-int3.webp",
+   "img/site/can0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4213,8 +5382,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для раковины настенный со скрытой частью, шлифованный никель",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0455.webp",
-   "img/can0455-d.webp"
+   "img/site/can0455-shot1.webp",
+   "img/site/can0455-shot2.webp",
+   "img/site/can0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4244,8 +5414,13 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для биде, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0500.webp",
-   "img/can0500-d.webp"
+   "img/site/can0500-shot1.webp",
+   "img/site/can0500-int1.webp",
+   "img/site/can0500-int2.webp",
+   "img/site/can0500-int3.webp",
+   "img/site/can0500-int4.webp",
+   "img/site/can0500-int5.webp",
+   "img/site/can0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4275,8 +5450,12 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для биде, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0545.webp",
-   "img/can0545-d.webp"
+   "img/site/can0545-shot1.webp",
+   "img/site/can0545-int1.webp",
+   "img/site/can0545-int2.webp",
+   "img/site/can0545-int3.webp",
+   "img/site/can0545-int4.webp",
+   "img/site/can0545-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4306,8 +5485,11 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для биде, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0550.webp",
-   "img/can0550-d.webp"
+   "img/site/can0550-shot1.webp",
+   "img/site/can0550-int1.webp",
+   "img/site/can0550-int2.webp",
+   "img/site/can0550-int3.webp",
+   "img/site/can0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4337,8 +5519,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для биде, шлифованный никель",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/can0555.webp",
-   "img/can0555-d.webp"
+   "img/site/can0555-shot1.webp",
+   "img/site/can0555-shot2.webp",
+   "img/site/can0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4368,8 +5551,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0600.webp",
-   "img/can0600-d.webp"
+   "img/site/can0600-shot1.webp",
+   "img/site/can0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4395,8 +5578,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны, оружейная сталь",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0645.webp",
-   "img/can0645-d.webp"
+   "img/site/can0645-shot1.webp",
+   "img/site/can0645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4422,8 +5605,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны, шлифованное золото",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0650.webp",
-   "img/can0650-d.webp"
+   "img/site/can0650-shot1.webp",
+   "img/site/can0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4449,8 +5632,10 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны, шлифованный никель",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0655.webp",
-   "img/can0655-d.webp"
+   "img/site/can0655-shot1.webp",
+   "img/site/can0655-shot2.webp",
+   "img/site/can0655-shot3.webp",
+   "img/site/can0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4476,8 +5661,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны скрытого монтажа, хром",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/can1600.webp",
-   "img/can1600-d.webp"
+   "img/site/can1600-shot1.webp",
+   "img/site/can1600-shot2.webp",
+   "img/site/can1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4491,8 +5677,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны скрытого монтажа, оружейная сталь",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/can1645.webp",
-   "img/can1645-d.webp"
+   "img/site/can1645-shot1.webp",
+   "img/site/can1645-shot2.webp",
+   "img/site/can1645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4506,8 +5693,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны скрытого монтажа, шлифованное золото",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/can1650.webp",
-   "img/can1650-d.webp"
+   "img/site/can1650-shot1.webp",
+   "img/site/can1650-shot2.webp",
+   "img/site/can1650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4521,8 +5709,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны скрытого монтажа, шлифованный никель",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/can1655.webp",
-   "img/can1655-d.webp"
+   "img/site/can1655-shot1.webp",
+   "img/site/can1655-shot2.webp",
+   "img/site/can1655-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4536,8 +5725,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для душа, хром",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0700.webp",
-   "img/can0700-d.webp"
+   "img/site/can0700-shot1.webp",
+   "img/site/can0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4559,8 +5748,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для душа, оружейная сталь",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0745.webp",
-   "img/can0745-d.webp"
+   "img/site/can0745-shot1.webp",
+   "img/site/can0745-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4582,8 +5771,8 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для душа, шлифованное золото",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0750.webp",
-   "img/can0750-d.webp"
+   "img/site/can0750-shot1.webp",
+   "img/site/can0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4605,8 +5794,10 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для душа, шлифованный никель",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/can0755.webp",
-   "img/can0755-d.webp"
+   "img/site/can0755-shot1.webp",
+   "img/site/can0755-shot2.webp",
+   "img/site/can0755-shot3.webp",
+   "img/site/can0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4628,8 +5819,12 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны напольный со скрытой частью, хром",
   "text": "Ручной душ в комплекте\n1 тип струя ручного душа\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0800.webp",
-   "img/can0800-d.webp"
+   "img/site/can0800-shot1.webp",
+   "img/site/can0800-shot2.webp",
+   "img/site/can0800-int1.webp",
+   "img/site/can0800-int2.webp",
+   "img/site/can0800-int3.webp",
+   "img/site/can0800-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4663,8 +5858,12 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны напольный со скрытой частью, оружейная сталь",
   "text": "Ручной душ в комплекте\n1 тип струя ручного душа\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0845.webp",
-   "img/can0845-d.webp"
+   "img/site/can0845-shot1.webp",
+   "img/site/can0845-shot2.webp",
+   "img/site/can0845-int1.webp",
+   "img/site/can0845-int2.webp",
+   "img/site/can0845-int3.webp",
+   "img/site/can0845-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4698,8 +5897,12 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны напольный со скрытой частью, шлифованное золото",
   "text": "Ручной душ в комплекте\n1 тип струя ручного душа\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0850.webp",
-   "img/can0850-d.webp"
+   "img/site/can0850-shot1.webp",
+   "img/site/can0850-shot2.webp",
+   "img/site/can0850-int1.webp",
+   "img/site/can0850-int2.webp",
+   "img/site/can0850-int3.webp",
+   "img/site/can0850-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4733,8 +5936,9 @@ window.CATALOG = {
   "title": "AQD КАНО / CANO Смеситель для ванны напольный со скрытой частью, шлифованный никель",
   "text": "Ручной душ в комплекте\n1 тип струя ручного душа\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/can0855.webp",
-   "img/can0855-d.webp"
+   "img/site/can0855-shot1.webp",
+   "img/site/can0855-shot2.webp",
+   "img/site/can0850-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4768,8 +5972,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины S хром",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0100.webp",
-   "img/lin0100-d.webp"
+   "img/site/lin0100-shot1.webp",
+   "img/site/lin0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4803,8 +6007,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины S, оружейная сталь",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0145.webp",
-   "img/lin0145-d.webp"
+   "img/site/lin0145-shot1.webp",
+   "img/site/lin0145-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4838,8 +6042,9 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины S, шлифованное золото",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0150.webp",
-   "img/lin0150-d.webp"
+   "img/site/lin0150-shot1.webp",
+   "img/site/lin0150-int1.webp",
+   "img/site/lin0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4873,8 +6078,11 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины M, хром",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0200.webp",
-   "img/lin0200-d.webp"
+   "img/site/lin0200-shot1.webp",
+   "img/site/lin0200-int1.webp",
+   "img/site/lin0200-int2.webp",
+   "img/site/lin0200-int3.webp",
+   "img/site/lin0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4908,8 +6116,11 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины M, оружейная сталь",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0245.webp",
-   "img/lin0245-d.webp"
+   "img/site/lin0245-shot1.webp",
+   "img/site/lin0245-int1.webp",
+   "img/site/lin0245-int2.webp",
+   "img/site/lin0245-int3.webp",
+   "img/site/lin0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4943,8 +6154,13 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины M, шлифованное золото",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0250.webp",
-   "img/lin0250-d.webp"
+   "img/site/lin0250-shot1.webp",
+   "img/site/lin0250-int1.webp",
+   "img/site/lin0250-int2.webp",
+   "img/site/lin0250-int3.webp",
+   "img/site/lin0250-int4.webp",
+   "img/site/lin0250-int5.webp",
+   "img/site/lin0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -4978,8 +6194,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины L, хром",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0300.webp",
-   "img/lin0300-d.webp"
+   "img/site/lin0300-shot1.webp",
+   "img/site/lin0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5013,8 +6229,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины L, оружейная сталь",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0345.webp",
-   "img/lin0345-d.webp"
+   "img/site/lin0345-shot1.webp",
+   "img/site/lin0345-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5048,8 +6264,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины L, шлифованное золото",
   "text": "Аэрированная струя\nРегулируемый угол падения струи\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0350.webp",
-   "img/lin0350-d.webp"
+   "img/site/lin0350-shot1.webp",
+   "img/site/lin0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5083,8 +6299,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины настенный со скрытой частью, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/lin0400.webp",
-   "img/lin0400-d.webp"
+   "img/site/lin0400-shot1.webp",
+   "img/site/lin0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5114,8 +6330,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины настенный со скрытой частью, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/lin0445.webp",
-   "img/lin0445-d.webp"
+   "img/site/lin0445-shot1.webp",
+   "img/site/lin0445-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5145,8 +6361,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для раковины настенный со скрытой частью, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды\nСкрытая часть в комплекте",
   "images": [
-   "img/lin0450.webp",
-   "img/lin0450-d.webp"
+   "img/site/lin0450-shot1.webp",
+   "img/site/lin0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5176,8 +6392,11 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для биде, хром",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0500.webp",
-   "img/lin0500-d.webp"
+   "img/site/lin0500-shot1.webp",
+   "img/site/lin0500-int1.webp",
+   "img/site/lin0500-int2.webp",
+   "img/site/lin0500-int3.webp",
+   "img/site/lin0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5207,8 +6426,11 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для биде, оружейная сталь",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0545.webp",
-   "img/lin0545-d.webp"
+   "img/site/lin0545-shot1.webp",
+   "img/site/lin0545-int1.webp",
+   "img/site/lin0545-int2.webp",
+   "img/site/lin0545-int3.webp",
+   "img/site/lin0545-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5238,8 +6460,11 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для биде, шлифованное золото",
   "text": "Аэрированная струя\nВозможность ограничить температуру горячей воды",
   "images": [
-   "img/lin0550.webp",
-   "img/lin0550-d.webp"
+   "img/site/lin0550-shot1.webp",
+   "img/site/lin0550-int1.webp",
+   "img/site/lin0550-int2.webp",
+   "img/site/lin0550-int3.webp",
+   "img/site/lin0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5269,8 +6494,9 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив - поворотный, расположен под изливом\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0600.webp",
-   "img/lin0600-d.webp"
+   "img/site/lin0600-shot1.webp",
+   "img/site/lin0600-int1.webp",
+   "img/site/lin0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5296,8 +6522,9 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для ванны, оружейная сталь",
   "text": "Внешний монтаж\nПереключатель на излив - поворотный, расположен под изливом\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0645.webp",
-   "img/lin0645-d.webp"
+   "img/site/lin0645-shot1.webp",
+   "img/site/lin0645-int1.webp",
+   "img/site/lin0645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5323,8 +6550,13 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для ванны, шлифованное золото",
   "text": "Внешний монтаж\nПереключатель на излив - поворотный, расположен под изливом\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0650.webp",
-   "img/lin0650-d.webp"
+   "img/site/lin0650-shot1.webp",
+   "img/site/lin0650-int1.webp",
+   "img/site/lin0650-int2.webp",
+   "img/site/lin0650-int3.webp",
+   "img/site/lin0650-int4.webp",
+   "img/site/lin0650-int5.webp",
+   "img/site/lin0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5350,8 +6582,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для душа, хром",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0700.webp",
-   "img/lin0700-d.webp"
+   "img/site/lin0700-shot1.webp",
+   "img/site/lin0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5373,8 +6605,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для душа, оружейная сталь",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0745.webp",
-   "img/lin0745-d.webp"
+   "img/site/lin0745-shot1.webp",
+   "img/site/lin0745-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5396,8 +6628,8 @@ window.CATALOG = {
   "title": "AQD ЛИНХА / LINHA Смеситель для душа, шлифованное золото",
   "text": "Внешний монтаж\nВстроенный держатель ручного душа\nВозможность ограничить температуру горячей воды\nПаронитовые прокладки",
   "images": [
-   "img/lin0750.webp",
-   "img/lin0750-d.webp"
+   "img/site/lin0750-shot1.webp",
+   "img/site/lin0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5419,8 +6651,12 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины M, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0200.webp",
-   "img/cla0200-d.webp"
+   "img/site/cla0200-shot1.webp",
+   "img/site/cla0200-int1.webp",
+   "img/site/cla0200-int2.webp",
+   "img/site/cla0200-int3.webp",
+   "img/site/cla0200-int4.webp",
+   "img/site/cla0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5454,8 +6690,8 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины M, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0245.webp",
-   "img/cla0245-d.webp"
+   "img/site/cla0245-shot1.webp",
+   "img/site/cla0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5489,8 +6725,8 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины M, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0250.webp",
-   "img/cla0250-d.webp"
+   "img/site/cla0250-shot1.webp",
+   "img/site/cla0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5524,8 +6760,10 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины M, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0255.webp",
-   "img/cla0255-d.webp"
+   "img/site/cla0255-shot1.webp",
+   "img/site/cla0255-shot2.webp",
+   "img/site/cla0255-shot3.webp",
+   "img/site/cla0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5559,8 +6797,8 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины L, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0300.webp",
-   "img/cla0300-d.webp"
+   "img/site/cla0300-shot1.webp",
+   "img/site/cla0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5594,8 +6832,8 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины L, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0345.webp",
-   "img/cla0345-d.webp"
+   "img/site/cla0345-shot1.webp",
+   "img/site/cla0345-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5629,8 +6867,8 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины L, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0350.webp",
-   "img/cla0350-d.webp"
+   "img/site/cla0350-shot1.webp",
+   "img/site/cla0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5664,8 +6902,10 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины L, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0355.webp",
-   "img/cla0355-d.webp"
+   "img/site/cla0355-shot1.webp",
+   "img/site/cla0355-shot2.webp",
+   "img/site/cla0355-shot3.webp",
+   "img/site/cla0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5699,8 +6939,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины настенный со скрытой частью, хром",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/cla0400.webp",
-   "img/cla0400-d.webp"
+   "img/site/cla0400-shot1.webp",
+   "img/site/cla0400-int1.webp",
+   "img/site/cla0400-int2.webp",
+   "img/site/cla0400-int3.webp",
+   "img/site/cla0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5730,8 +6973,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины настенный со скрытой частью, оружейная сталь",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/cla0445.webp",
-   "img/cla0445-d.webp"
+   "img/site/cla0445-shot1.webp",
+   "img/site/cla0445-int1.webp",
+   "img/site/cla0445-int2.webp",
+   "img/site/cla0445-int3.webp",
+   "img/site/cla0445-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5761,8 +7007,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины настенный со скрытой частью, шлифованное золото",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/cla0450.webp",
-   "img/cla0450-d.webp"
+   "img/site/cla0450-shot1.webp",
+   "img/site/cla0450-int1.webp",
+   "img/site/cla0450-int2.webp",
+   "img/site/cla0450-int3.webp",
+   "img/site/cla0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5792,8 +7041,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для раковины настенный со скрытой частью, шлифованный никель",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/cla0455.webp",
-   "img/cla0455-d.webp"
+   "img/site/cla0455-shot1.webp",
+   "img/site/cla0455-shot2.webp",
+   "img/site/cla0455-shot3.webp",
+   "img/site/cla0455-shot4.webp",
+   "img/site/cla0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5823,8 +7075,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для биде, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0500.webp",
-   "img/cla0500-d.webp"
+   "img/site/cla0500-shot1.webp",
+   "img/site/cla0500-int1.webp",
+   "img/site/cla0500-int2.webp",
+   "img/site/cla0500-int3.webp",
+   "img/site/cla0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5854,8 +7109,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для биде, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0545.webp",
-   "img/cla0545-d.webp"
+   "img/site/cla0545-shot1.webp",
+   "img/site/cla0545-int1.webp",
+   "img/site/cla0545-int2.webp",
+   "img/site/cla0545-int3.webp",
+   "img/site/cla0545-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5885,8 +7143,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для биде, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0550.webp",
-   "img/cla0550-d.webp"
+   "img/site/cla0550-shot1.webp",
+   "img/site/cla0550-int1.webp",
+   "img/site/cla0550-int2.webp",
+   "img/site/cla0550-int3.webp",
+   "img/site/cla0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5916,8 +7177,10 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для биде, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/cla0555.webp",
-   "img/cla0555-d.webp"
+   "img/site/cla0555-shot1.webp",
+   "img/site/cla0555-shot2.webp",
+   "img/site/cla0555-shot3.webp",
+   "img/site/cla0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5947,8 +7210,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/cla0600.webp",
-   "img/cla0600-d.webp"
+   "img/site/cla0600-shot1.webp",
+   "img/site/cla0600-int1.webp",
+   "img/site/cla0600-int2.webp",
+   "img/site/cla0600-int3.webp",
+   "img/site/cla0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -5974,8 +7240,12 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для ванны, оружейная сталь",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/cla0645.webp",
-   "img/cla0645-d.webp"
+   "img/site/cla0645-shot1.webp",
+   "img/site/cla0645-int1.webp",
+   "img/site/cla0645-int2.webp",
+   "img/site/cla0645-int3.webp",
+   "img/site/cla0645-int4.webp",
+   "img/site/cla0645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6001,8 +7271,11 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для ванны, шлифованное золото",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/cla0650.webp",
-   "img/cla0650-d.webp"
+   "img/site/cla0650-shot1.webp",
+   "img/site/cla0650-int1.webp",
+   "img/site/cla0650-int2.webp",
+   "img/site/cla0650-int3.webp",
+   "img/site/cla0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6028,8 +7301,10 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для ванны, шлифованный никель",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/cla0655.webp",
-   "img/cla0655-d.webp"
+   "img/site/cla0655-shot1.webp",
+   "img/site/cla0655-shot2.webp",
+   "img/site/cla0655-shot3.webp",
+   "img/site/cla0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6055,8 +7330,9 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для душа, хром",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/cla0700.webp",
-   "img/cla0700-d.webp"
+   "img/site/cla0700-shot1.webp",
+   "img/site/cla0700-int1.webp",
+   "img/site/cla0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6078,8 +7354,9 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для душа, оружейная сталь",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/cla0745.webp",
-   "img/cla0745-d.webp"
+   "img/site/cla0745-shot1.webp",
+   "img/site/cla0645-int4.webp",
+   "img/site/cla0745-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6101,8 +7378,9 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для душа, шлифованное золото",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/cla0750.webp",
-   "img/cla0750-d.webp"
+   "img/site/cla0750-shot1.webp",
+   "img/site/cla0750-int1.webp",
+   "img/site/cla0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6124,8 +7402,10 @@ window.CATALOG = {
   "title": "AQD КЛАРО / CLARO Смеситель для душа, шлифованный никель",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/cla0755.webp",
-   "img/cla0755-d.webp"
+   "img/site/cla0755-shot1.webp",
+   "img/site/cla0755-shot2.webp",
+   "img/site/cla0755-shot3.webp",
+   "img/site/cla0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6147,8 +7427,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины M, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0200.webp",
-   "img/fin0200-d.webp"
+   "img/site/fin0200-shot1.webp",
+   "img/site/fin0200-shot2.webp",
+   "img/site/fin0200-shot3.webp",
+   "img/site/fin0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6182,8 +7464,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины M, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0245.webp",
-   "img/fin0245-d.webp"
+   "img/site/fin0245-shot1.webp",
+   "img/site/fin0245-shot2.webp",
+   "img/site/fin0245-shot3.webp",
+   "img/site/fin0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6217,8 +7501,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины M, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0250.webp",
-   "img/fin0250-d.webp"
+   "img/site/fin0250-shot1.webp",
+   "img/site/fin0250-shot2.webp",
+   "img/site/fin0250-shot3.webp",
+   "img/site/fin0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6252,8 +7538,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины M, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0255.webp",
-   "img/fin0255-d.webp"
+   "img/site/fin0255-shot1.webp",
+   "img/site/fin0255-shot2.webp",
+   "img/site/fin0255-shot3.webp",
+   "img/site/fin0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6287,8 +7575,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины L, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0300.webp",
-   "img/fin0300-d.webp"
+   "img/site/fin0300-shot1.webp",
+   "img/site/fin0300-shot2.webp",
+   "img/site/fin0300-shot3.webp",
+   "img/site/fin0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6322,8 +7612,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины L, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0345.webp",
-   "img/fin0345-d.webp"
+   "img/site/fin0345-shot1.webp",
+   "img/site/fin0345-shot2.webp",
+   "img/site/fin0345-shot3.webp",
+   "img/site/fin0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6357,8 +7649,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины L, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0350.webp",
-   "img/fin0350-d.webp"
+   "img/site/fin0350-shot1.webp",
+   "img/site/fin0350-shot2.webp",
+   "img/site/fin0350-shot3.webp",
+   "img/site/fin0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6392,8 +7686,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины L, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0355.webp",
-   "img/fin0355-d.webp"
+   "img/site/fin0355-shot1.webp",
+   "img/site/fin0355-shot2.webp",
+   "img/site/fin0355-shot3.webp",
+   "img/site/fin0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6427,8 +7723,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины настенного монтажа со скрытой частью, хром",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/fin0400.webp",
-   "img/fin0400-d.webp"
+   "img/site/fin0400-shot1.webp",
+   "img/site/fin0400-shot2.webp",
+   "img/site/fin0400-shot3.webp",
+   "img/site/fin0400-shot4.webp",
+   "img/site/fin0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6458,8 +7757,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины настенного монтажа со скрытой частью, оружейная сталь",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/fin0445.webp",
-   "img/fin0445-d.webp"
+   "img/site/fin0445-shot1.webp",
+   "img/site/fin0445-shot2.webp",
+   "img/site/fin0445-shot3.webp",
+   "img/site/fin0445-shot4.webp",
+   "img/site/fin0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6489,8 +7791,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины настенного монтажа со скрытой частью, шлифованное золото",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/fin0450.webp",
-   "img/fin0450-d.webp"
+   "img/site/fin0450-shot1.webp",
+   "img/site/fin0450-shot2.webp",
+   "img/site/fin0450-shot3.webp",
+   "img/site/fin0450-shot4.webp",
+   "img/site/fin0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6520,8 +7825,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для раковины настенного монтажа со скрытой частью, шлифованный никель",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/fin0455.webp",
-   "img/fin0455-d.webp"
+   "img/site/fin0455-shot1.webp",
+   "img/site/fin0455-shot2.webp",
+   "img/site/fin0455-shot3.webp",
+   "img/site/fin0455-shot4.webp",
+   "img/site/fin0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6551,8 +7859,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для биде, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0500.webp",
-   "img/fin0500-d.webp"
+   "img/site/fin0500-shot1.webp",
+   "img/site/fin0500-shot2.webp",
+   "img/site/fin0500-shot3.webp",
+   "img/site/fin0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6582,8 +7892,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для биде, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0545.webp",
-   "img/fin0545-d.webp"
+   "img/site/fin0545-shot1.webp",
+   "img/site/fin0545-shot2.webp",
+   "img/site/fin0545-shot3.webp",
+   "img/site/fin0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6613,8 +7925,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для биде, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0550.webp",
-   "img/fin0550-d.webp"
+   "img/site/fin0550-shot1.webp",
+   "img/site/fin0550-shot2.webp",
+   "img/site/fin0550-shot3.webp",
+   "img/site/fin0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6644,8 +7958,10 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для биде, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/fin0555.webp",
-   "img/fin0555-d.webp"
+   "img/site/fin0555-shot1.webp",
+   "img/site/fin0555-shot2.webp",
+   "img/site/fin0555-shot3.webp",
+   "img/site/fin0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6675,8 +7991,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/fin0600.webp",
-   "img/fin0600-d.webp"
+   "img/site/fin0600-shot1.webp",
+   "img/site/fin0600-shot2.webp",
+   "img/site/fin0600-shot3.webp",
+   "img/site/fin0600-shot4.webp",
+   "img/site/fin0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6702,8 +8021,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для ванны, оружейная сталь",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/fin0645.webp",
-   "img/fin0645-d.webp"
+   "img/site/fin0645-shot1.webp",
+   "img/site/fin0645-shot2.webp",
+   "img/site/fin0645-shot3.webp",
+   "img/site/fin0645-shot4.webp",
+   "img/site/fin0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6729,8 +8051,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для ванны, шлифованное золото",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/fin0650.webp",
-   "img/fin0650-d.webp"
+   "img/site/fin0650-shot1.webp",
+   "img/site/fin0650-shot2.webp",
+   "img/site/fin0650-shot3.webp",
+   "img/site/fin0650-shot4.webp",
+   "img/site/fin0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6756,8 +8081,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для ванны, шлифованный никель",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/fin0655.webp",
-   "img/fin0655-d.webp"
+   "img/site/fin0655-shot1.webp",
+   "img/site/fin0655-shot2.webp",
+   "img/site/fin0655-shot3.webp",
+   "img/site/fin0655-shot4.webp",
+   "img/site/fin0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6783,8 +8111,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для душа, хром",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/fin0700.webp",
-   "img/fin0700-d.webp"
+   "img/site/fin0700-shot1.webp",
+   "img/site/fin0700-shot2.webp",
+   "img/site/fin0700-shot3.webp",
+   "img/site/fin0700-shot4.webp",
+   "img/site/fin0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6806,8 +8137,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для душа, оружейная сталь",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/fin0745.webp",
-   "img/fin0745-d.webp"
+   "img/site/fin0745-shot1.webp",
+   "img/site/fin0745-shot2.webp",
+   "img/site/fin0745-shot3.webp",
+   "img/site/fin0745-shot4.webp",
+   "img/site/fin0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6829,8 +8163,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для душа, лифованное золото",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/fin0750.webp",
-   "img/fin0750-d.webp"
+   "img/site/fin0750-shot1.webp",
+   "img/site/fin0750-shot2.webp",
+   "img/site/fin0750-shot3.webp",
+   "img/site/fin0750-shot4.webp",
+   "img/site/fin0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6852,8 +8189,11 @@ window.CATALOG = {
   "title": "AQD FINO Смеситель для душа, лифованный никель",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/fin0755.webp",
-   "img/fin0755-d.webp"
+   "img/site/fin0755-shot1.webp",
+   "img/site/fin0755-shot2.webp",
+   "img/site/fin0755-shot3.webp",
+   "img/site/fin0755-shot4.webp",
+   "img/site/fin0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6875,8 +8215,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины M, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0200.webp",
-   "img/geo0200-d.webp"
+   "img/site/geo0200-shot1.webp",
+   "img/site/geo0200-shot2.webp",
+   "img/site/geo0200-shot3.webp",
+   "img/site/geo0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6910,8 +8252,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины M, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0245.webp",
-   "img/geo0245-d.webp"
+   "img/site/geo0245-shot1.webp",
+   "img/site/geo0245-shot2.webp",
+   "img/site/geo0245-shot3.webp",
+   "img/site/geo0245-shot4.webp",
+   "img/site/geo0245-shot5.webp",
+   "img/site/geo0245-shot6.webp",
+   "img/site/geo0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6945,8 +8292,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины M, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0250.webp",
-   "img/geo0250-d.webp"
+   "img/site/geo0250-shot1.webp",
+   "img/site/geo0250-shot2.webp",
+   "img/site/geo0250-shot3.webp",
+   "img/site/geo0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -6980,8 +8329,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины M, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0255.webp",
-   "img/geo0255-d.webp"
+   "img/site/geo0255-shot1.webp",
+   "img/site/geo0255-shot2.webp",
+   "img/site/geo0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7015,8 +8365,14 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины L, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0300.webp",
-   "img/geo0300-d.webp"
+   "img/site/geo0300-shot1.webp",
+   "img/site/geo0300-shot2.webp",
+   "img/site/geo0300-shot3.webp",
+   "img/site/geo0300-int1.webp",
+   "img/site/geo0300-int2.webp",
+   "img/site/geo0300-int3.webp",
+   "img/site/geo0300-int4.webp",
+   "img/site/geo0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7050,8 +8406,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины L, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0345.webp",
-   "img/geo0345-d.webp"
+   "img/site/geo0345-shot1.webp",
+   "img/site/geo0345-shot2.webp",
+   "img/site/geo0345-shot3.webp",
+   "img/site/geo0345-int1.webp",
+   "img/site/geo0345-int2.webp",
+   "img/site/geo0345-int3.webp",
+   "img/site/geo0345-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7085,8 +8446,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины L, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0350.webp",
-   "img/geo0350-d.webp"
+   "img/site/geo0350-shot1.webp",
+   "img/site/geo0350-shot2.webp",
+   "img/site/geo0350-shot3.webp",
+   "img/site/geo0350-int1.webp",
+   "img/site/geo0350-int2.webp",
+   "img/site/geo0350-int3.webp",
+   "img/site/geo0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7120,8 +8486,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины L, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0355.webp",
-   "img/geo0355-d.webp"
+   "img/site/geo0355-shot1.webp",
+   "img/site/geo0355-shot2.webp",
+   "img/site/geo0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7155,8 +8522,11 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины настенный со скрытой частью, хром",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/geo0400.webp",
-   "img/geo0400-d.webp"
+   "img/site/geo0400-shot1.webp",
+   "img/site/geo0400-shot2.webp",
+   "img/site/geo0400-shot3.webp",
+   "img/site/geo0400-shot4.webp",
+   "img/site/geo0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7186,8 +8556,11 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины настенный со скрытой частью, оружейная сталь",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/geo0445.webp",
-   "img/geo0445-d.webp"
+   "img/site/geo0445-shot1.webp",
+   "img/site/geo0445-shot2.webp",
+   "img/site/geo0445-shot3.webp",
+   "img/site/geo0445-shot4.webp",
+   "img/site/geo0445-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7217,8 +8590,14 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины настенный со скрытой частью, шлифованное золото",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/geo0450.webp",
-   "img/geo0450-d.webp"
+   "img/site/geo0450-shot1.webp",
+   "img/site/geo0450-shot2.webp",
+   "img/site/geo0450-shot3.webp",
+   "img/site/geo0450-shot4.webp",
+   "img/site/geo0450-int1.webp",
+   "img/site/geo0450-int2.webp",
+   "img/site/geo0450-int3.webp",
+   "img/site/geo0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7248,8 +8627,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для раковины настенный со скрытой частью, шлифованный никель",
   "text": "Аэрированная струя\nСкрытая часть в комплекте",
   "images": [
-   "img/geo0455.webp",
-   "img/geo0455-d.webp"
+   "img/site/geo0455-shot1.webp",
+   "img/site/geo0455-shot2.webp",
+   "img/site/geo0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7279,8 +8659,12 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для биде, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0500.webp",
-   "img/geo0500-d.webp"
+   "img/site/geo0500-shot1.webp",
+   "img/site/geo0500-shot2.webp",
+   "img/site/geo0500-int1.webp",
+   "img/site/geo0500-int2.webp",
+   "img/site/geo0500-int3.webp",
+   "img/site/geo0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7310,8 +8694,12 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для биде, оружейная сталь",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0545.webp",
-   "img/geo0545-d.webp"
+   "img/site/geo0545-shot1.webp",
+   "img/site/geo0545-shot2.webp",
+   "img/site/geo0545-int1.webp",
+   "img/site/geo0545-int2.webp",
+   "img/site/geo0545-int3.webp",
+   "img/site/geo0545-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7341,8 +8729,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для биде, шлифованное золото",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0550.webp",
-   "img/geo0550-d.webp"
+   "img/site/geo0550-shot1.webp",
+   "img/site/geo0550-shot2.webp",
+   "img/site/geo0550-int1.webp",
+   "img/site/geo0550-int2.webp",
+   "img/site/geo0550-int3.webp",
+   "img/site/geo0550-int4.webp",
+   "img/site/geo0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7372,8 +8765,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для биде, шлифованный никель",
   "text": "Аэрированная струя",
   "images": [
-   "img/geo0555.webp",
-   "img/geo0555-d.webp"
+   "img/site/geo0555-shot1.webp",
+   "img/site/geo0555-shot2.webp",
+   "img/site/geo0550-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7403,8 +8797,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив поворотный\nПаронитовые прокладки",
   "images": [
-   "img/geo0600.webp",
-   "img/geo0600-d.webp"
+   "img/site/geo0600-shot1.webp",
+   "img/site/geo0600-shot2.webp",
+   "img/site/geo0600-shot3.webp",
+   "img/site/geo0600-int1.webp",
+   "img/site/geo0600-int2.webp",
+   "img/site/geo0600-int3.webp",
+   "img/site/geo0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7430,8 +8829,12 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны, оружейная сталь",
   "text": "Внешний монтаж\nПереключатель на излив поворотный\nПаронитовые прокладки",
   "images": [
-   "img/geo0645.webp",
-   "img/geo0645-d.webp"
+   "img/site/geo0645-shot1.webp",
+   "img/site/geo0645-shot2.webp",
+   "img/site/geo0645-shot3.webp",
+   "img/site/geo0645-int1.webp",
+   "img/site/geo0645-int2.webp",
+   "img/site/geo0645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7457,8 +8860,13 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны, шлифованное золото",
   "text": "Внешний монтаж\nПереключатель на излив поворотный\nПаронитовые прокладки",
   "images": [
-   "img/geo0650.webp",
-   "img/geo0650-d.webp"
+   "img/site/geo0650-shot1.webp",
+   "img/site/geo0650-shot2.webp",
+   "img/site/geo0650-shot3.webp",
+   "img/site/geo0650-int1.webp",
+   "img/site/geo0650-int2.webp",
+   "img/site/geo0650-int3.webp",
+   "img/site/geo0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7484,8 +8892,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны, шлифованный никель",
   "text": "Внешний монтаж\nПереключатель на излив поворотный\nПаронитовые прокладки",
   "images": [
-   "img/geo0655.webp",
-   "img/geo0655-d.webp"
+   "img/site/geo0655-shot1.webp",
+   "img/site/geo0655-shot2.webp",
+   "img/site/geo0655-shot3.webp",
+   "img/site/geo0650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7511,8 +8921,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны скрытого монтажа, хром",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/geo1600.webp",
-   "img/geo1600-d.webp"
+   "img/site/geo1600-shot1.webp",
+   "img/site/geo1600-shot2.webp",
+   "img/site/geo1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7526,8 +8937,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны вкрытого монтажа, оружейная сталь",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/geo1645.webp",
-   "img/geo1645-d.webp"
+   "img/site/geo1645-shot1.webp",
+   "img/site/geo1645-shot2.webp",
+   "img/site/geo1645-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7541,8 +8953,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны скрытого монтажа, шлифованное золото",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/geo1650.webp",
-   "img/geo1650-d.webp"
+   "img/site/geo1650-shot1.webp",
+   "img/site/geo1650-shot2.webp",
+   "img/site/geo1650-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7556,8 +8969,9 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для ванны скрытого монтажа, шлифованный никель",
   "text": "Скрытый монтаж\nСкрытая часть в комплекте\n2 потребителя\nПереключатель вакуумного типа\nКартридж Aqueduto\nСкрытая часть адаптируется к условиям монтажа",
   "images": [
-   "img/geo1655.webp",
-   "img/geo1655-d.webp"
+   "img/site/geo1655-shot1.webp",
+   "img/site/geo1655-shot2.webp",
+   "img/site/geo1655-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7571,8 +8985,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для душа, хром",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/geo0700.webp",
-   "img/geo0700-d.webp"
+   "img/site/geo0700-shot1.webp",
+   "img/site/geo0700-shot2.webp",
+   "img/site/geo0700-shot3.webp",
+   "img/site/geo0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7594,8 +9010,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для душа, оружейная сталь",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/geo0745.webp",
-   "img/geo0745-d.webp"
+   "img/site/geo0745-shot1.webp",
+   "img/site/geo0745-shot2.webp",
+   "img/site/geo0745-shot3.webp",
+   "img/site/geo0745-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7617,8 +9035,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для душа, шлифованное золото",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/geo0750.webp",
-   "img/geo0750-d.webp"
+   "img/site/geo0750-shot1.webp",
+   "img/site/geo0750-shot2.webp",
+   "img/site/geo0750-shot3.webp",
+   "img/site/geo0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7640,8 +9060,10 @@ window.CATALOG = {
   "title": "AQD ГЕОМЕТРИКО / GEOMETRICO Смеситель для душа, шлифованный никель",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/geo0755.webp",
-   "img/geo0755-d.webp"
+   "img/site/geo0755-shot1.webp",
+   "img/site/geo0755-shot2.webp",
+   "img/site/geo0755-shot3.webp",
+   "img/site/geo0750-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7663,8 +9085,11 @@ window.CATALOG = {
   "title": "AQD БЭЙС / BASE Смеситель для раковины M, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/bas0200.webp",
-   "img/bas0200-d.webp"
+   "img/site/bas0200-shot1.webp",
+   "img/site/bas0200-int1.webp",
+   "img/site/bas0200-int2.webp",
+   "img/site/bas0200-int3.webp",
+   "img/site/bas0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7698,8 +9123,8 @@ window.CATALOG = {
   "title": "AQD БЭЙС / BASE Смеситель для раковины L, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/bas0300.webp",
-   "img/bas0300-d.webp"
+   "img/site/bas0300-shot1.webp",
+   "img/site/bas0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7733,8 +9158,8 @@ window.CATALOG = {
   "title": "AQD БЭЙС / BASE Смеситель для биде, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/bas0500.webp",
-   "img/bas0500-d.webp"
+   "img/site/bas0500-shot1.webp",
+   "img/site/bas0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7764,8 +9189,11 @@ window.CATALOG = {
   "title": "AQD БЭЙС / BASE Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/bas0600.webp",
-   "img/bas0600-d.webp"
+   "img/site/bas0600-shot1.webp",
+   "img/site/bas0600-int1.webp",
+   "img/site/bas0600-int2.webp",
+   "img/site/bas0600-int3.webp",
+   "img/site/bas0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7791,8 +9219,9 @@ window.CATALOG = {
   "title": "AQD БЭЙС / BASE Смеситель для душа, хром",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/bas0700.webp",
-   "img/bas0700-d.webp"
+   "img/site/bas0700-shot1.webp",
+   "img/site/bas0600-int2.webp",
+   "img/site/bas0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7814,8 +9243,11 @@ window.CATALOG = {
   "title": "AQD СУАВЕ / SUAVE Смеситель для раковины S хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/sua0100.webp",
-   "img/sua0100-d.webp"
+   "img/site/sua0100-shot1.webp",
+   "img/site/sua0100-int1.webp",
+   "img/site/sua0100-int2.webp",
+   "img/site/sua0100-int3.webp",
+   "img/site/sua0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7849,8 +9281,8 @@ window.CATALOG = {
   "title": "AQD СУАВЕ / SUAVE Смеситель для раковины M, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/sua0200.webp",
-   "img/sua0200-d.webp"
+   "img/site/sua0200-shot1.webp",
+   "img/site/sua0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7884,8 +9316,8 @@ window.CATALOG = {
   "title": "AQD СУАВЕ / SUAVE Смеситель для раковины L, хром",
   "text": "Аэрированная струя",
   "images": [
-   "img/sua0300.webp",
-   "img/sua0300-d.webp"
+   "img/site/sua0300-shot1.webp",
+   "img/site/sua0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7919,8 +9351,12 @@ window.CATALOG = {
   "title": "AQD СУАВЕ / SUAVE Смеситель для ванны, хром",
   "text": "Внешний монтаж\nПереключатель на излив вакуумного типа\nПаронитовые прокладки",
   "images": [
-   "img/sua0600.webp",
-   "img/sua0600-d.webp"
+   "img/site/sua0600-shot1.webp",
+   "img/site/sua0600-int1.webp",
+   "img/site/sua0600-int2.webp",
+   "img/site/sua0600-int3.webp",
+   "img/site/sua0600-int4.webp",
+   "img/site/sua0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7946,8 +9382,8 @@ window.CATALOG = {
   "title": "AQD СУАВЕ / SUAVE Смеситель для душа, хром",
   "text": "Внешний монтаж\nПаронитовые прокладки",
   "images": [
-   "img/sua0700.webp",
-   "img/sua0700-d.webp"
+   "img/site/sua0700-shot1.webp",
+   "img/site/sua0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -7969,8 +9405,11 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 2 потребителя, со скрытой частью, хром",
   "text": "2 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0200.webp",
-   "img/ace0200-d.webp"
+   "img/site/aqds381s-shot6.webp",
+   "img/site/ace0200-int1.webp",
+   "img/site/ace0200-int2.webp",
+   "img/site/ace0200-int3.webp",
+   "img/site/aqds381s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -7996,8 +9435,13 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 2 потребителя, со скрытой частью, оружейная сталь",
   "text": "2 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0245.webp",
-   "img/ace0245-d.webp"
+   "img/site/aqds382s-shot6.webp",
+   "img/site/ace0245-int1.webp",
+   "img/site/ace0245-int2.webp",
+   "img/site/ace0245-int3.webp",
+   "img/site/ace0245-int4.webp",
+   "img/site/ace0245-int5.webp",
+   "img/site/aqds382s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8023,8 +9467,10 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 2 потребителя, со скрытой частью, шлифованное золото",
   "text": "2 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0250.webp",
-   "img/ace0250-d.webp"
+   "img/site/aqds383s-shot6.webp",
+   "img/site/ace0250-int1.webp",
+   "img/site/ace0250-int2.webp",
+   "img/site/aqds383s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8050,8 +9496,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 2 потребителя, со скрытой частью, шлифованный никель",
   "text": "2 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0255.webp",
-   "img/ace0255-d.webp"
+   "img/site/ace0255-shot1.webp",
+   "img/site/aqds383s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8077,8 +9523,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 3 потребителя, со скрытой частью, хром",
   "text": "3 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0300.webp",
-   "img/ace0300-d.webp"
+   "img/site/aqds387s-shot6.webp",
+   "img/site/aqds387s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8104,8 +9550,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 3 потребителя, со скрытой частью, оружейная сталь",
   "text": "3 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0345.webp",
-   "img/ace0345-d.webp"
+   "img/site/aqds388s-shot6.webp",
+   "img/site/aqds388s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8131,8 +9577,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 3 потребителя, со скрытой частью, шлифованное золото",
   "text": "3 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0350.webp",
-   "img/ace0350-d.webp"
+   "img/site/aqds389s-shot6.webp",
+   "img/site/aqds389s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8158,8 +9604,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Смеситель термостатический скрытого монтажа, 3 потребителя, со скрытой частью, шлифованный никель",
   "text": "3 потребителя\nСкрытый монтаж\nСкрытая часть в комплекте",
   "images": [
-   "img/ace0355.webp",
-   "img/ace0355-d.webp"
+   "img/site/ace0355-shot1.webp",
+   "img/site/aqds389s-shot8.webp"
   ],
   "docs": [],
   "specs": [
@@ -8185,8 +9631,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Излив для ванны, хром",
   "text": "",
   "images": [
-   "img/ace1000.webp",
-   "img/ace1000-d.webp"
+   "img/site/aqds387s-shot15.webp",
+   "img/site/aqds387s-shot16.webp"
   ],
   "docs": [],
   "specs": [
@@ -8204,8 +9650,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Излив для ванны, оружейная сталь",
   "text": "",
   "images": [
-   "img/ace1045.webp",
-   "img/ace1045-d.webp"
+   "img/site/aqds388s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [
@@ -8223,8 +9669,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Излив для ванны, шлифованное золото",
   "text": "",
   "images": [
-   "img/ace1050.webp",
-   "img/ace1050-d.webp"
+   "img/site/aqds389s-shot15.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [
@@ -8242,8 +9688,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Излив для ванны, шлифованный никель",
   "text": "",
   "images": [
-   "img/ace1055.webp",
-   "img/ace1055-d.webp"
+   "img/site/ace1055-shot1.webp",
+   "img/site/aqds388s-shot16.webp"
   ],
   "docs": [],
   "specs": [
@@ -8261,8 +9707,11 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан Push-Open, хром",
   "text": "Нажимной (система push-open) или незапираемый клапан\nПодходит для раковин с переливом и без него",
   "images": [
-   "img/ral0200.webp",
-   "img/ral0200-d.webp"
+   "img/site/ral0200-shot1.webp",
+   "img/site/ral0200-int1.webp",
+   "img/site/ral0200-int2.webp",
+   "img/site/ral0200-int3.webp",
+   "img/site/ral0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8280,8 +9729,10 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан Push-Open, оружейная сталь",
   "text": "Нажимной (система push-open) или незапираемый клапан\nПодходит для раковин с переливом и без него",
   "images": [
-   "img/ral0245.webp",
-   "img/ral0245-d.webp"
+   "img/site/ral0245-shot1.webp",
+   "img/site/ral0245-int1.webp",
+   "img/site/ral0245-int2.webp",
+   "img/site/ral0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8299,8 +9750,10 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан Push-Open, шлифованное золото",
   "text": "Нажимной (система push-open) или незапираемый клапан\nПодходит для раковин с переливом и без него",
   "images": [
-   "img/ral0250.webp",
-   "img/ral0250-d.webp"
+   "img/site/ral0250-shot1.webp",
+   "img/site/ral0250-int1.webp",
+   "img/site/ral0250-int2.webp",
+   "img/site/ral0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8318,8 +9771,8 @@ window.CATALOG = {
   "title": "AQD РАЛО / RALO Донный клапан Push-Open, шлифованный никель",
   "text": "Нажимной (система push-open) или незапираемый клапан\nПодходит для раковин с переливом и без него",
   "images": [
-   "img/ral0255.webp",
-   "img/ral0255-d.webp"
+   "img/site/ral0255-shot1.webp",
+   "img/site/ral0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8337,8 +9790,9 @@ window.CATALOG = {
   "title": "AQD ФЛУКСО / FLUXO Сифон для раковина, хром",
   "text": "",
   "images": [
-   "img/flu0100.webp",
-   "img/flu0100-d.webp"
+   "img/site/flu0100-shot1.webp",
+   "img/site/flu0100-shot2.webp",
+   "img/site/flu0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8360,8 +9814,9 @@ window.CATALOG = {
   "title": "AQD ФЛУКСО / FLUXO Сифон для раковина, хром",
   "text": "Система быстрой очистки",
   "images": [
-   "img/flu0200.webp",
-   "img/flu0200-d.webp"
+   "img/site/flu0200-shot1.webp",
+   "img/site/flu0200-shot2.webp",
+   "img/site/flu0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8383,8 +9838,9 @@ window.CATALOG = {
   "title": "AQD ФЛУКСО / FLUXO Сифон для раковина, оружейная сталь",
   "text": "Система быстрой очистки",
   "images": [
-   "img/flu0245.webp",
-   "img/flu0245-d.webp"
+   "img/site/flu0245-shot1.webp",
+   "img/site/flu0245-shot2.webp",
+   "img/site/flu0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8406,8 +9862,9 @@ window.CATALOG = {
   "title": "AQD ФЛУКСО / FLUXO Сифон для раковина, шлифованное золото",
   "text": "Система быстрой очистки",
   "images": [
-   "img/flu0250.webp",
-   "img/flu0250-d.webp"
+   "img/site/flu0250-shot1.webp",
+   "img/site/flu0250-shot2.webp",
+   "img/site/flu0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8429,8 +9886,9 @@ window.CATALOG = {
   "title": "AQD ФЛУКСО / FLUXO Сифон для раковина, шлифованный никель",
   "text": "Система быстрой очистки",
   "images": [
-   "img/flu0255.webp",
-   "img/flu0255-d.webp"
+   "img/site/flu0255-shot1.webp",
+   "img/site/flu0255-shot2.webp",
+   "img/site/flu0255-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8452,8 +9910,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система со смесителем, хром",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0100.webp",
-   "img/chu0100-d.webp"
+   "img/site/chu0100-shot1.webp",
+   "img/site/chu0100-shot2.webp",
+   "img/site/chu0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8503,8 +9962,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система со смесителем, оружейная сталь",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0145.webp",
-   "img/chu0145-d.webp"
+   "img/site/chu0145-shot1.webp",
+   "img/site/chu0145-shot2.webp",
+   "img/site/chu0145-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8554,8 +10014,12 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система со смесителем, шлифованное золото",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0150.webp",
-   "img/chu0150-d.webp"
+   "img/site/chu0150-shot1.webp",
+   "img/site/chu0150-shot2.webp",
+   "img/site/chu0150-int1.webp",
+   "img/site/chu0150-int2.webp",
+   "img/site/chu0150-int3.webp",
+   "img/site/chu0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8605,8 +10069,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система со смесителем, шлифованный никель",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0155.webp",
-   "img/chu0155-d.webp"
+   "img/site/chu0155-shot1.webp",
+   "img/site/chu0155-shot2.webp",
+   "img/site/chu0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8656,8 +10121,14 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом для ванны, хром",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0200.webp",
-   "img/chu0200-d.webp"
+   "img/site/chu0200-shot1.webp",
+   "img/site/chu0200-shot2.webp",
+   "img/site/chu0200-int1.webp",
+   "img/site/chu0200-int2.webp",
+   "img/site/chu0200-int3.webp",
+   "img/site/chu0200-int4.webp",
+   "img/site/chu0200-int5.webp",
+   "img/site/chu0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8707,8 +10178,13 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом для ванны, оружейная сталь",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0245.webp",
-   "img/chu0245-d.webp"
+   "img/site/chu0245-shot1.webp",
+   "img/site/chu0245-shot2.webp",
+   "img/site/chu0245-int1.webp",
+   "img/site/chu0245-int2.webp",
+   "img/site/chu0245-int3.webp",
+   "img/site/chu0245-int4.webp",
+   "img/site/chu0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8758,8 +10234,13 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом для ванны, шлифованное золото",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0250.webp",
-   "img/chu0250-d.webp"
+   "img/site/chu0250-shot1.webp",
+   "img/site/chu0250-shot2.webp",
+   "img/site/chu0250-int1.webp",
+   "img/site/chu0250-int2.webp",
+   "img/site/chu0250-int3.webp",
+   "img/site/chu0250-int4.webp",
+   "img/site/chu0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8809,8 +10290,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом для ванны, шлифованный никель",
   "text": "Излив на ванну\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0255.webp",
-   "img/chu0255-d.webp"
+   "img/site/chu0255-shot1.webp",
+   "img/site/chu0255-shot2.webp",
+   "img/site/chu0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8860,8 +10342,15 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с термостатическим смесителем, хром",
   "text": "Регулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0300.webp",
-   "img/chu0300-d.webp"
+   "img/site/chu0300-shot1.webp",
+   "img/site/chu0300-shot2.webp",
+   "img/site/chu0300-shot3.webp",
+   "img/site/chu0300-shot4.webp",
+   "img/site/aqds384s-shot9.webp",
+   "img/site/chu0300-int1.webp",
+   "img/site/chu0300-int2.webp",
+   "img/site/chu0300-int3.webp",
+   "img/site/chu0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8911,8 +10400,15 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с термостатическим смесителем, оружейная сталь",
   "text": "Регулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0345.webp",
-   "img/chu0345-d.webp"
+   "img/site/chu0345-shot1.webp",
+   "img/site/chu0345-shot2.webp",
+   "img/site/chu0345-shot3.webp",
+   "img/site/chu0345-shot4.webp",
+   "img/site/aqds385s-shot9.webp",
+   "img/site/chu0345-int1.webp",
+   "img/site/chu0345-int2.webp",
+   "img/site/chu0345-int3.webp",
+   "img/site/chu0345-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -8962,8 +10458,16 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с термостатическим смесителем, шлифованное золото",
   "text": "Регулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0350.webp",
-   "img/chu0350-d.webp"
+   "img/site/chu0350-shot1.webp",
+   "img/site/chu0350-shot2.webp",
+   "img/site/chu0350-shot3.webp",
+   "img/site/chu0350-shot4.webp",
+   "img/site/aqds386s-shot9.webp",
+   "img/site/chu0350-int1.webp",
+   "img/site/chu0350-int2.webp",
+   "img/site/chu0350-int3.webp",
+   "img/site/chu0350-int4.webp",
+   "img/site/chu0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9013,8 +10517,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с термостатическим смесителем, шлифованный никель",
   "text": "Регулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0355.webp",
-   "img/chu0355-d.webp"
+   "img/site/chu0355-shot1.webp",
+   "img/site/chu0355-shot2.webp",
+   "img/site/chu0350-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9064,8 +10569,13 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом, хром",
   "text": "Излив для душевой\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0400.webp",
-   "img/chu0400-d.webp"
+   "img/site/chu0400-shot1.webp",
+   "img/site/chu0400-shot2.webp",
+   "img/site/chu0400-shot3.webp",
+   "img/site/chu0400-shot4.webp",
+   "img/site/aqds381s-shot9.webp",
+   "img/site/chu0400-int1.webp",
+   "img/site/chu0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9115,8 +10625,14 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом, оружейная сталь",
   "text": "Излив для душевой\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0445.webp",
-   "img/chu0445-d.webp"
+   "img/site/chu0445-shot1.webp",
+   "img/site/chu0445-shot2.webp",
+   "img/site/chu0445-shot3.webp",
+   "img/site/chu0445-shot4.webp",
+   "img/site/aqds382s-shot9.webp",
+   "img/site/chu0445-int1.webp",
+   "img/site/chu0445-int2.webp",
+   "img/site/chu0445-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9166,8 +10682,13 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом, шлифованное золото",
   "text": "Излив для душевой\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0450.webp",
-   "img/chu0450-d.webp"
+   "img/site/chu0450-shot1.webp",
+   "img/site/chu0450-shot2.webp",
+   "img/site/chu0450-shot3.webp",
+   "img/site/chu0450-shot4.webp",
+   "img/site/aqds383s-shot9.webp",
+   "img/site/chu0450-int1.webp",
+   "img/site/chu0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9217,8 +10738,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевая система с изливом, шлифованный никель",
   "text": "Излив для душевой\nРегулируемая высота водоподводящей штанги\nРегулируемый по наклону верхний душ\nРегулируемый по высоте, повороту и наклону слайдер\nПолка из закаленного стекла",
   "images": [
-   "img/chu0455.webp",
-   "img/chu0455-d.webp"
+   "img/site/chu0455-shot1.webp",
+   "img/site/chu0455-shot2.webp",
+   "img/site/chu0450-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9268,8 +10790,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, штанга 700 мм, хром",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu1600.webp",
-   "img/chu1600-d.webp"
+   "img/site/chu1600-shot1.webp",
+   "img/site/chu1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9315,8 +10837,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, штанга 700 мм, оружейная сталь",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu1645.webp",
-   "img/chu1645-d.webp"
+   "img/site/chu1645-shot1.webp",
+   "img/site/chu1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9362,8 +10884,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, штанга 700 мм, шлифованное золото",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu1650.webp",
-   "img/chu1650-d.webp"
+   "img/site/chu1650-shot1.webp",
+   "img/site/chu1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9409,8 +10931,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, штанга 700 мм, шлифованный никель",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu1655.webp",
-   "img/chu1655-d.webp"
+   "img/site/chu1655-shot1.webp",
+   "img/site/chu1600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9456,8 +10978,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, душ-\"палочка\", штанга 700 мм, хром",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu2500.webp",
-   "img/chu2500-d.webp"
+   "img/site/chu2500-shot1.webp",
+   "img/site/chu2500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9495,8 +11017,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, душ-\"палочка\", штанга 700 мм, оружейная сталь",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu2545.webp",
-   "img/chu2545-d.webp"
+   "img/site/chu2545-shot1.webp",
+   "img/site/chu2500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9534,8 +11056,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, душ-\"палочка\", штанга 700 мм, шлифованное золото",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu2550.webp",
-   "img/chu2550-d.webp"
+   "img/site/chu2550-shot1.webp",
+   "img/site/chu2500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9573,8 +11095,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, душ-\"палочка\", штанга 700 мм, шлифованный никель",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu2555.webp",
-   "img/chu2555-d.webp"
+   "img/site/chu2555-shot1.webp",
+   "img/site/chu2500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9612,8 +11134,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, круглый, хром",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0500.webp",
-   "img/chu0500-d.webp"
+   "img/site/chu0500-shot1.webp",
+   "img/site/chu0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9659,8 +11181,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, круглый, оружейная сталь",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0545.webp",
-   "img/chu0545-d.webp"
+   "img/site/chu0545-shot1.webp",
+   "img/site/chu0545-int1.webp",
+   "img/site/chu0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9706,8 +11229,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, круглый, шлифованное золото",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0550.webp",
-   "img/chu0550-d.webp"
+   "img/site/chu0550-shot1.webp",
+   "img/site/chu0550-int1.webp",
+   "img/site/chu0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9753,8 +11277,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, круглый, шлифованный никель",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0555.webp",
-   "img/chu0555-d.webp"
+   "img/site/chu0555-shot1.webp",
+   "img/site/chu0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9800,8 +11324,11 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, хром",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0600.webp",
-   "img/chu0600-d.webp"
+   "img/site/chu0600-shot1.webp",
+   "img/site/chu0600-int1.webp",
+   "img/site/chu0600-int2.webp",
+   "img/site/chu0600-int3.webp",
+   "img/site/chu0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9847,8 +11374,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, оружейная сталь",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0645.webp",
-   "img/chu0645-d.webp"
+   "img/site/chu0645-shot1.webp",
+   "img/site/cla0645-int4.webp",
+   "img/site/chu0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9894,8 +11422,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, квадратный, шлифованное золото",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu0650.webp",
-   "img/chu0650-d.webp"
+   "img/site/chu0650-shot1.webp",
+   "img/site/chu0650-int1.webp",
+   "img/site/chu0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9941,8 +11470,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Душевой гарнитур, круглый, штанга 700 мм, хром",
   "text": "Регулируемый по высоте, повороту и наклону слайдер",
   "images": [
-   "img/chu1500.webp",
-   "img/chu1500-d.webp"
+   "img/site/chu1500-shot1.webp",
+   "img/site/chu1500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -9988,8 +11517,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, круглый, хром",
   "text": "",
   "images": [
-   "img/chu0700.webp",
-   "img/chu0700-d.webp"
+   "img/site/aqds381s-shot9.webp",
+   "img/site/chu0700-int1.webp",
+   "img/site/aqds381s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10023,8 +11553,11 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, круглый, оружейная сталь",
   "text": "",
   "images": [
-   "img/chu0745.webp",
-   "img/chu0745-d.webp"
+   "img/site/aqds382s-shot9.webp",
+   "img/site/chu0745-int1.webp",
+   "img/site/chu0745-int2.webp",
+   "img/site/chu0745-int3.webp",
+   "img/site/aqds381s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10058,8 +11591,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, круглый, шлифованное золото",
   "text": "",
   "images": [
-   "img/chu0750.webp",
-   "img/chu0750-d.webp"
+   "img/site/aqds383s-shot9.webp",
+   "img/site/chu0750-int1.webp",
+   "img/site/aqds381s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10093,8 +11627,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, круглый, шлифованный никель",
   "text": "",
   "images": [
-   "img/chu0755.webp",
-   "img/chu0755-d.webp"
+   "img/site/chu0755-shot1.webp",
+   "img/site/aqds381s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10128,8 +11662,12 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, квадратный, хром",
   "text": "",
   "images": [
-   "img/chu0800.webp",
-   "img/chu0800-d.webp"
+   "img/site/aqds384s-shot9.webp",
+   "img/site/chu0800-int1.webp",
+   "img/site/chu0800-int2.webp",
+   "img/site/chu0800-int3.webp",
+   "img/site/chu0800-int4.webp",
+   "img/site/aqds384s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10163,8 +11701,11 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, квадратный, оружейная сталь",
   "text": "",
   "images": [
-   "img/chu0845.webp",
-   "img/chu0845-d.webp"
+   "img/site/aqds385s-shot9.webp",
+   "img/site/chu0845-int1.webp",
+   "img/site/chu0845-int2.webp",
+   "img/site/chu0845-int3.webp",
+   "img/site/aqds384s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10198,8 +11739,13 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, квадратный, шлифованное золото",
   "text": "",
   "images": [
-   "img/chu0850.webp",
-   "img/chu0850-d.webp"
+   "img/site/aqds386s-shot9.webp",
+   "img/site/chu0850-int1.webp",
+   "img/site/chu0850-int2.webp",
+   "img/site/chu0850-int3.webp",
+   "img/site/chu0850-int4.webp",
+   "img/site/chu0850-int5.webp",
+   "img/site/aqds384s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10233,8 +11779,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ, квадратный, шлифованный никель",
   "text": "",
   "images": [
-   "img/chu0855.webp",
-   "img/chu0855-d.webp"
+   "img/site/chu0855-shot1.webp",
+   "img/site/aqds384s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10268,8 +11814,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ с поворотным диском, круглый, хром",
   "text": "Струя Рейн / Rain, 3 варианта диаметра",
   "images": [
-   "img/chu1700.webp",
-   "img/chu1700-d.webp"
+   "img/site/chu1700-shot1.webp",
+   "img/site/chu1700-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10299,8 +11845,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ-\"палочка\", хром",
   "text": "",
   "images": [
-   "img/chu2700.webp",
-   "img/chu2700-d.webp"
+   "img/site/aqds600s-shot9.webp",
+   "img/site/aqds600s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10326,8 +11872,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ-\"палочка\", оружейная сталь",
   "text": "",
   "images": [
-   "img/chu2745.webp",
-   "img/chu2745-d.webp"
+   "img/site/aqds601s-shot9.webp",
+   "img/site/aqds601s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10353,8 +11899,10 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ-\"палочка\", шлифованное золото",
   "text": "",
   "images": [
-   "img/chu2750.webp",
-   "img/chu2750-d.webp"
+   "img/site/aqds602s-shot9.webp",
+   "img/site/chu2750-int1.webp",
+   "img/site/chu2750-int2.webp",
+   "img/site/aqds602s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10380,8 +11928,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Ручной душ-\"палочка\", шлифованный никель",
   "text": "",
   "images": [
-   "img/chu2755.webp",
-   "img/chu2755-d.webp"
+   "img/site/chu2755-shot1.webp",
+   "img/site/aqds602s-shot10.webp"
   ],
   "docs": [],
   "specs": [
@@ -10407,8 +11955,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, круглый, хром",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu0900.webp",
-   "img/chu0900-d.webp"
+   "img/site/aqds381s-shot2.webp",
+   "img/site/chu0400-shot4.webp",
+   "img/site/aqds381s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10438,8 +11987,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, круглый, оружейная сталь",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu0945.webp",
-   "img/chu0945-d.webp"
+   "img/site/aqds382s-shot2.webp",
+   "img/site/chu0445-shot4.webp",
+   "img/site/aqds382s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10469,8 +12019,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, круглый, шлифованное золото",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu0950.webp",
-   "img/chu0950-d.webp"
+   "img/site/aqds383s-shot2.webp",
+   "img/site/chu0450-shot4.webp",
+   "img/site/aqds383s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10500,8 +12051,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, круглый, шлифованный никель",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu0955.webp",
-   "img/chu0955-d.webp"
+   "img/site/chu0955-shot1.webp",
+   "img/site/aqds383s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10531,8 +12082,12 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, квадратный, хром",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1000.webp",
-   "img/chu1000-d.webp"
+   "img/site/aqds384s-shot2.webp",
+   "img/site/chu0300-shot4.webp",
+   "img/site/chu1000-int1.webp",
+   "img/site/chu1000-int2.webp",
+   "img/site/chu1000-int3.webp",
+   "img/site/aqds384s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10562,8 +12117,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, квадратный, оружейная сталь",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1045.webp",
-   "img/chu1045-d.webp"
+   "img/site/aqds385s-shot2.webp",
+   "img/site/chu0345-shot4.webp",
+   "img/site/aqds385s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10593,8 +12149,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, квадратный, шлифованное золото",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1050.webp",
-   "img/chu1050-d.webp"
+   "img/site/aqds386s-shot2.webp",
+   "img/site/chu0350-shot4.webp",
+   "img/site/aqds386s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10624,8 +12181,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, квадратный, шлифованный никель",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1055.webp",
-   "img/chu1055-d.webp"
+   "img/site/chu1055-shot1.webp",
+   "img/site/aqds386s-shot3.webp"
   ],
   "docs": [],
   "specs": [
@@ -10655,8 +12212,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, металлический, квадратный, хром",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1900.webp",
-   "img/chu1900-d.webp"
+   "img/site/chu1900-shot1.webp",
+   "img/site/chu1900-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10686,8 +12243,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, металлический, квадратный, оружейная сталь",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1945.webp",
-   "img/chu1945-d.webp"
+   "img/site/chu1945-shot1.webp",
+   "img/site/chu1945-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10717,8 +12274,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, металлический, квадратный, шлифованное золото",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1950.webp",
-   "img/chu1950-d.webp"
+   "img/site/chu1950-shot1.webp",
+   "img/site/chu1950-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10748,8 +12305,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Верхний душ, металлический, квадратный, шлифованный никель",
   "text": "Регулируемый угол наклона",
   "images": [
-   "img/chu1955.webp",
-   "img/chu1955-d.webp"
+   "img/site/chu1955-shot1.webp",
+   "img/site/chu1950-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10779,8 +12336,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа, хром",
   "text": "",
   "images": [
-   "img/chu1100.webp",
-   "img/chu1100-d.webp"
+   "img/site/aqds381s-shot4.webp",
+   "img/site/aqds381s-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -10798,8 +12355,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа, оружейная сталь",
   "text": "",
   "images": [
-   "img/chu1145.webp",
-   "img/chu1145-d.webp"
+   "img/site/aqds382s-shot4.webp",
+   "img/site/aqds382s-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -10817,8 +12374,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа, шлифованное золото",
   "text": "",
   "images": [
-   "img/chu1150.webp",
-   "img/chu1150-d.webp"
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds383s-shot4.webp",
+   "img/site/aqds382s-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -10836,8 +12394,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа, шлифованный никель",
   "text": "",
   "images": [
-   "img/chu1155.webp",
-   "img/chu1155-d.webp"
+   "img/site/chu1155-shot1.webp",
+   "img/site/aqds382s-shot5.webp"
   ],
   "docs": [],
   "specs": [
@@ -10855,8 +12413,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа потолочный, хром",
   "text": "",
   "images": [
-   "img/chu2100.webp",
-   "img/chu2100-d.webp"
+   "img/site/chu2100-shot1.webp",
+   "img/site/chu2100-int1.webp",
+   "img/site/chu2100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10874,8 +12433,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа потолочный, оружейная сталь",
   "text": "",
   "images": [
-   "img/chu2145.webp",
-   "img/chu2145-d.webp"
+   "img/site/chu2145-shot1.webp",
+   "img/site/chu2100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10893,8 +12452,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Кронштейн для верхнего душа потолочный, шлифованное золото",
   "text": "",
   "images": [
-   "img/chu2150.webp",
-   "img/chu2150-d.webp"
+   "img/site/chu2150-shot1.webp",
+   "img/site/chu2100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -10931,8 +12490,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Шланг 1600, хром",
   "text": "Конические гайки\nЗащита от скручивания",
   "images": [
-   "img/chu1200.webp",
-   "img/chu1200-d.webp"
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot11.webp",
+   "img/site/aqds381s-shot12.webp"
   ],
   "docs": [],
   "specs": [
@@ -10954,8 +12514,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Шланг 1600, оружейная сталь",
   "text": "Конические гайки\nЗащита от скручивания",
   "images": [
-   "img/chu1245.webp",
-   "img/chu1245-d.webp"
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds382s-shot11.webp",
+   "img/site/aqds381s-shot12.webp"
   ],
   "docs": [],
   "specs": [
@@ -10977,8 +12538,9 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Шланг 1600, шлифованное золото",
   "text": "Конические гайки\nЗащита от скручивания",
   "images": [
-   "img/chu1250.webp",
-   "img/chu1250-d.webp"
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds383s-shot11.webp",
+   "img/site/aqds381s-shot12.webp"
   ],
   "docs": [],
   "specs": [
@@ -11000,8 +12562,8 @@ window.CATALOG = {
   "title": "AQD ЧУВА / CHUVA Шланг 1600, шлифованный никель",
   "text": "Конические гайки\nЗащита от скручивания",
   "images": [
-   "img/chu1255.webp",
-   "img/chu1255-d.webp"
+   "img/site/chu1255-shot1.webp",
+   "img/site/aqds381s-shot12.webp"
   ],
   "docs": [],
   "specs": [
@@ -11023,8 +12585,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение, хром",
   "text": "",
   "images": [
-   "img/ace1100.webp",
-   "img/ace1100-d.webp"
+   "img/site/ace1100-shot1.webp",
+   "img/site/ace1100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11042,8 +12604,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение, оружейная сталь",
   "text": "",
   "images": [
-   "img/ace1145.webp",
-   "img/ace1145-d.webp"
+   "img/site/ace1145-shot1.webp",
+   "img/site/ace1145-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11061,8 +12623,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение, шлифованное золото",
   "text": "",
   "images": [
-   "img/ace1150.webp",
-   "img/ace1150-d.webp"
+   "img/site/ace1150-shot1.webp",
+   "img/site/ace1150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11080,8 +12642,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение, шлифованный никель",
   "text": "",
   "images": [
-   "img/ace1155.webp",
-   "img/ace1155-d.webp"
+   "img/site/ace1155-shot1.webp",
+   "img/site/ace1150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11099,8 +12661,9 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение с держателем ручного душа, хром",
   "text": "Встроенный держатель ручного душа",
   "images": [
-   "img/ace1200.webp",
-   "img/ace1200-d.webp"
+   "img/site/aqds381s-shot13.webp",
+   "img/site/chu0700-int1.webp",
+   "img/site/aqds381s-shot14.webp"
   ],
   "docs": [],
   "specs": [
@@ -11118,8 +12681,10 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение с держателем ручного душа, оружейная сталь",
   "text": "Встроенный держатель ручного душа",
   "images": [
-   "img/ace1245.webp",
-   "img/ace1245-d.webp"
+   "img/site/aqds382s-shot13.webp",
+   "img/site/ace1245-int1.webp",
+   "img/site/ace0245-int2.webp",
+   "img/site/aqds382s-shot14.webp"
   ],
   "docs": [],
   "specs": [
@@ -11137,8 +12702,9 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение с держателем ручного душа, шлифованное золото",
   "text": "Встроенный держатель ручного душа",
   "images": [
-   "img/ace1250.webp",
-   "img/ace1250-d.webp"
+   "img/site/aqds383s-shot13.webp",
+   "img/site/chu0750-int1.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [
@@ -11156,8 +12722,8 @@ window.CATALOG = {
   "title": "AQD АЦЕНО / ACENO Шланговое подключение с держателем ручного душа, шлифованный никель",
   "text": "Встроенный держатель ручного душа",
   "images": [
-   "img/ace1255.webp",
-   "img/ace1255-d.webp"
+   "img/site/ace1255-shot1.webp",
+   "img/site/aqds383s-shot14.webp"
   ],
   "docs": [],
   "specs": [
@@ -11175,8 +12741,14 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, АкваЛок / AquaLock, со скрытой частью, хром",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0100.webp",
-   "img/pur0100-d.webp"
+   "img/site/pur0100-shot1.webp",
+   "img/site/pur0100-shot2.webp",
+   "img/site/pur0100-shot3.webp",
+   "img/site/pur0100-shot4.webp",
+   "img/site/pur0100-int1.webp",
+   "img/site/pur0100-int2.webp",
+   "img/site/pur0100-int3.webp",
+   "img/site/pur0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11210,8 +12782,11 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, АкваЛок / AquaLock, со скрытой частью, оружейная сталь",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0145.webp",
-   "img/pur0145-d.webp"
+   "img/site/pur0145-shot1.webp",
+   "img/site/pur0145-shot2.webp",
+   "img/site/pur0145-shot3.webp",
+   "img/site/pur0145-shot4.webp",
+   "img/site/pur0145-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11245,8 +12820,11 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, АкваЛок / AquaLock, со скрытой частью, шлифованное золото",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0150.webp",
-   "img/pur0150-d.webp"
+   "img/site/pur0150-shot1.webp",
+   "img/site/pur0150-shot2.webp",
+   "img/site/pur0150-shot3.webp",
+   "img/site/pur0150-shot4.webp",
+   "img/site/pur0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11280,8 +12858,11 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, АкваЛок / AquaLock, со скрытой частью, шлифованный никель",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0155.webp",
-   "img/pur0155-d.webp"
+   "img/site/pur0155-shot1.webp",
+   "img/site/pur0155-shot2.webp",
+   "img/site/pur0155-shot3.webp",
+   "img/site/pur0155-shot4.webp",
+   "img/site/pur0150-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11315,8 +12896,12 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, со скрытой частью, хром",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0200.webp",
-   "img/pur0200-d.webp"
+   "img/site/pur0200-shot1.webp",
+   "img/site/pur0200-shot2.webp",
+   "img/site/pur0200-int1.webp",
+   "img/site/pur0200-int2.webp",
+   "img/site/pur0200-int3.webp",
+   "img/site/pur0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11346,8 +12931,12 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, со скрытой частью, оружейная сталь",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0245.webp",
-   "img/pur0245-d.webp"
+   "img/site/pur0245-shot1.webp",
+   "img/site/pur0245-shot2.webp",
+   "img/site/pur0245-int1.webp",
+   "img/site/pur0245-int2.webp",
+   "img/site/pur0245-int3.webp",
+   "img/site/pur0245-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11377,8 +12966,12 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, со скрытой частью, шлифованное золото",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0250.webp",
-   "img/pur0250-d.webp"
+   "img/site/pur0250-shot1.webp",
+   "img/site/pur0250-shot2.webp",
+   "img/site/pur0250-int1.webp",
+   "img/site/pur0250-int2.webp",
+   "img/site/pur0250-int3.webp",
+   "img/site/pur0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11408,8 +13001,9 @@ window.CATALOG = {
   "title": "AQD ПУРЕЗА / PUREZA Смеситель скрытого монтажа с гигиеническим душем, со скрытой частью, шлифованный никель",
   "text": "Скрытая часть в комплекте",
   "images": [
-   "img/pur0255.webp",
-   "img/pur0255-d.webp"
+   "img/site/pur0255-shot1.webp",
+   "img/site/pur0255-shot2.webp",
+   "img/site/pur0250-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -11439,8 +13033,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Крючок, хром",
   "text": "",
   "images": [
-   "img/pon0100.webp",
-   "img/pon0100-d.webp"
+   "img/site/pon0100-shot1.webp",
+   "img/site/pon0100-int1.webp",
+   "img/site/pon0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11449,8 +13044,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Крючок, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0145.webp",
-   "img/pon0145-d.webp"
+   "img/site/pon0145-shot1.webp",
+   "img/site/pon0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11459,8 +13054,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Крючок, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0150.webp",
-   "img/pon0150-d.webp"
+   "img/site/pon0150-shot1.webp",
+   "img/site/pon0150-int1.webp",
+   "img/site/pon0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11469,8 +13065,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Крючок, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0155.webp",
-   "img/pon0155-d.webp"
+   "img/site/pon0155-shot1.webp",
+   "img/site/pon0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11479,8 +13075,13 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Стакан для зубных щеток, хром",
   "text": "",
   "images": [
-   "img/pon0200.webp",
-   "img/pon0200-d.webp"
+   "img/site/pon0200-shot1.webp",
+   "img/site/pon0200-int1.webp",
+   "img/site/pon0200-int2.webp",
+   "img/site/pon0200-int3.webp",
+   "img/site/pon0200-int4.webp",
+   "img/site/pon0200-int5.webp",
+   "img/site/pon0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11489,8 +13090,11 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Стакан для зубных щеток, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0245.webp",
-   "img/pon0245-d.webp"
+   "img/site/pon0245-shot1.webp",
+   "img/site/pon0245-int1.webp",
+   "img/site/pon0245-int2.webp",
+   "img/site/pon0245-int3.webp",
+   "img/site/pon0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11499,8 +13103,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Стакан для зубных щеток, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0250.webp",
-   "img/pon0250-d.webp"
+   "img/site/pon0250-shot1.webp",
+   "img/site/pon0250-int1.webp",
+   "img/site/pon0250-int2.webp",
+   "img/site/pon0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11509,8 +13115,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Стакан для зубных щеток, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0255.webp",
-   "img/pon0255-d.webp"
+   "img/site/pon0255-shot1.webp",
+   "img/site/pon0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11519,8 +13125,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Мыльница, хром",
   "text": "",
   "images": [
-   "img/pon0300.webp",
-   "img/pon0300-d.webp"
+   "img/site/pon0300-shot1.webp",
+   "img/site/pon0300-int1.webp",
+   "img/site/pon0300-int2.webp",
+   "img/site/pon0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11529,8 +13137,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Мыльница, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0345.webp",
-   "img/pon0345-d.webp"
+   "img/site/pon0345-shot1.webp",
+   "img/site/pon0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11539,8 +13147,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Мыльница, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0350.webp",
-   "img/pon0350-d.webp"
+   "img/site/pon0350-shot1.webp",
+   "img/site/pon0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11549,8 +13157,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Мыльница, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0355.webp",
-   "img/pon0355-d.webp"
+   "img/site/pon0355-shot1.webp",
+   "img/site/pon0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11559,8 +13167,12 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Дозатор для жидкого мыла, хром",
   "text": "",
   "images": [
-   "img/pon0400.webp",
-   "img/pon0400-d.webp"
+   "img/site/pon0400-shot1.webp",
+   "img/site/pon0400-int1.webp",
+   "img/site/pon0400-int2.webp",
+   "img/site/pon0400-int3.webp",
+   "img/site/pon0400-int4.webp",
+   "img/site/pon0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11569,8 +13181,12 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Дозатор для жидкого мыла, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0445.webp",
-   "img/pon0445-d.webp"
+   "img/site/pon0445-shot1.webp",
+   "img/site/pon0445-int1.webp",
+   "img/site/pon0445-int2.webp",
+   "img/site/pon0445-int3.webp",
+   "img/site/pon0445-int4.webp",
+   "img/site/pon0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11579,8 +13195,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Дозатор для жидкого мыла, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0450.webp",
-   "img/pon0450-d.webp"
+   "img/site/pon0450-shot1.webp",
+   "img/site/pon0450-int1.webp",
+   "img/site/pon0450-int2.webp",
+   "img/site/pon0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11589,8 +13207,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Дозатор для жидкого мыла, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0455.webp",
-   "img/pon0455-d.webp"
+   "img/site/pon0455-shot1.webp",
+   "img/site/pon0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11599,8 +13217,11 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Кольцо для полотенец, хром",
   "text": "",
   "images": [
-   "img/pon0500.webp",
-   "img/pon0500-d.webp"
+   "img/site/pon0500-shot1.webp",
+   "img/site/pon0500-int1.webp",
+   "img/site/pon0500-int2.webp",
+   "img/site/pon0500-int3.webp",
+   "img/site/pon0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11609,8 +13230,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Кольцо для полотенец, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0545.webp",
-   "img/pon0545-d.webp"
+   "img/site/pon0545-shot1.webp",
+   "img/site/pon0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11619,8 +13240,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Кольцо для полотенец, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0550.webp",
-   "img/pon0550-d.webp"
+   "img/site/pon0550-shot1.webp",
+   "img/site/pon0550-int1.webp",
+   "img/site/pon0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11629,8 +13251,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Кольцо для полотенец, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0555.webp",
-   "img/pon0555-d.webp"
+   "img/site/pon0555-shot1.webp",
+   "img/site/pon0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11639,8 +13261,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Штанга для полотенец 600, хром",
   "text": "",
   "images": [
-   "img/pon0600.webp",
-   "img/pon0600-d.webp"
+   "img/site/pon0600-shot1.webp",
+   "img/site/pon0600-int1.webp",
+   "img/site/pon0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11649,8 +13272,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Штанга для полотенец 600, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0645.webp",
-   "img/pon0645-d.webp"
+   "img/site/pon0645-shot1.webp",
+   "img/site/pon0645-int1.webp",
+   "img/site/pon0645-int2.webp",
+   "img/site/pon0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11659,8 +13284,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Штанга для полотенец 600, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0650.webp",
-   "img/pon0650-d.webp"
+   "img/site/pon0650-shot1.webp",
+   "img/site/pon0650-int1.webp",
+   "img/site/pon0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11669,8 +13295,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Штанга для полотенец 600, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0655.webp",
-   "img/pon0655-d.webp"
+   "img/site/pon0655-shot1.webp",
+   "img/site/pon0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11679,8 +13305,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Штанга для полотенец двойная 600, хром",
   "text": "",
   "images": [
-   "img/pon0700.webp",
-   "img/pon0700-d.webp"
+   "img/site/pon0700-shot1.webp",
+   "img/site/pon0700-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11689,8 +13315,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Полка для полотенец 600, хром",
   "text": "",
   "images": [
-   "img/pon0800.webp",
-   "img/pon0800-d.webp"
+   "img/site/pon0800-shot1.webp",
+   "img/site/pon0800-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11699,8 +13325,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Держатель для туалетной бумаги, хром",
   "text": "",
   "images": [
-   "img/pon0900.webp",
-   "img/pon0900-d.webp"
+   "img/site/pon0900-shot1.webp",
+   "img/site/pon0900-int1.webp",
+   "img/site/pon0900-int2.webp",
+   "img/site/pon0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11709,8 +13337,14 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Держатель для туалетной бумаги, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon0945.webp",
-   "img/pon0945-d.webp"
+   "img/site/pon0945-shot1.webp",
+   "img/site/pon0945-int1.webp",
+   "img/site/pon0945-int2.webp",
+   "img/site/pon0945-int3.webp",
+   "img/site/pon0945-int4.webp",
+   "img/site/pon0945-int5.webp",
+   "img/site/pon0945-int6.webp",
+   "img/site/pon0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11719,8 +13353,9 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Держатель для туалетной бумаги, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon0950.webp",
-   "img/pon0950-d.webp"
+   "img/site/pon0950-shot1.webp",
+   "img/site/pon0950-int1.webp",
+   "img/site/pon0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11729,8 +13364,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Держатель для туалетной бумаги, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon0955.webp",
-   "img/pon0955-d.webp"
+   "img/site/pon0955-shot1.webp",
+   "img/site/pon0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11739,8 +13374,11 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Ёршик для унитаза, хром",
   "text": "",
   "images": [
-   "img/pon1000.webp",
-   "img/pon1000-d.webp"
+   "img/site/pon1000-shot1.webp",
+   "img/site/pon1000-int1.webp",
+   "img/site/pon1000-int2.webp",
+   "img/site/pon1000-int3.webp",
+   "img/site/pon1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11749,8 +13387,12 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Ёршик для унитаза, оружейная сталь",
   "text": "",
   "images": [
-   "img/pon1045.webp",
-   "img/pon1045-d.webp"
+   "img/site/pon1045-shot1.webp",
+   "img/site/pon1045-int1.webp",
+   "img/site/pon1045-int2.webp",
+   "img/site/pon1045-int3.webp",
+   "img/site/pon1045-int4.webp",
+   "img/site/pon1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11759,8 +13401,10 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Ёршик для унитаза, шлифованное золото",
   "text": "",
   "images": [
-   "img/pon1050.webp",
-   "img/pon1050-d.webp"
+   "img/site/pon1050-shot1.webp",
+   "img/site/pon1050-int1.webp",
+   "img/site/pon1050-int2.webp",
+   "img/site/pon1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11769,8 +13413,8 @@ window.CATALOG = {
   "title": "AQD ПОНТО / PONTO Ёршик для унитаза, шлифованный никель",
   "text": "",
   "images": [
-   "img/pon1055.webp",
-   "img/pon1055-d.webp"
+   "img/site/pon1055-shot1.webp",
+   "img/site/pon1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11779,8 +13423,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Крючок, хром",
   "text": "",
   "images": [
-   "img/res0100.webp",
-   "img/res0100-d.webp"
+   "img/site/res0100-shot1.webp",
+   "img/site/res0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11789,8 +13433,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Крючок, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0145.webp",
-   "img/res0145-d.webp"
+   "img/site/res0145-shot1.webp",
+   "img/site/res0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11799,8 +13443,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Крючок, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0150.webp",
-   "img/res0150-d.webp"
+   "img/site/res0150-shot1.webp",
+   "img/site/res0100-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11809,8 +13453,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Стакан для зубных щеток, хром",
   "text": "",
   "images": [
-   "img/res0200.webp",
-   "img/res0200-d.webp"
+   "img/site/res0200-shot1.webp",
+   "img/site/res0200-int1.webp",
+   "img/site/res0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11819,8 +13464,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Стакан для зубных щеток, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0245.webp",
-   "img/res0245-d.webp"
+   "img/site/res0245-shot1.webp",
+   "img/site/res0245-int1.webp",
+   "img/site/res0245-int2.webp",
+   "img/site/res0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11829,8 +13476,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Стакан для зубных щеток, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0250.webp",
-   "img/res0250-d.webp"
+   "img/site/res0250-shot1.webp",
+   "img/site/res0250-int1.webp",
+   "img/site/res0250-int2.webp",
+   "img/site/res0200-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11839,8 +13488,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Мыльница, хром",
   "text": "",
   "images": [
-   "img/res0300.webp",
-   "img/res0300-d.webp"
+   "img/site/res0300-shot1.webp",
+   "img/site/res0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11849,8 +13498,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Мыльница, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0345.webp",
-   "img/res0345-d.webp"
+   "img/site/res0345-shot1.webp",
+   "img/site/res0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11859,8 +13508,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Мыльница, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0350.webp",
-   "img/res0350-d.webp"
+   "img/site/res0350-shot1.webp",
+   "img/site/res0350-int1.webp",
+   "img/site/res0350-int2.webp",
+   "img/site/res0300-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11869,8 +13520,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Дозатор для жидкого мыла, хром",
   "text": "",
   "images": [
-   "img/res0400.webp",
-   "img/res0400-d.webp"
+   "img/site/res0400-shot1.webp",
+   "img/site/res0400-int1.webp",
+   "img/site/res0400-int2.webp",
+   "img/site/res0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11879,8 +13532,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Дозатор для жидкого мыла, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0445.webp",
-   "img/res0445-d.webp"
+   "img/site/res0445-shot1.webp",
+   "img/site/res0445-int1.webp",
+   "img/site/res0445-int2.webp",
+   "img/site/res0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11889,8 +13544,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Дозатор для жидкого мыла, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0450.webp",
-   "img/res0450-d.webp"
+   "img/site/res0450-shot1.webp",
+   "img/site/res0400-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11899,8 +13554,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Кольцо для полотенец, хром",
   "text": "",
   "images": [
-   "img/res0500.webp",
-   "img/res0500-d.webp"
+   "img/site/res0500-shot1.webp",
+   "img/site/res0500-int1.webp",
+   "img/site/res0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11909,8 +13565,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Кольцо для полотенец, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0545.webp",
-   "img/res0545-d.webp"
+   "img/site/res0545-shot1.webp",
+   "img/site/res0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11919,8 +13575,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Кольцо для полотенец, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0550.webp",
-   "img/res0550-d.webp"
+   "img/site/res0550-shot1.webp",
+   "img/site/res0500-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11929,8 +13585,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Штанга для полотенец 600, хром",
   "text": "",
   "images": [
-   "img/res0600.webp",
-   "img/res0600-d.webp"
+   "img/site/res0600-shot1.webp",
+   "img/site/res0600-int1.webp",
+   "img/site/res0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11939,8 +13596,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Штанга для полотенец 600, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0645.webp",
-   "img/res0645-d.webp"
+   "img/site/res0645-shot1.webp",
+   "img/site/res0645-int1.webp",
+   "img/site/res0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11949,8 +13607,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Штанга для полотенец 600, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0650.webp",
-   "img/res0650-d.webp"
+   "img/site/res0650-shot1.webp",
+   "img/site/res0650-int1.webp",
+   "img/site/res0600-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11959,8 +13618,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Штанга для полотенец двойная 600, хром",
   "text": "",
   "images": [
-   "img/res0700.webp",
-   "img/res0700-d.webp"
+   "img/site/res0700-shot1.webp",
+   "img/site/res0700-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11969,8 +13628,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Полка для полотенец 600, хром",
   "text": "",
   "images": [
-   "img/res0800.webp",
-   "img/res0800-d.webp"
+   "img/site/res0800-shot1.webp",
+   "img/site/res0800-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11979,8 +13638,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Держатель для туалетной бумаги, хром",
   "text": "",
   "images": [
-   "img/res0900.webp",
-   "img/res0900-d.webp"
+   "img/site/res0900-shot1.webp",
+   "img/site/res0900-int1.webp",
+   "img/site/res0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11989,8 +13649,8 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Держатель для туалетной бумаги, оружейная сталь",
   "text": "",
   "images": [
-   "img/res0945.webp",
-   "img/res0945-d.webp"
+   "img/site/res0945-shot1.webp",
+   "img/site/res0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -11999,8 +13659,11 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Держатель для туалетной бумаги, шлифованное золото",
   "text": "",
   "images": [
-   "img/res0950.webp",
-   "img/res0950-d.webp"
+   "img/site/res0950-shot1.webp",
+   "img/site/res0950-int1.webp",
+   "img/site/res0950-int2.webp",
+   "img/site/res0950-int3.webp",
+   "img/site/res0900-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -12009,8 +13672,10 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Ёршик для унитаза, хром",
   "text": "",
   "images": [
-   "img/res1000.webp",
-   "img/res1000-d.webp"
+   "img/site/res1000-shot1.webp",
+   "img/site/res1000-int1.webp",
+   "img/site/res1000-int2.webp",
+   "img/site/res1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -12019,8 +13684,9 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Ёршик для унитаза, оружейная сталь",
   "text": "",
   "images": [
-   "img/res1045.webp",
-   "img/res1045-d.webp"
+   "img/site/res1045-shot1.webp",
+   "img/site/res1045-int1.webp",
+   "img/site/res1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -12029,8 +13695,11 @@ window.CATALOG = {
   "title": "AQD РЕСПИНГО / RESPINGO Ёршик для унитаза, шлифованное золото",
   "text": "",
   "images": [
-   "img/res1050.webp",
-   "img/res1050-d.webp"
+   "img/site/res1050-shot1.webp",
+   "img/site/res1050-int1.webp",
+   "img/site/res1050-int2.webp",
+   "img/site/res1050-int3.webp",
+   "img/site/res1000-scheme1.webp"
   ],
   "docs": [],
   "specs": []
@@ -12039,8 +13708,11 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни с каналом для питьевой воды, хром",
   "text": "Канал для питьевой воды\nАэрированная струя\nПоворотный излив",
   "images": [
-   "img/asi0100.webp",
-   "img/asi0100-d.webp"
+   "img/site/asi0100-shot1.webp",
+   "img/site/asi0100-int1.webp",
+   "img/site/asi0100-int2.webp",
+   "img/site/asi0100-int3.webp",
+   "img/site/asi0100-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12070,8 +13742,9 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни, хром",
   "text": "Поворотный излив\nРукоятку можно разместить справа или слева",
   "images": [
-   "img/asi0300.webp",
-   "img/asi0300-d.webp"
+   "img/site/asi0300-shot1.webp",
+   "img/site/asi0300-shot2.webp",
+   "img/site/asi0300-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12105,8 +13778,9 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни, хром",
   "text": "Поворотный излив\nРукоятку можно разместить справа или слева",
   "images": [
-   "img/asi0400.webp",
-   "img/asi0400-d.webp"
+   "img/site/asi0400-shot1.webp",
+   "img/site/asi0400-shot2.webp",
+   "img/site/asi0400-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12140,8 +13814,11 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни с вытяжным изливом, 2 типа струй, хром",
   "text": "Вытяжной поворотный излив\nДлина вытяжного излива регулируется в пределах 300-600 мм\nМагнитный фиксатор душа\nУтяжелитель для плавного хода шланга",
   "images": [
-   "img/asi0200.webp",
-   "img/asi0200-d.webp"
+   "img/site/asi0200-shot1.webp",
+   "img/site/asi0200-int1.webp",
+   "img/site/asi0200-int2.webp",
+   "img/site/asi0200-int3.webp",
+   "img/site/asi0200-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12175,8 +13852,9 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни с вытяжным изливом, 2 типа струй, хром",
   "text": "Вытяжной поворотный излив\nДлина вытяжного излива регулируется в пределах 300-600 мм\nМагнитный фиксатор душа\nУтяжелитель для плавного хода шланга",
   "images": [
-   "img/asi0500.webp",
-   "img/asi0500-d.webp"
+   "img/site/asi0500-shot1.webp",
+   "img/site/asi0500-shot2.webp",
+   "img/site/asi0500-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12210,8 +13888,9 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни с вытяжным изливом, 2 типа струй, хром",
   "text": "Вытяжной поворотный излив\nДлина вытяжного излива регулируется в пределах 300-600 мм\nМагнитный фиксатор душа\nУтяжелитель для плавного хода шланга",
   "images": [
-   "img/asi0600.webp",
-   "img/asi0600-d.webp"
+   "img/site/asi0600-shot1.webp",
+   "img/site/asi0600-shot2.webp",
+   "img/site/asi0600-scheme1.webp"
   ],
   "docs": [],
   "specs": [
@@ -12245,8 +13924,13 @@ window.CATALOG = {
   "title": "AQD АССИСТЕНТ / ASSISTENTE Смеситель для кухни с вытяжным изливом, 2 типа струй, хром",
   "text": "Вытяжной поворотный излив\nДлина вытяжного излива регулируется в пределах 300-600 мм\nМагнитный фиксатор душа\nУтяжелитель для плавного хода шланга",
   "images": [
-   "img/asi0700.webp",
-   "img/asi0700-d.webp"
+   "img/site/asi0700-shot1.webp",
+   "img/site/asi0700-shot2.webp",
+   "img/site/asi0700-int1.webp",
+   "img/site/asi0700-int2.webp",
+   "img/site/asi0700-int3.webp",
+   "img/site/asi0700-int4.webp",
+   "img/site/asi0700-scheme1.webp"
   ],
   "docs": [],
   "specs": [

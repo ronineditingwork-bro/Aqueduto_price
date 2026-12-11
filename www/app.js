@@ -47,11 +47,15 @@ function copyText(t) {
 const ICON = {
   copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11"/><path d="M15.5 8.5v-4h-11v11h4"/></svg>',
   arrow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>',
 };
 
 const stock = (sku) => STORES.reduce((n, s) => n + (s.items[sku] || 0), 0);
 const img = (sku) => CATALOG[sku]?.images[0] || "";
-const pic = (src, alt = "", lazy = true) => src ? `<img src="${esc(src)}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ""}>` : '<span class="noimg"></span>';
+const pic = (src, alt = "", lazy = true) => src ? `<img src="${esc(src)}" alt="${esc(alt)}" decoding="async"${lazy ? ' loading="lazy"' : ""}>` : '<span class="noimg"></span>';
+const isInterior = (src) => /-int\d+\.webp$/.test(src); // интерьерные снимки с aqueduto.ru — отдельным блоком, не в галерее
+const isDrawing = (src) => /-(d|scheme\d*)\.webp$/.test(src);
+const soon = (i) => /скоро/i.test(i.status || "");
 const priceOf = (i) => i.rub == null ? "Цена по запросу" : `${fmt.format(i.rub)} ₽`;
 
 // localStorage может быть недоступен (приватный режим) — тогда приложение просто ничего не запоминает
@@ -63,6 +67,7 @@ const store = {
 let cart = store.get("cart", {});
 for (const sku of Object.keys(cart)) if (bySku.get(sku)?.rub == null) delete cart[sku]; // позиция ушла из нового прайса или осталась без цены
 let color = ""; // фильтр по цвету внутри раздела
+let finding = false; // поиск открыт кнопкой в шапке главного экрана
 let section = "", activeSheet; // группа внутри раздела и сам раздел (null — главный экран); undefined — ещё не нарисовано
 const plural = (n, f) => { const t = n % 100, o = n % 10; return f[t > 10 && t < 20 ? 2 : o === 1 ? 0 : o > 1 && o < 5 ? 1 : 2]; };
 
@@ -102,17 +107,18 @@ function stockLine(sku) {
 
 // ---------- каталог: главный экран — витрина и разделы, внутри раздела — модели по группам ----------
 function tile(i) {
-  const vs = variants(i), many = vs.length > 1, locked = i.rub == null;
+  const vs = variants(i), many = vs.length > 1, noPrice = i.rub == null, locked = noPrice || soon(i);
   const dots = many ? `<span class="swatches">${vs.slice(0, 7).map((v) => `<i style="${swatch(v.color)}" title="${esc(v.color)}"></i>`).join("")}${vs.length > 7 ? `<small>+${vs.length - 7}</small>` : ""}</span>` : "";
   // у модели в нескольких цветах кнопка ведёт к выбору цвета, если цвет не выбран фильтром
-  const btn = locked ? `<button type="button" class="pill add" disabled>Цена по запросу</button>`
+  const btn = noPrice ? `<button type="button" class="pill add" disabled>Цена по запросу</button>`
     : many && !color ? `<button type="button" class="pill add" data-go="p=${esc(encodeURIComponent(i.sku))}">${vs.length} ${plural(vs.length, ["цвет", "цвета", "цветов"])}</button>`
     : `<button type="button" class="pill add" data-add="${esc(i.sku)}" aria-label="В корзину: ${esc(short(i.name))}">В корзину</button>`;
+  // «Скоро» и позиции без цены — размытое фото с замком, как закрытые товары на madeafterwork
   return `
-    <article class="tile${locked ? " locked" : ""}">
+    <article class="tile box${locked ? " locked" : ""}">
       <a href="#p=${encodeURIComponent(i.sku)}" data-sku="${esc(i.sku)}">
         ${/ПРОМО/i.test(i.status || "") ? '<span class="tag dotted">Промо</span>' : ""}
-        <div class="ph">${pic(img(i.sku))}</div>
+        <div class="ph">${pic(img(i.sku))}${locked ? `<span class="lock">${ICON.lock}${noPrice ? "По запросу" : "Скоро"}</span>` : ""}</div>
         <span class="name">${esc(short(many && !color ? i.base : i.name))}</span>
         <span class="sku">${esc(i.sku)}</span>
         ${dots}
@@ -138,27 +144,29 @@ function renderTabs() {
 
 function renderHome() {
   const all = SHEETS.flatMap((s) => s.groups.flatMap((g) => g.items));
-  const date = STORES[0]?.date;
+  const date = STORES[0]?.date, models = collapse(all).length;
+  // каждый раздел — панель во весь экран с крупным товаром; обложка — первое фото с сайта, иначе из прайса
   $("list").innerHTML = `
-    <h2 class="section-title"><span>Разделы</span><span>${collapse(all).length} ${plural(collapse(all).length, ["модель", "модели", "моделей"])}, ${all.length} ${plural(all.length, ["артикул", "артикула", "артикулов"])}</span></h2>
     <div class="sheets">${SHEETS.map((s, n) => {
-      const items = s.groups.flatMap((g) => g.items);
-      const cover = items.map((i) => img(i.sku)).find(Boolean);
-      const m = collapse(items).length;
-      return `<a class="sheet" href="#s=${n}">
-        <div class="ph">${pic(cover)}</div>
+      const items = s.groups.flatMap((g) => g.items).filter((i) => !soon(i));
+      const cover = items.map((i) => img(i.sku)).find((x) => x.startsWith("img/site/")) || items.map((i) => img(i.sku)).find(Boolean);
+      const m = collapse(s.groups.flatMap((g) => g.items)).length;
+      return `<a class="sheet box" href="#s=${n}">
+        <div class="ph">${pic(cover, "", n > 0)}</div>
         <b>${esc(s.name)}</b>
         <small>${m} ${plural(m, ["модель", "модели", "моделей"])}</small>
-        <span class="pill">Открыть</span>
+        <span class="pill dotted">Открыть ${ICON.arrow}</span>
       </a>`;
     }).join("")}</div>
-    <div class="cta"><p>Соберите коммерческое предложение или счёт из корзины.</p><a class="pill dotted" href="#cart">Корзина ${ICON.arrow}</a></div>
-    <footer class="foot"><a href="https://www.aqueduto.ru" target="_blank" rel="noopener">www.aqueduto.ru</a><span>Цены РРЦ с НДС${date ? ` · остатки на ${esc(date)}` : ""}</span><span class="num" id="clock"></span><span>© 2026 AQUEDUTO</span></footer>`;
-  tick();
+    <div class="outro box">
+      <p>Соберите коммерческое предложение или счёт из корзины.</p>
+      <a class="pill" href="#cart">Корзина</a>
+      <div class="foot"><a href="https://www.aqueduto.ru" target="_blank" rel="noopener">aqueduto.ru</a><span class="num">${models} ${plural(models, ["модель", "модели", "моделей"])}, ${all.length} ${plural(all.length, ["артикул", "артикула", "артикулов"])}</span><span>Цены РРЦ с НДС${date ? ` · остатки на ${esc(date)}` : ""}</span><span>© 2026 Aqueduto</span></div>
+    </div>`;
 }
 
 function tick() { const c = $("clock"); if (c) c.textContent = new Date().toLocaleTimeString("ru-RU"); }
-setInterval(tick, 1000);
+setInterval(tick, 1000); tick();
 
 const RESULTS = 120; // shortcut: поиск показывает первые 120 моделей; если станет мало — добавить «Показать ещё»
 function renderList() {
@@ -166,8 +174,9 @@ function renderList() {
   const onlyStock = $("in-stock").checked;
   const sheet = SHEETS[activeSheet];
   const searching = words.length > 0;
-  $("head").hidden = !sheet && !searching;
-  $("ptitle").textContent = searching ? "Поиск" : sheet ? sheet.name : "";
+  $("head").hidden = !sheet && !searching && !finding;
+  $("ptitle").textContent = sheet && !searching ? sheet.name : "Поиск";
+  $("filterline").hidden = !sheet && !searching;
   $("tabs").hidden = !sheet || searching || !$("tabs").innerHTML;
   $("colors").hidden = !sheet || searching || !$("colors").innerHTML;
   $("meta").textContent = STORES[0] ? `Остатки на ${STORES[0].date}` : "";
@@ -205,27 +214,31 @@ function renderCard(sku) {
   if (!i) return false;
   const c = { images: [], text: "", specs: [], ...CATALOG[sku] };
   const vs = variants(i), locked = i.rub == null, n = stock(sku);
-  const slides = c.images.length ? c.images.map((src, k) => `<div class="ph">${pic(src, k ? "Чертёж" : short(i.name), false)}</div>`).join("") : '<div class="ph"><span class="noimg"></span></div>';
+  const shots = c.images.filter((x) => !isInterior(x)), inter = c.images.filter(isInterior);
+  const slides = shots.length ? shots.map((src, k) => `<div class="ph">${pic(src, isDrawing(src) ? "Чертёж" : short(i.name), k > 0)}</div>`).join("") : '<div class="ph"><span class="noimg"></span></div>';
   const feats = c.text ? c.text.split("\n").filter(Boolean) : [];
+  const badge = (i.sub || "").split(" / ").pop() || i.group; // коллекция латиницей: «ОВО / OVO» → OVO
   $("card").innerHTML = `
     <div class="gallery" id="gal">${slides}</div>
     <div class="dots" id="gdots"></div>
-    <div class="panel">
-      <p class="sku-line"><a href="#s=${i.sheet}">${esc(SHEETS[i.sheet].name)}</a> · ${esc(i.group)} · Артикул ${esc(i.sku)}</p>
+    <div class="intro">
+      <span class="badgeline">${esc(badge)}</span>
       <h1 class="title">${esc(short(vs.length > 1 ? i.base : i.name))}</h1>
-      <p class="copies"><button type="button" class="pill" data-copy="${esc(i.sku)}">${ICON.copy}Артикул</button><button type="button" class="pill" data-copy="${esc(i.name)}">${ICON.copy}Название</button></p>
+      <p class="bigprice num">${priceOf(i)}${locked ? "" : `<small>за ${esc(i.unit)}, РРЦ с НДС</small>`}</p>
+      <p class="sku-line"><a href="#s=${i.sheet}">${esc(SHEETS[i.sheet].name)}</a> · ${esc(i.group)} · Артикул ${esc(i.sku)}</p>
       ${vs.length > 1 ? `<div class="picker"><p>Цвет: <span id="cname">${esc(i.color)}</span></p><div>${vs.map((v) =>
         `<button type="button" data-variant="${esc(v.sku)}" aria-pressed="${v === i}" aria-label="${esc(v.color)}" title="${esc(v.color)}"><span class="sw" style="${swatch(v.color)}"></span></button>`).join("")}</div></div>`
         : i.color ? `<div class="picker"><p>Цвет: <span>${esc(i.color)}</span></p></div>` : ""}
-      ${/ПРОМО/i.test(i.status || "") ? `<p class="promo dotted">${esc(i.status)}</p>` : ""}
-      <p class="bigprice num">${priceOf(i)}${locked ? "" : `<small>за ${esc(i.unit)}, РРЦ с НДС</small>`}</p>
-      ${STORES.length ? `<div class="wh"><span>${esc(STORES[0].name)}</span><span><b class="num">${n > 0 ? `${fmt.format(n)} ${esc(i.unit)}` : "нет"}</b> <small>на ${esc(STORES[0].date)}</small></span></div>` : ""}
-      <div class="buy">
-        <span class="stepper"><button type="button" data-step="-1" aria-label="Меньше">−</button><input id="addQty" type="number" inputmode="numeric" min="1" value="1" aria-label="Количество, ${esc(i.unit)}"><button type="button" data-step="1" aria-label="Больше">+</button></span>
-        <button type="button" class="btn dark" id="addBtn" ${locked ? "disabled" : ""}>В корзину</button>
-      </div>
-      <p class="incart" id="card-qty">${cart[sku] ? `В корзине ${cart[sku]} ${esc(i.unit)}` : ""}</p>
+      ${i.status ? `<p class="promo${/ПРОМО/i.test(i.status) ? " dotted" : ""}">${esc(i.status)}</p>` : ""}
+      ${STORES.length ? `<p class="wh"><span class="stock${n > 0 ? " y" : ""}">${esc(STORES[0].name)}: ${n > 0 ? `${fmt.format(n)} ${esc(i.unit)}` : "нет"}</span><small>на ${esc(STORES[0].date)}</small></p>` : ""}
+      <p class="copies"><button type="button" class="pill" data-copy="${esc(i.sku)}">${ICON.copy}Артикул</button><button type="button" class="pill" data-copy="${esc(i.name)}">${ICON.copy}Название</button></p>
     </div>
+    <div class="buy">
+      <span class="stepper"><button type="button" data-step="-1" aria-label="Меньше">−</button><input id="addQty" type="number" inputmode="numeric" min="1" value="1" aria-label="Количество, ${esc(i.unit)}"><button type="button" data-step="1" aria-label="Больше">+</button></span>
+      <button type="button" class="btn dark" id="addBtn" ${locked ? "disabled" : ""}>В корзину</button>
+    </div>
+    <p class="incart" id="card-qty">${cart[sku] ? `В корзине ${cart[sku]} ${esc(i.unit)}` : ""}</p>
+    ${inter.length ? `<div class="panel"><h3>В интерьере</h3><div class="inter">${inter.map((src) => `<img src="${esc(src)}" alt="${esc(short(i.name))} в интерьере" loading="lazy" decoding="async">`).join("")}</div></div>` : ""}
     ${c.kit ? `<div class="panel"><h3>Состав комплекта</h3><ul class="kit">${c.kit.map((s) => { const k = bySku.get(s); return k
       ? `<li><a href="#p=${encodeURIComponent(s)}"><span class="ph">${pic(img(s))}</span><span>${esc(short(k.name))}<small>${esc(s)}</small></span><span class="num">${priceOf(k)}</span></a></li>`
       : `<li><a><span class="ph"></span><span>${esc(s)}<small>нет в прайсе</small></span><span></span></a></li>`; }).join("")}</ul></div>` : ""}
@@ -244,7 +257,7 @@ function renderCard(sku) {
     history.replaceState(null, "", "#p=" + encodeURIComponent(v));
     trail[trail.length - 1] = location.hash;
     current = { view: "card", sku: v };
-    const swap = () => { const y = $("card").scrollTop; renderCard(v); $("card").scrollTop = y; };
+    const swap = () => { const y = $("card").scrollTop, wy = scrollY; renderCard(v); $("card").scrollTop = y; scrollTo(0, wy); };
     document.startViewTransition && !calm.matches ? document.startViewTransition(swap) : swap();
   });
   $("gal").onscroll = dots;
@@ -256,7 +269,9 @@ function dots() {
   const g = $("gal");
   if (!g) return;
   const n = g.children.length, cur = Math.round(g.scrollLeft / (g.clientWidth || 1));
-  $("gdots").innerHTML = n > 1 ? Array.from({ length: n }, (_, k) => `<i class="${k === cur ? "on" : ""}"></i>`).join("") : "";
+  if ($("gdots").firstChild && dots.at === cur) return; // при прокрутке перерисовываем, только когда сменился кадр
+  dots.at = cur;
+  $("gdots").innerHTML = n > 1 ? `<span>${Array.from({ length: n }, (_, k) => `<i class="${k === cur ? "on" : ""}"></i>`).join("")}</span>` : "";
 }
 
 // ---------- корзина ----------
@@ -419,7 +434,7 @@ function route() {
     renderTabs(); renderList();
   }
   if (next.view === "catalog" && next.sheet !== activeSheet) {
-    activeSheet = next.sheet; section = ""; color = "";
+    activeSheet = next.sheet; section = ""; color = ""; finding = false;
     renderTabs(); renderList();
   }
   if (wide.matches) {
@@ -432,7 +447,9 @@ function route() {
   }
   const home = next.view === "catalog" && next.sheet === null;
   $("back").hidden = home || (wide.matches && next.view === "cart");
+  $("find").hidden = !home;
   document.body.dataset.view = next.view;
+  document.body.toggleAttribute("data-home", home);
   current = next;
 }
 
@@ -474,6 +491,7 @@ $("colors").addEventListener("click", (e) => {
   document.startViewTransition && !calm.matches ? document.startViewTransition(swap) : swap();
 });
 $("back").addEventListener("click", back);
+$("find").addEventListener("click", () => { finding = true; renderList(); scrollTo(0, 0); $("q").focus(); });
 $("tabs").addEventListener("click", (e) => {
   const t = e.target.closest("[data-tab]");
   if (!t) return;

@@ -20,13 +20,14 @@ from collections import Counter
 from pathlib import Path
 
 import openpyxl
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageDraw, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 WWW = ROOT / "www"
 IMG = WWW / "img"
 PALETTE = "Цветовая палитра"
 TYPOS = {"Черный глянцеый": "Черный глянцевый", "Оружейня сталь": "Оружейная сталь"}
+PANEL = (229, 229, 229)  # = --panel в www/styles.css и brightness(255/229) в www/docs.js; 230 после WebP становится 231 и вокруг фото виден квадрат
 NS = {"x": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
 
@@ -83,8 +84,27 @@ def open_image(z, path):
     return im.convert("RGB")
 
 
+def bake(im):
+    """Белый фон → цвет панели приложения (как multiply в CSS, но заранее): без mix-blend-mode прокрутка плавнее.
+    В PDF на белом листе docs.js возвращает белый фильтром brightness(255/229)."""
+    return ImageChops.multiply(im.convert("RGB"), Image.new("RGB", im.size, PANEL))
+
+
+def whiten(im):
+    """Фон снимка часто не чисто белый (240–254): дотягиваем до белого по медиане рамки в 1 px,
+    иначе после заливки цветом панели вокруг товара виден квадрат."""
+    im = im.convert("RGB")
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).rectangle((0, 0, im.width - 1, im.height - 1), outline=255)
+    bg = ImageStat.Stat(im, mask).median
+    if min(bg) < 200 or min(bg) == 255:  # фон не белый (снимок в интерьере) или уже белый
+        return im
+    return im.point([min(255, round(v * 255 / bg[c])) for c in range(3) for v in range(256)])
+
+
 def product_photo(im, size=800, pad=0.07):
     """Обрезать белые поля и поставить товар по центру белого квадрата с одинаковым отступом."""
+    im = whiten(im)
     diff = ImageChops.difference(im, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 14 else 0)
     box = diff.getbbox()
     if box:
@@ -94,7 +114,7 @@ def product_photo(im, size=800, pad=0.07):
     im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
     sq = Image.new("RGB", (size, size), "white")
     sq.paste(im, ((size - im.width) // 2, (size - im.height) // 2))
-    return sq
+    return bake(sq)
 
 
 def best(cells, key, icons):

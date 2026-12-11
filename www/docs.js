@@ -95,7 +95,7 @@ function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, n
   .items tr { break-inside: avoid; } .items thead { display: table-header-group; }
   .items .r { text-align: right; white-space: nowrap; } .items th.r { text-align: right; } .items .c { text-align: center; color: #6b6b6b; width: 26px; }
   .items .art { white-space: nowrap; color: #6b6b6b; font-size: 8.5pt; }
-  .ph { width: ${quote || order ? 62 : 50}px; padding: 3px !important; } .ph img { width: ${quote || order ? 52 : 38}px; height: ${quote || order ? 52 : 38}px; object-fit: contain; display: block; margin: auto; }
+  .ph { width: ${quote || order ? 62 : 50}px; padding: 3px !important; } .ph img { width: ${quote || order ? 52 : 38}px; height: ${quote || order ? 52 : 38}px; object-fit: contain; display: block; margin: auto; filter: brightness(1.1135); } /* фото залиты серым панели (229), 255/229 возвращает белый фон */
   .sum { display: grid; grid-template-columns: 1fr 300px; gap: 28px; margin-top: 8px; align-items: start; break-inside: avoid; }
   .words { font-size: 8.5pt; } .words b { display: block; font-weight: 500; color: #171717; margin-top: 2px; }
   .tot { display: grid; grid-template-columns: 1fr auto; row-gap: 2px; font-size: 9pt; } .tot dt { padding-right: 16px; } .tot dd { margin: 0; text-align: right; white-space: nowrap; }

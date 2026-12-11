@@ -13,14 +13,21 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   await p.route('https://raw.githubusercontent.com/**', (r) => r.abort()); // проверяем на остатках из www/, без сети
   await p.goto(url);
 
-  // главный экран: витрина ПРОМО, часы, разделы — по одному на лист прайса
+  // главный экран: разделы — панели во весь экран, по одной на лист прайса; часы внизу
   assert.equal(await p.locator('.hero').count(), 0, 'на главной нет товара-витрины');
+  assert.ok(await p.isVisible('#clock'), 'clock on the home screen');
   await p.waitForFunction(() => /\d\d:\d\d:\d\d/.test(document.getElementById('clock').textContent));
   const sheets = await p.evaluate(() => window.PRICE.sheets.length);
   assert.equal(sheets, 9);
   assert.equal(await p.locator('.sheet').count(), sheets);
   assert.ok(!(await p.isVisible('#back')), 'no back button on the home screen');
+  assert.ok(!(await p.isVisible('#head')), 'no search field until the search button is pressed');
   await p.screenshot({ path: shot('home') });
+  // поиск с главного экрана — кнопкой в шапке
+  await p.click('#find');
+  await p.fill('#q', 'OVO0140');
+  assert.deepEqual(await p.locator('.tile a[data-sku]').evaluateAll((a) => a.map((x) => x.dataset.sku)), ['OVO0140']);
+  await p.fill('#q', '');
 
   // данные: у каждой позиции артикул; цены — числа (кроме позиций «Цена по запросу»)
   const data = await p.evaluate(() => {
@@ -60,11 +67,18 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   assert.ok((await p.locator('#list h2').allTextContents()).length > 2, 'search covers several sections');
   await p.fill('#q', '');
 
+  // «Скоро» — размытое фото с замком, как закрытые товары на madeafterwork
+  const soonSheet = await p.evaluate(() => window.PRICE.sheets.findIndex((s) => s.groups.some((g) => g.items.some((i) => /скоро/i.test(i.status || '')))));
+  await p.goto(url + '#s=' + soonSheet);
+  await p.waitForSelector('.tile.locked .lock');
+  await p.goto(url + '#s=' + mix);
+  await p.waitForSelector('.tile');
+
   // карточка: фото и чертёж, выбор цвета меняет артикул и цену, «Назад» ведёт в раздел
   await p.click('a[data-sku="CAN0100"]');
   await p.waitForSelector('#card h1');
   assert.ok(!(await p.isVisible('#catalog')));
-  assert.equal(await p.locator('#gal img').count(), 2, 'photo and drawing');
+  assert.ok(await p.locator('#gal img').count() >= 2, 'photo and drawing');
   assert.equal(await p.locator('#card [data-variant]').count(), 3);
   assert.match(await p.textContent('#card .bigprice'), /8\s900\s₽/);
   await p.click('#card [data-variant="CAN0150"]');
@@ -79,6 +93,11 @@ const shot = (name) => path.join(os.tmpdir(), `aqueduto-${name}.png`);
   await p.click('#back');
   await p.waitForSelector('#catalog', { state: 'visible' });
   assert.ok(await p.isVisible('.tile'), 'back from a card returns to its section');
+
+  // интерьерные снимки с aqueduto.ru — отдельным блоком под карточкой
+  await p.goto(url + '#p=OVO0110');
+  await p.waitForSelector('#card .inter img');
+  assert.ok(!(await p.locator('#gal img[src*="-int"]').count()), 'interiors are not in the gallery');
 
   // комплект: состав со ссылками на позиции
   await p.goto(url + '#p=AQDS599T');
