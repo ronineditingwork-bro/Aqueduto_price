@@ -1,0 +1,48 @@
+# Публикует на GitHub Pages (Settings → Pages → Source: GitHub Actions):
+#   само приложение для iPhone (Safari → Поделиться → «На экран Домой»)
+#   Aqueduto.apk для Android, собранный из той же папки www/.
+name: Build
+on:
+  push:
+    branches: [main]
+    paths-ignore: [www/stock.js] # остатки приложение берёт из репозитория само, пересобирать APK не нужно
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  # две задачи, как в шаблоне GitHub Pages: публикация из той же задачи иногда падает с "No artifacts named github-pages"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check www/app.js && node --test tests/docs.test.js
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: 8.14.3 }
+      - name: Build APK
+        run: gradle assembleDebug
+      - name: Site
+        run: |
+          cp -r www _site
+          mv app/build/outputs/apk/debug/app-debug.apk _site/Aqueduto.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: Aqueduto-apk, path: _site/Aqueduto.apk }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    # пока Pages не включены, публикация падает; APK от этого не зависит, поэтому весь запуск не считаем проваленным
+    continue-on-error: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

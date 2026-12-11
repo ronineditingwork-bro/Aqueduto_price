@@ -1,0 +1,34 @@
+# Раз в час обновляет www/stock.js из папки «Остатки Aqueduto» на Яндекс Диске (ссылка — секрет YADISK_URL).
+# Приложение (APK и iPhone) при запуске берёт этот файл из репозитория — переустанавливать ничего не нужно.
+# В репозиторий попадают только артикулы и остатки; закупочные цены из выгрузок не читаются.
+name: Stock
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stock
+  cancel-in-progress: false
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    env:
+      YADISK_URL: ${{ secrets.YADISK_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install openpyxl
+      - name: Остатки с Яндекс Диска
+        if: env.YADISK_URL != ''
+        run: python scripts/import_stock.py
+      - name: Сохранить, если изменились
+        # коммит от GITHUB_TOKEN не запускает сборку APK — и не нужно: приложение берёт остатки из репозитория само
+        run: |
+          git diff --quiet www/stock.js && { echo "Остатки не изменились"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Остатки $(date -u +%d.%m.%Y)" www/stock.js
+          git pull -q --rebase origin main && git push -q origin HEAD:main
