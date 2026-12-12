@@ -9,6 +9,7 @@ import android.graphics.Canvas;
 import android.graphics.pdf.PdfDocument;
 import android.net.Uri;
 import android.provider.MediaStore;
+import android.util.Log;
 import android.widget.FrameLayout;
 import java.io.File;
 import java.io.FileInputStream;
@@ -136,6 +137,7 @@ public class MainActivity extends Activity {
             PdfPrinter.write(view.createPrintDocumentAdapter(fileName), attrs, fd, new PdfPrinter.Done() {
                 @Override
                 public void ok() {
+                    Log.i("AQPDF", "vector pdf: " + tmp.length() + " bytes");
                     runOnUiThread(() -> {
                         try {
                             fd.close();
@@ -152,15 +154,18 @@ public class MainActivity extends Activity {
 
                 @Override
                 public void fail(String error) {
+                    Log.w("AQPDF", "vector pdf failed: " + error);
                     runOnUiThread(() -> { try { fd.close(); } catch (Exception ignored) { } fallback.run(); });
                 }
             });
         } catch (Throwable e) { // e.g. a WebView without the print callbacks
+            Log.w("AQPDF", "vector pdf unavailable", e);
             fallback.run();
         }
     }
 
     private void writePdf(WebView view, int widthPx, int heightPx, String fileName) {
+        Log.w("AQPDF", "picture pdf: text cannot be copied");
         PdfDocument doc = new PdfDocument();
         try {
             float scale = (float) A4_W_PT / widthPx;
