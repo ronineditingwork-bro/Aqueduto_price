@@ -6,6 +6,11 @@ const WebSocket = require('ws');
 const sh = (c) => execSync(c, { encoding: 'utf8' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const [apk, out] = process.argv.slice(2);
+const collect = () => {
+  try { fs.writeFileSync(`${out}/logcat.txt`, sh('adb logcat -d').split('\n').filter((l) => /AQPDF|hidden|PdfPrinter|AwPdf|AwPrint|FATAL|AndroidRuntime/i.test(l)).join('\n')); } catch (e) { }
+  try { sh(`adb exec-out screencap -p > ${out}/screen.png`); } catch (e) { }
+};
+setTimeout(() => { fs.writeFileSync(`${out}/error.txt`, 'watchdog: script took over 5 minutes'); collect(); process.exit(1); }, 300000).unref();
 (async () => {
   fs.mkdirSync(out, { recursive: true });
   sh(`adb install -r ${apk}`);
@@ -29,24 +34,31 @@ const [apk, out] = process.argv.slice(2);
     const id = ++seq;
     ws.on('message', function h(m) { const d = JSON.parse(m); if (d.id !== id) return; ws.off('message', h); d.error ? no(new Error(JSON.stringify(d.error))) : ok(d.result); });
     ws.send(JSON.stringify({ id, method, params }));
+    setTimeout(() => no(new Error('DevTools timeout: ' + method)), 10000);
   });
   const ev = async (fn) => { const r = await call('Runtime.evaluate', { expression: `(${fn})()`, awaitPromise: true, returnByValue: true });
     if (r.exceptionDetails) throw new Error(JSON.stringify(r.exceptionDetails)); return r.result.value; };
   for (let i = 0; i < 30 && !(await ev(() => !!(window.PRICE && window.CATALOG && typeof buildDoc === 'function'))); i++) await sleep(1000);
-  const res = await ev(() => new Promise((ok) => {
-    window.onPdf = (err, file) => ok({ err, file });
+  // кнопка «Создать PDF» делает то же самое; ответа страницы не ждём — после PDF открывается «Отправить» и приложение уходит в фон
+  await ev(() => {
+    window.__pdf = null; window.onPdf = (err, file) => { window.__pdf = { err, file }; };
     const items = window.PRICE.sheets.flatMap((s) => s.groups.flatMap((g) => g.items));
     const lines = ['CAN0150', 'OVO0110', 'CLA0200'].map((sku, k) => { const i = items.find((x) => x.sku === sku);
       return { name: i.name, art: i.sku, qty: k + 1, unit: i.unit, price: i.rub, img: (window.CATALOG[i.sku] || {}).images?.[0] }; });
     Android.pdf(buildDoc({ kind: 'invoice', seller: SELLERS[0], buyer: { name: 'ООО «Клиент»', inn: '2310000000' }, lines, no: 'AQ-000001',
       date: '2026-12-11', opts: { photos: true, arts: true } }), 'selftest');
-    setTimeout(() => ok({ err: 'timeout' }), 60000);
-  }));
+    return true;
+  });
+  let res = { err: 'no file in Download/AQUEDUTO after 90 s' };
+  for (let i = 0; i < 45; i++) {
+    await sleep(2000);
+    if (/selftest/.test(sh('adb shell ls /sdcard/Download/AQUEDUTO/ 2>/dev/null || true'))) { res = { file: 'selftest.pdf' }; break; }
+  }
+  try { res.page = await ev(() => window.__pdf); } catch (e) { res.page = String(e.message); }
   fs.writeFileSync(`${out}/result.json`, JSON.stringify(res, null, 1));
   await sleep(1500);
   try { sh(`adb pull /sdcard/Download/AQUEDUTO/selftest.pdf ${out}/selftest.pdf`); } catch (e) { fs.writeFileSync(`${out}/pull-error.txt`, String(e)); }
-  fs.writeFileSync(`${out}/logcat.txt`, sh('adb logcat -d').split('\n').filter((l) => /AQPDF|hidden|PdfPrinter|AwPdf|AwPrint|FATAL|AndroidRuntime/i.test(l)).join('\n'));
-  sh(`adb exec-out screencap -p > ${out}/screen.png`);
+  collect();
   console.log(JSON.stringify(res));
   ws.close();
-})().catch((e) => { fs.writeFileSync(`${out}/error.txt`, String(e && e.stack || e)); console.error(e); process.exitCode = 1; });
+})().catch((e) => { fs.writeFileSync(`${out}/error.txt`, String(e && e.stack || e)); collect(); console.error(e); process.exitCode = 1; });
