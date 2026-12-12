@@ -63,9 +63,16 @@ function buildDoc({ kind = 'invoice', seller, buyer = {}, comment = '', lines, n
   const subject = order ? `Позиций ${lines.length}, всего ${qtyTotal}` : quote ? `Действительно до ${until}` : seller.vatRate ? `НДС ${seller.vatRate}%, включён в цены` : 'НДС не облагается';
   const signer = order ? ['Заказчик', seller.director || seller.short] : seller.director ? ['Руководитель', seller.director] : ['Индивидуальный предприниматель', seller.short];
   return `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=794"><title>${title}</title><style>
-  @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0400-045F, U+2116; }
-  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-02FF, U+20A0-20C0; }
-  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+  /* Inter — обычные начертания 400/600/700, не вариативный шрифт: его Chromium кладёт в PDF как Type 3, и такой текст не везде выделяется и копируется */
+  @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-400.woff2") format("woff2"); font-weight: 400; unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-600.woff2") format("woff2"); font-weight: 600; unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-cyrillic-700.woff2") format("woff2"); font-weight: 700; unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-400.woff2") format("woff2"); font-weight: 400; unicode-range: U+0100-02FF, U+20A0-20C4; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-600.woff2") format("woff2"); font-weight: 600; unicode-range: U+0100-02FF, U+20A0-20C4; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-ext-700.woff2") format("woff2"); font-weight: 700; unicode-range: U+0100-02FF, U+20A0-20C4; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-400.woff2") format("woff2"); font-weight: 400; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-600.woff2") format("woff2"); font-weight: 600; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-700.woff2") format("woff2"); font-weight: 700; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
   @font-face { font-family: "Oranienbaum"; src: url("fonts/oranienbaum-cyrillic-400.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
   @font-face { font-family: "Oranienbaum"; src: url("fonts/oranienbaum-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212; }
   @page { size: A4; margin: 0; }

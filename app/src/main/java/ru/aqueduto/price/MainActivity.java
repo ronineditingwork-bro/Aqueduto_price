@@ -208,7 +208,7 @@ public class MainActivity extends Activity {
                                 new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build());
                     }
                 });
-                printView.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null);
+                printView.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null); // шрифты, логотип и фото — из assets
             });
         }
 
