@@ -1,0 +1,12 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+AAAAAA+Oranienbaum-Regular           CID TrueType      Identity-H       yes yes yes      4  0
+BAAAAA+Oranienbaum-Regular           CID TrueType      Identity-H       yes yes yes      5  0
+CAAAAA+Inter-Bold                    CID TrueType      Identity-H       yes yes yes      6  0
+DAAAAA+Inter-Bold                    CID TrueType      Identity-H       yes yes yes      7  0
+EAAAAA+Inter-Regular                 CID TrueType      Identity-H       yes yes yes      8  0
+FAAAAA+Inter-Regular                 CID TrueType      Identity-H       yes yes yes      9  0
+GAAAAA+Inter-SemiBold                CID TrueType      Identity-H       yes yes yes     10  0
+HAAAAA+Inter-SemiBold                CID TrueType      Identity-H       yes yes yes     11  0
+IAAAAA+Inter-SemiBold                CID TrueType      Identity-H       yes yes yes     12  0
+JAAAAA+Inter-Bold                    CID TrueType      Identity-H       yes yes yes     13  0
